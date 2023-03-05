@@ -13,3 +13,19 @@ Ordinals is a protocol built on Bitcoin that allows people to "inscribe" and tra
 You can check out the ord repo [here](https://github.com/casey/ord).
 
 [Esad Yusuf Atik](https://github.com/bounswe/bounswe2023group3/wiki/About-Esad-Yusuf-Atik)
+
+# EbookFoundation
+### About
+<img align="right" src="https://avatars.githubusercontent.com/u/14127308?s=200&v=4" width="200" height="200">
+With their mission statement to ‘make the world safer for e-books’, this [GitHub ](https://analyticsindiamag.com/6-month-review-github-copilot-elicits-mixed-reactions-from-developers/)repository lists free programming books for students. It consists of thousands of books in 20+ languages, overseeing various concepts and covers hundreds of programming languages. The Free Ebook Foundation maintains this, which administers the repo, a not-for-profit organisation devoted to promoting the creation, distribution, archiving, and sustainability of free e-books
+
+### Comments on the repo
+* I chose this repo for a few reasons:
+  * I think this repo is very useful for our daily lives.
+  * In today's conditions, e-book economy is very large and the security of the books became much more importance
+
+You can check out the EbookFoundation repo [here](https://github.com/EbookFoundation).
+
+[Sait Hızlı](https://github.com/bounswe/bounswe2023group3/wiki/About-Sait-H%C4%B1zl%C4%B1)
+
+
