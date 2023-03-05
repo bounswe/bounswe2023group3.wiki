@@ -1,5 +1,4 @@
 ### Team Members
-- Yiğit Şekerci
 - Beyza Akçınar
 - Ozan Oytun Karakaya
 - Hatice Serra Hakyemez
