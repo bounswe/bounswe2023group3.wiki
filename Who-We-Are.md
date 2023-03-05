@@ -5,7 +5,7 @@
 - Faruk Yıldırım
 - Sait Hızlı
 - Alp Tuna
-- [Esad Yusuf Atik](../About-Esad-Yusuf-Atik)
+- [Esad Yusuf Atik](https://github.com/bounswe/bounswe2023group3/wiki/About-Esad-Yusuf-Atik)
 - Ali Üçer
 - Muhammet Batuhan İlhan
 - Batuhan Çetin
