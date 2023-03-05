@@ -14,4 +14,4 @@ Welcome to the bounswe 2023 group3 wiki!
 - Batuhan Çetin
 - Simar Achmet Kechagia
 
-### Research
+### [Research](./Research)
