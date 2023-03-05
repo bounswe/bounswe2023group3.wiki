@@ -3,7 +3,7 @@
 - Ozan Oytun Karakaya
 - Hatice Serra Hakyemez
 - Faruk Yıldırım
-- Sait Hızlı
+- [Sait Hızlı](https://github.com/bounswe/bounswe2023group3/wiki/About-Sait-H%C4%B1zl%C4%B1)
 - Alp Tuna
 - [Esad Yusuf Atik](https://github.com/bounswe/bounswe2023group3/wiki/About-Esad-Yusuf-Atik)
 - Ali Üçer
