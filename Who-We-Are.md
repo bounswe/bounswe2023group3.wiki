@@ -9,4 +9,4 @@
 - Ali Üçer
 - Muhammet Batuhan İlhan
 - Batuhan Çetin
-- Simar Achmet Kechagia
+- [Simar Achmet Kechagia](https://github.com/bounswe/bounswe2023group3/wiki/About-Simar-Achmet-Kechagia)
