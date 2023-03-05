@@ -55,3 +55,17 @@ Tenserflow is a very comprehensive AI library used commonly by the ML/DL communi
 You can check out the tenserflow repo [here](https://github.com/tensorflow/tensorflow).
 
 [Hatice Serra Hakyemez](https://github.com/bounswe/bounswe2023group3/wiki/About-Hatice-Serra-Hakyemez)
+
+# Redis
+### About
+<img align="right" src="https://avatars.githubusercontent.com/u/1529926?s=200&v=4" width="200" height="200">
+The name Redis means Remote Dictionary Server. Redis is an open source, in-memory data structure store used as a distributed, in-memory key–value database, cache and message broker, with optional durability. Redis supports different kinds of abstract data structures, such as strings, lists, maps, sets, sorted sets, HyperLogLogs, bitmaps, streams, and spatial indices. Redis popularized the idea of a system that can be considered a store and a cache at the same time. It was designed so that data is always modified and read from the main computer memory, but also stored on disk in a format that is unsuitable for random data access. The formatted data is only reconstructed into memory once the system restarts.
+
+### Comments on the repo
+* I chose this repo for a few reasons:
+  * Using Redis for caching is a considerable impact on decreasing response time of HTTP requests and increasing productivity.
+  * Redis is a widely used repository by the companies that have millions of consumers around the world such as GitHub, StackOverflow, Snapchat and Twitter.
+
+You can check out the Redis repo [here](https://github.com/redis/redis).
+
+[Batuhan Çetin](https://github.com/bounswe/bounswe2023group3/wiki/About-Batuhan-%C3%87etin)
