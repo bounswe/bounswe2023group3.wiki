@@ -28,4 +28,16 @@ You can check out the EbookFoundation repo [here](https://github.com/EbookFounda
 
 [Sait Hızlı](https://github.com/bounswe/bounswe2023group3/wiki/About-Sait-H%C4%B1zl%C4%B1)
 
+# XSS Payload List by payloadbox
+### About 
+<img align="right" src="https://avatars.githubusercontent.com/u/54147719?s=200&v=4" width="200" height="200">
+XSS(Cross Site Scripting) is one of the most popular vulnerabilities about web pages. Shortly, at any website there are lots of sections that asking for an input from the user and this vulnerability is arising from the situations that user input is not well-filtered, thus creating an opportunity for an outsider to run any malicious code on the webserver. This repository contains so many scripts that can be used for XSS testing and by doing this it can help developers to check their code according to them. 
 
+### Comments on the repo
+* I chose this repo for a few reasons:
+  * Since there are many ways to implement websites with different languages, for testing this vulnerability, it makes things easier for cyber security professionals' work.
+  * Also it helps developers for checking their own code about security aspects.
+
+You can check out this list along with the others [here](https://github.com/payloadbox/xss-payload-list).
+
+[Ozan Oytun Karakaya](https://github.com/bounswe/bounswe2023group3/wiki/About-Ozan-Oytun-Karakaya)
