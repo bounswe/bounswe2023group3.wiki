@@ -24,7 +24,7 @@ With their mission statement to ‘make the world safer for e-books’, this [Gi
   * I think this repo is very useful for our daily lives.
   * In today's conditions, e-book economy is very large and the security of the books became much more importance
 
-You can check out the EbookFoundation repo [here](https://github.com/EbookFoundation).
+You can check out the EbookFoundation repo [here](https://github.com/EbookFoundation/free-programming-books).
 
 [Sait Hızlı](https://github.com/bounswe/bounswe2023group3/wiki/About-Sait-H%C4%B1zl%C4%B1)
 
