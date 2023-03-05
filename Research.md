@@ -41,3 +41,17 @@ XSS(Cross Site Scripting) is one of the most popular vulnerabilities about web p
 You can check out this list along with the others [here](https://github.com/payloadbox/xss-payload-list).
 
 [Ozan Oytun Karakaya](https://github.com/bounswe/bounswe2023group3/wiki/About-Ozan-Oytun-Karakaya)
+
+# tensorflow
+### About
+<img align="right" src="https://yt3.googleusercontent.com/ytc/AL5GRJXDeStsPJL7Uz92074WfPjSGB7j810G8LqwhTKKSA=s900-c-k-c0x00ffffff-no-rj" width="200" height="200">
+Tenserflow is a very comprehensive AI library used commonly by the ML/DL community. Tenserflow provides many useful machine learning algorithms and models. It is very popular, and has abundancy of resources. It's one of the packages that makes Python one of the most significant programming languages use in AI applications. Through the tenserflow repository, bugs can be tracked with issues and contributions can be by following the guidelines. Installation guides and even courses related to the project can be found in the repository.   
+
+### Comments on the repo
+* I chose this repo for a few reasons:
+  * The project has many contributers, and makes good use of its issues.
+  * It provides many resources related to the project, and is well documented.
+
+You can check out the tenserflow repo [here](https://github.com/tensorflow/tensorflow).
+
+[Hatice Serra Hakyemez](https://github.com/bounswe/bounswe2023group3/wiki/About-Hatice-Serra-Hakyemez)
