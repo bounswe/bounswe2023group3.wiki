@@ -86,3 +86,17 @@ Flutter is a framework initiated by Google in 2018. It made a huge impact on cro
 You can check out the Flutter repo [here](https://github.com/flutter/flutter).
 
 [Alp Tuna](https://github.com/bounswe/bounswe2023group3/wiki/About-Alp-Tuna)
+
+# Public APIs
+### About
+<img align="right" src="https://i2.wp.com/www.learnsteps.com/wp-content/uploads/2017/12/apis.png?fit=722%2C449&ssl=1" width="200" height="150">
+Public APIs repository contains a list of free APIs that software developers can use in their projects. APIs are great tools for software developers and this repository has over 1400 APIs organized under more than 50 categories. What is more, this repository has small descriptions of the APIs and information on authentication, helping developers find the appropriate API by comparing APIs which are in the same category.
+
+### Comments on the repo
+* I chose this repo for a few reasons:
+  * This repo allows software developers find an appropriate API for their application quickly.
+  * Anyone can contribute by creating new pull requests to add new APIs and they can create issues to remove some APIs if they are no longer in service. 
+
+You can check out the Public APIs repo [here](https://github.com/public-apis/public-apis)
+
+[Simar Achmet Kechagia](https://github.com/bounswe/bounswe2023group3/wiki/About-Simar-Achmet-Kechagia)
