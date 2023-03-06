@@ -99,7 +99,7 @@ Public APIs repository contains a list of free APIs that software developers can
 
 You can check out the Public APIs repo [here](https://github.com/public-apis/public-apis)
 
-[Ali Üçer](https://github.com/bounswe/bounswe2023group3/wiki/About-Ali-%C3%9C%C3%A7er)
+[Simar Ahmet Kechagia](https://github.com/bounswe/bounswe2023group3/wiki/About-Simar-Achmet-Kechagia)
 # KOReader
 ### About
 <img align="right" src="![image](https://user-images.githubusercontent.com/76652296/223207291-00997f2a-7792-41b7-85de-c73aeea958ad.png)" width="200" height="150">
