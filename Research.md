@@ -69,3 +69,20 @@ The name Redis means Remote Dictionary Server. Redis is an open source, in-memor
 You can check out the Redis repo [here](https://github.com/redis/redis).
 
 [Batuhan Çetin](https://github.com/bounswe/bounswe2023group3/wiki/About-Batuhan-%C3%87etin)
+
+# Flutter
+### About
+<img align="right" src="https://user-images.githubusercontent.com/56367500/223202312-2c61f1a4-7ad8-4d92-812c-fbce0979b5fb.png" width="200" height="200">
+Flutter is a framework initiated by Google in 2018. It made a huge impact on cross-platform development since it shortened the app development process by sacrificing arguably minimal performance. It has become quite popular and is nowadays one of the first choices of startups as it is quite developer-friendly framework and suitable for MVP's which need to be available in a few months. I have been also experimenting with Flutter and simplicity and usefulness of its API still amazes me. Furthermore, it has a huge community and more than 100.000 stars on github. 
+
+### Comments on the repo
+* I chose this repo for a few reasons:
+  * I believe that every developer(and of course cmpe students) should have a tool at hand to use for problems which require fast development which is why Flutter is a perfect choice.
+  * Its community is huge and you can find answers for almost all your questions.
+  * Flutter is also quite beginner-friendly and people with very little coding background can easily adapt.
+  * However, there are some very detailed features that you cannot implement without a native development environment and for heavily performance-dependent applications it might not be the best choice.
+
+
+You can check out the Flutter repo [here](https://github.com/flutter/flutter).
+
+[Alp Tuna](https://github.com/bounswe/bounswe2023group3/wiki/About-Alp-Tuna)
