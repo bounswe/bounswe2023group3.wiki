@@ -17,7 +17,7 @@ You can check out the ord repo [here](https://github.com/casey/ord).
 # EbookFoundation
 ### About
 <img align="right" src="https://avatars.githubusercontent.com/u/14127308?s=200&v=4" width="200" height="200">
-With their mission statement to ‘make the world safer for e-books’, this [repository](https://analyticsindiamag.com/6-month-review-github-copilot-elicits-mixed-reactions-from-developers) lists free programming books for students. It consists of thousands of books in 20+ languages, overseeing various concepts and covers hundreds of programming languages. The Free Ebook Foundation maintains this, which administers the repo, a not-for-profit organisation devoted to promoting the creation, distribution, archiving, and sustainability of free e-books
+With their mission statement to ‘make the world safer for e-books’, this repository lists free programming books for students. It consists of thousands of books in 20+ languages, overseeing various concepts and covers hundreds of programming languages. The Free Ebook Foundation maintains this, which administers the repo, a not-for-profit organisation devoted to promoting the creation, distribution, archiving, and sustainability of free e-books
 
 ### Comments on the repo
 * I chose this repo for a few reasons:
