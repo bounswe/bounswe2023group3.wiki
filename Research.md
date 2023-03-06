@@ -128,3 +128,24 @@ CleanCode repository is about the software engineering principles, from Robert C
 You can check out the Clean Code JavaScript repo [here](https://github.com/ryanmcdermott/clean-code-javascript).
 
 [Beyza Akçınar](https://github.com/bounswe/bounswe2023group3/wiki/About-Beyza-Ak%C3%A7%C4%B1nar)
+
+# Logisim Evolution
+### About
+<img align="right" src="https://dashboard.snapcraft.io/site_media/appmedia/2021/12/logisim-icon-256.png" width="200" height="200">
+Logisim Evolution is a hardware design application, mostly used for educational purposes. It allows you to design and simulate logic-electronic circuits usign graphical tools. It has a variety of built in electronic devices, ranging from transistors and wires through gates and flip-flops to input output devices like joystick and some kinds of monitors. You are able to run your circuit inside the application and interrupt it whenever you want. You can also embed your schematic circuit into FPGA boards. Moreover, it has the ability to convert your graphical design to verilog code, which may be very useful later.
+
+### Comments on the repo
+* I liked this repo for the following reasons:
+  * As they introduced some universal keyboard shortcuts, it is very fast to use it compared to similar purpose apps. 
+  * Its UI is so clear, it has the most beautiful, understandable and simple UI to have for its requirements. 
+  * The application is so easy to install. Just a few clicks. (if appropriate version of JRE is installed)
+  * It has a community (not big but enough)
+  * The isssues page of the repo has clear tags. They are detailed enough but there is no overhead.
+
+* I would be more happy if the following features were there:
+  * There may be some interface to set some syntactic rules to handle variable naming/format of the verilog to be generated from the graphical design.
+  * Maybe there should be a shortcut to wire up some huge circuit elements with an array of elements. For example connecting a 32x1 multiplexer with an array of register.
+
+You can check out the repo [here](https://github.com/logisim-evolution/logisim-evolution).
+
+[Faruk Yıldırım](https://github.com/bounswe/bounswe2023group3/wiki/About-Faruk-Y%C4%B1ld%C4%B1r%C4%B1m)
