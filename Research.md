@@ -149,3 +149,18 @@ Logisim Evolution is a hardware design application, mostly used for educational 
 You can check out the repo [here](https://github.com/logisim-evolution/logisim-evolution).
 
 [Faruk Yıldırım](https://github.com/bounswe/bounswe2023group3/wiki/About-Faruk-Y%C4%B1ld%C4%B1r%C4%B1m)
+
+# SQLBoiler
+### About
+<img align="right" src="https://camo.githubusercontent.com/70306184f52aa96ee7054b7c3f2cc03c822a98005f65e5d09659ff5e12c301c5/68747470733a2f2f692e696d6775722e636f6d2f6c4d58555450452e706e67" width="400" height="75">
+
+Sqlboiler is an orm(Object Relational Mapping) tool for Golang that provides a good interface for database queries. It helps software engineers run database queries and provides mocking functionalities for the queries for testing. Also, It is compatible with many databases. To use it, first, you need to use a migration tool that generates go structs from the database schema.
+
+### Comments on the repo
+* I chose this repo for a few reasons:
+  * First time I met with it, it made me very happy because it saved my days.
+  * Testing is much easier when using this kind of package.
+
+You can check out the repo [here](https://github.com/volatiletech/sqlboiler)
+
+[Muhammet Batuhan İlhan](https://github.com/bounswe/bounswe2023group3/wiki/About-Muhammet-Batuhan-%C4%B0lhan)
