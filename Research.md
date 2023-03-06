@@ -102,7 +102,7 @@ You can check out the Public APIs repo [here](https://github.com/public-apis/pub
 [Simar Ahmet Kechagia](https://github.com/bounswe/bounswe2023group3/wiki/About-Simar-Achmet-Kechagia)
 # KOReader
 ### About
-<img align="right" src="![image](![image](https://user-images.githubusercontent.com/76652296/223211555-a8a22673-c8c4-4623-a433-55272bf59d9f.png))" width="200" height="150">
+<img align="right" src="https://user-images.githubusercontent.com/76652296/223211555-a8a22673-c8c4-4623-a433-55272bf59d9f.png" width="200" height="150">
 KOReader is book reader application supporting PDF, DjVu, EPUB, FB2 and many more formats, running on Cervantes, Kindle, Kobo, PocketBook and Android devices. It provides cloud storage (Dropbox, FTP) and synchronization. It gives a chance to save and export notes to files or Evernote. 
 
 ### Comments on the repo
