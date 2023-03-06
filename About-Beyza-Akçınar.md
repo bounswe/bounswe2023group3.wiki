@@ -9,7 +9,7 @@ I am still trying to figure out which fields I am most interested in, and I will
 * Python
 * Spring Framework
 
-## Contact Information
+## Contact
 
 E-mail: beyza.akcinar@boun.edu.tr
 
