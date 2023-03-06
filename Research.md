@@ -114,3 +114,17 @@ KOReader is book reader application supporting PDF, DjVu, EPUB, FB2 and many mor
 You can check out the KOREADER repo [here](https://github.com/koreader/koreader/)
 
 [Ali Üçer](https://github.com/bounswe/bounswe2023group3/wiki/About-Ali-Üçer)
+
+# Clean Code JavaScript
+### About
+It can be argued that a code that only its owner is able to understand is not much help in a team environment. Not only one’s other teammates, but there may be times that one is unable to comprehend his/her own work years later. At this point, it is important to understand that a developer needs to read his/her code very frequently, and developing understandable and high quality code is a major skill that one should acquire.
+CleanCode repository is about the software engineering principles, from Robert C. Martin's book [Clean Code](https://www.amazon.com/Clean-Code-Handbook-Software-Craftsmanship/dp/0132350882), adapted for JavaScript.  This repository includes a guide for producing [readable, reusable, and refactorable](https://github.com/ryanmcdermott/3rs-of-software-architecture) code in JavaScript. It is also kindly reminded that not every principle here has to be strictly followed, and even fewer will be universally agreed upon. These are guidelines and nothing more, but they are ones codified over many years of collective experience by the authors of Clean Code.
+
+### Comments on the repo
+* I chose this repo for a few reasons:
+  * I believe that a code written in a ‘clean’ manner provides great help, and it is a must-learn skill for developers. So, I think this repository is useful for so many people, including myself. 
+  * I also like that it is very inclusive since the translations for most of the other languages are available.
+
+You can check out the Clean Code JavaScript repo [here](https://github.com/ryanmcdermott/clean-code-javascript).
+
+[Beyza Akçınar](https://github.com/bounswe/bounswe2023group3/wiki/About-Beyza-Ak%C3%A7%C4%B1nar)
