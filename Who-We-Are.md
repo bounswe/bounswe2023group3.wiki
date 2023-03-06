@@ -2,7 +2,7 @@
 - Beyza Akçınar
 - [Ozan Oytun Karakaya](https://github.com/bounswe/bounswe2023group3/wiki/About-Ozan-Oytun-Karakaya)
 - Hatice Serra Hakyemez
-- Faruk Yıldırım
+- [Faruk Yıldırım](https://github.com/bounswe/bounswe2023group3/wiki/About-Faruk-Y%C4%B1ld%C4%B1r%C4%B1m)
 - [Sait Hızlı](https://github.com/bounswe/bounswe2023group3/wiki/About-Sait-H%C4%B1zl%C4%B1)
 - Alp Tuna
 - [Esad Yusuf Atik](https://github.com/bounswe/bounswe2023group3/wiki/About-Esad-Yusuf-Atik)
