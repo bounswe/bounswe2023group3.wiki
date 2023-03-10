@@ -1,0 +1,27 @@
+## bounswe2023group8
+[Home](https://github.com/bounswe/bounswe2023group3/wiki)
+
+<details>
+  <summary><a href="https://github.com/bounswe/bounswe2023group3/wiki/Who-We-Are">Who We Are</a></summary>
+
+  - [Ali Üçer](https://github.com/bounswe/bounswe2023group3/wiki/About-Ali-%C3%9C%C3%A7er)
+  - [Alp Tuna](https://github.com/bounswe/bounswe2023group3/wiki/About-Alp-Tuna)
+  - [Batuhan Çetin](https://github.com/bounswe/bounswe2023group3/wiki/About-Batuhan-%C3%87etin)
+  - [Beyza Akçınar](https://github.com/bounswe/bounswe2023group3/wiki/About-Beyza-Ak%C3%A7%C4%B1nar)
+  - [Esad Yusuf Atik](https://github.com/bounswe/bounswe2023group3/wiki/About-Esad-Yusuf-Atik)
+  - [Faruk Yıldırım](https://github.com/bounswe/bounswe2023group3/wiki/About-Faruk-Y%C4%B1ld%C4%B1r%C4%B1m)
+  - [Hatice Serre Hakyemez](https://github.com/bounswe/bounswe2023group3/wiki/About-Hatice-Serra-Hakyemez)
+  - [Muhammet Batuhan İlhan](https://github.com/bounswe/bounswe2023group3/wiki/About-Muhammet-Batuhan-%C4%B0lhan)
+  - [Ozan Oytun Karakaya](https://github.com/bounswe/bounswe2023group3/wiki/About-Ozan-Oytun-Karakaya)
+  - [Said Hızlı](https://github.com/bounswe/bounswe2023group3/wiki/About-Sait-H%C4%B1zl%C4%B1)
+  - [Simar Achmet Kechagia](https://github.com/bounswe/bounswe2023group3/wiki/About-Simar-Achmet-Kechagia)
+</details>
+
+[Research](https://github.com/bounswe/bounswe2023group3/wiki/Research)
+
+<details>
+  <summary><a href="https://github.com/bounswe/bounswe2023group3/wiki/Meeting-Notes">Meeting Notes</a></summary>
+
+  - [05.03.2023](https://github.com/bounswe/bounswe2023group3/wiki/Meeting-Notes-of-05.03.2023)
+  - [08.03.2023](https://github.com/bounswe/bounswe2023group3/wiki/Meeting-Notes-of-08.03.2023)
+</details>
