@@ -57,6 +57,24 @@
   <li>There shall be an algorithm that calculates the contribution of the users to the collective estimate according to their prediction power score.</li>
 </ul>
 </details>
+<details> 
+<summary>2.5: Ranking System </summary>
+<ul>
+  <li>Platform shall include a ranking system based on general and tag specific ratings.</li>
+</ul>
+</details>
+<details> 
+<summary>2.6: Popular Section </summary>
+<ul>
+  <li>Platform should have a section called "popular" which shows the most popular polls in the platform.</li>
+</ul>
+</details>
+<details> 
+<summary>2.7: Poll Types </summary>
+<ul>
+  <li>There shall be different poll options in the platform such as true-false polls, multiple choice etc.</li>
+</ul>
+</details>
 <h1> Nonfunctional Requirements </h1>
 <details> 
 <summary>3.1: Privacy </summary>
