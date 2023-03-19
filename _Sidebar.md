@@ -16,8 +16,10 @@
   - [Said Hızlı](https://github.com/bounswe/bounswe2023group3/wiki/About-Sait-H%C4%B1zl%C4%B1)
   - [Simar Achmet Kechagia](https://github.com/bounswe/bounswe2023group3/wiki/About-Simar-Achmet-Kechagia)
 </details>
-[Software Requirements Speciﬁcation](https://github.com/bounswe/bounswe2023group3/wiki/Software-Requirements-Speciﬁcation)
+
 [Research](https://github.com/bounswe/bounswe2023group3/wiki/Research)
+
+[Software Requirements Speciﬁcation](https://github.com/bounswe/bounswe2023group3/wiki/Software-Requirements-Speciﬁcation)
 
 <details>
   <summary><a href="https://github.com/bounswe/bounswe2023group3/wiki/Meeting-Notes">Meeting Notes</a></summary>
