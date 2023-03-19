@@ -62,8 +62,8 @@
 <summary>3.1: Privacy </summary>
 <ul>
   <li>The platform shall comply with the rules specified by KVKK and GDPR.</li>
-<li>Users shall agree to the Privacy Policy and Terms of Service before signing up.</li>
-<li>The platform shall comply with the rules specified by KVKK and GDPR.</li>
+  <li>Users shall agree to the Privacy Policy and Terms of Service before signing up.</li>
+  <li>If the Privacy Policy changes, users must be notified about it.</li>
 </ul>
 </details>
 
