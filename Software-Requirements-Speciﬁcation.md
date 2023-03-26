@@ -1,3 +1,15 @@
+<h1> Glossary </h1>
+<ul>
+<li><b>Guest:</b> Guests are people who visit our page but don't have any account or have an account but are not yet authenticated.</li>
+<li><b>User:</b> Users are people who have an account and are authenticated in the platform.</li>
+<li><b>Moderator:</b> Moderators are users with additional privileges. Such privilages include but are not limited to approving/disapproving poll creation requests, banning users and seeing some statistics which are hidden to regular users.</li>
+ <li><b>Poll:</b> Polls are the main element of our platform. A poll consists of a question whose answer is not known and will be settled in the future. Possible options are listed as an answer.</li>
+<li><b>Tag:</b> Tags are the topics used to classify polls and organize the platform. Politics and sports can be given as an example. Each poll includes at least one tag. </li>
+<li><b>Rating:</b> Ratings are the performance score of the users. They increase and decrease according to the answers of the users in the polls. Details of the rating calculation algorithm are to be determined.</li>
+<li><b>Poll Creation Request:</b> Users are not allowed to open a poll directly. The poll should be first reviewed by the moderator. Therefore, poll creation requests are the polls opened by users but waiting to be approved by a moderator to be shown in the platform.</li>
+<li><b>Outcome Result Request:</b> Similar to the poll creation requests, outcome of a poll is settled once moderator approves the outcome result request of the user who opened the poll.</li>
+</ul>
+
 <h1> Functional Requirements </h1>
 <h2> User Requirements </h2>
 <details> 
