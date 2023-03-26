@@ -1,7 +1,35 @@
 Welcome to the bounswe 2023 group3 wiki!
+## 🔭  About Project ##
+A platform where users open “polls” for the other users (and themselves) to make predictions about the properties of events that will be settled in the future. Predictions are evaluated for their accuracy once the property they guess is settled, which then counts towards the rating of its user. Events are to be tagged/categorized, and consequently, users’ scores will also be tagged/categorized. Users may or may not be able to control the public availability of the collective estimate of the properties before they are settled, which is one of the many design decisions the team should make. Profile badges, achievements, and other social features are some others to be considered alongside the scores to hook the users in.
 
-### [Who We Are](./Who-We-Are)
-### [Software Requirements Speciﬁcation](./Software-Requirements-Speciﬁcation)
-### [Research](./Research)
-### [Meeting Notes](./Meeting-Notes)
+## 🖥️  Project Links ##
+
+### [Research](https://github.com/bounswe/bounswe2023group3/wiki/Research)
+### [Software Requirements Speciication](https://github.com/bounswe/bounswe2023group3/wiki/Software-Requirements-Speci%EF%AC%81cation)
+
+## 📝  Meeting Notes ##
+
+* [Meeting #1 - 05.03.2023](https://github.com/bounswe/bounswe2023group3/wiki/Meeting-Notes-of-05.03.2023)
+* [Meeting #2 - 08.03.2023](https://github.com/bounswe/bounswe2023group3/wiki/Meeting-Notes-of-08.03.2023)
+* [Meeting #3 - 15.03.2023](https://github.com/bounswe/bounswe2023group3/wiki/Meeting-Notes-of-15.03.2023)
+* [Meeting #4 - 18.03.2023](https://github.com/bounswe/bounswe2023group3/wiki/Meeting-Notes-of-18.03.2023)
+* [Meeting #5 - 22.03.2023](https://github.com/bounswe/bounswe2023group3/wiki/Meeting-Notes-of-22.03.2023)
+
+## 🎓 Team Members ##
+
+- [Ali Üçer](https://github.com/bounswe/bounswe2023group3/wiki/About-Ali-%C3%9C%C3%A7er)
+- [Alp Tuna](https://github.com/bounswe/bounswe2023group3/wiki/About-Alp-Tuna)
+- [Batuhan Çetin](https://github.com/bounswe/bounswe2023group3/wiki/About-Batuhan-%C3%87etin)
+- [Beyza Akçınar](https://github.com/bounswe/bounswe2023group3/wiki/About-Beyza-Ak%C3%A7%C4%B1nar)
+- [Esad Yusuf Atik](https://github.com/bounswe/bounswe2023group3/wiki/About-Esad-Yusuf-Atik)
+- [Faruk Yıldırım](https://github.com/bounswe/bounswe2023group3/wiki/About-Faruk-Y%C4%B1ld%C4%B1r%C4%B1m)
+- [Hatice Serra Hakyemez](https://github.com/bounswe/bounswe2023group3/wiki/About-Hatice-Serra-Hakyemez)
+- [Muhammet Batuhan İlhan](https://github.com/bounswe/bounswe2023group3/wiki/About-Muhammet-Batuhan-%C4%B0lhan)
+- [Ozan Oytun Karakaya](https://github.com/bounswe/bounswe2023group3/wiki/About-Ozan-Oytun-Karakaya)
+- [Sait Hızlı](https://github.com/bounswe/bounswe2023group3/wiki/About-Sait-H%C4%B1zl%C4%B1)
+- [Simar Achmet Kechagia](https://github.com/bounswe/bounswe2023group3/wiki/About-Simar-Achmet-Kechagia)
+
+
+
+
 
