@@ -6,6 +6,7 @@ A platform where users open “polls” for the other users (and themselves) to 
 
 ### [Research](https://github.com/bounswe/bounswe2023group3/wiki/Research)
 ### [Software Requirements Speciication](https://github.com/bounswe/bounswe2023group3/wiki/Software-Requirements-Speci%EF%AC%81cation)
+### [Mockups](https://github.com/bounswe/bounswe2023group3/wiki/Mockups)
 
 ## 📝  Meeting Notes ##
 
