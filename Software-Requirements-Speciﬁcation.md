@@ -35,8 +35,7 @@
   <li>1.3.5: Users should be able to report inappropriate prediction polls or if he/she believes there is an error with the reported event outcome.</li>
   <li>1.3.6: Users shall be able to vote and open polls anonymously if they want.</li>
   <li>1.3.7: Users should be able to follow each other.</li>
-  <li>1.3.8: Users should be able to chat privately with each other.</li>
-  <li>1.3.9: Users shall be able to send the outcome result request of a poll they created to the moderators. This outcome result request should consist of the outcome, and the reference of the outcome so that a moderator can check and approve/disapprove it easily.</li>
+  <li>1.3.8: Users shall be able to send the outcome result request of a poll they created to the moderators. This outcome result request should consist of the outcome, and the reference of the outcome so that a moderator can check and approve/disapprove it easily.</li>
 </ul>
 </details>
 <details> 
