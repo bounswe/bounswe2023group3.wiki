@@ -1,13 +1,13 @@
 <h1> Glossary </h1>
 <ul>
-<li><b>Guest:</b> Guests are people who visit our page but don't have any account or have an account but are not yet authenticated.</li>
+<li><b>Guest:</b> Guests are people who visit the platform but don't have an account or who have an account but are not yet authenticated.</li>
 <li><b>User:</b> Users are people who have an account and are authenticated in the platform.</li>
-<li><b>Moderator:</b> Moderators are users with additional privileges. Such privilages include but are not limited to approving/disapproving poll creation requests, banning users and seeing some statistics which are hidden to regular users.</li>
- <li><b>Poll:</b> Polls are the main element of our platform. A poll consists of a question whose answer is not known and will be settled in the future. Possible options are listed as an answer.</li>
-<li><b>Tag:</b> Tags are the topics used to classify polls and organize the platform. Politics and sports can be given as an example. Each poll includes at least one tag. </li>
-<li><b>Rating:</b> Ratings are the performance score of the users. They increase and decrease according to the answers of the users in the polls. Details of the rating calculation algorithm are to be determined.</li>
-<li><b>Poll Creation Request:</b> Users are not allowed to open a poll directly. The poll should be first reviewed by the moderator. Therefore, poll creation requests are the polls opened by users but waiting to be approved by a moderator to be shown in the platform.</li>
-<li><b>Outcome Result Request:</b> Similar to the poll creation requests, outcome of a poll is settled once moderator approves the outcome result request of the user who opened the poll.</li>
+<li><b>Moderator:</b> Moderators are users with additional privileges. Such privileges include but are not limited to approving/disapproving poll creation and outcome verification requests, banning users, and seeing some statistics which are hidden to regular users.</li>
+ <li><b>Poll(Prediction Poll):</b> Polls are the main element of our platform. A poll consists of a question whose answer is not known at the moment but is most likely to be known in the future. Possible options are listed for users to choose as answers.</li>
+<li><b>Tag:</b> Tags are the topics used to classify polls and ratings in the platform. Politics and sports can be given as examples. Each poll includes at least one tag. </li>
+<li><b>Rating:</b> Ratings are the performance scores of users. They increase and decrease according to the accuracy of the users' choices in the polls. Details of the rating calculation algorithm are to be determined.</li>
+<li><b>Poll Creation Request:</b> Users are not allowed to open a poll and post it directly. The poll should be reviewed and verified first by a moderator. Therefore, poll creation requests are the polls that have been created by users but are waiting to be approved by a moderator before they are shown in the platform.</li>
+<li><b>Outcome Verification Request:</b> Similar to poll creation requests, the outcome of a poll is settled once a moderator approves the outcome verification request of the user who created the poll.</li>
 </ul>
 
 <h1> Functional Requirements </h1>
@@ -21,21 +21,27 @@
 <details> 
 <summary>1.2: Guest Actions </summary>
 <ul>
-  <li>1.2.1: Guests shall be able to view polls, comments, tags and profile page of the users.</li>
-  <li>1.2.2: Guests shall not be able to send prediction poll request, comment, follow users and chat with users.(i.e They can't change the state of the web page)</li>
+  <li>1.2.1: Guests shall be able to view polls on the platform.</li>
+  <li>1.2.2: Guests shall be able to view comments and tags on the polls.</li>
+  <li>1.2.3: Guests shall be able to view the profile pages of users.</li>
+  <li>1.2.4: Guests shall not be able to send poll creation and outcome verification requests.</li>
+  <li>1.2.5: Guests shall not be able to vote in prediction polls, like polls, or comment on polls.</li>
+  <li>1.2.6: Guests shall not be able to follow users.</li>
 </ul>
 </details>
 <details> 
 <summary>1.3: User Actions </summary>
 <ul>
   <li>1.3.1: Users shall be able to vote in prediction polls.</li>
-  <li>1.3.2: Users shall be able to send prediction poll creation requests to moderator users. They shall provide a deadline for the prediction poll voting and they shall provide the prediction poll creation request with at least one tag.</li>
-  <li>1.3.3: Users should be able to comment on the prediction polls.</li>
-  <li>1.3.4: Users should be able to express like or dislike for a prediction poll.</li>
-  <li>1.3.5: Users should be able to report inappropriate prediction polls or if he/she believes there is an error with the reported event outcome.</li>
-  <li>1.3.6: Users shall be able to vote and open polls anonymously if they want.</li>
-  <li>1.3.7: Users should be able to follow each other.</li>
-  <li>1.3.8: Users shall be able to send the outcome result request of a poll they created to the moderators. This outcome result request should consist of the outcome, and the reference of the outcome so that a moderator can check and approve/disapprove it easily.</li>
+  <li>1.3.2: Users should be able to comment on a prediction poll.</li>
+  <li>1.3.3: Users should be able to like a prediction poll.</li>
+  <li>1.3.4: Users should be able to comment on a comment on a poll.</li>
+  <li>1.3.5: Users should be able to like a comment on a poll.</li>
+  <li>1.3.6: Users should be able to report a poll to the moderators if they find the content of the poll to be inappropriate or if they think there is an error with the reported event outcome.</li>
+  <li>1.3.7: Users shall be able to post a poll or vote in polls anonymously if they want.</li>
+  <li>1.3.8: Users should be able to follow other users.</li>
+  <li>1.3.9: Users shall be able to send prediction poll creation requests to moderator users. They shall provide a deadline for the prediction poll voting. They shall provide the prediction poll creation request with at least one tag.</li>
+  <li>1.3.10: Users shall be able to send the outcome verification request of a poll they created to the moderators. This outcome verification request should consist of the outcome and the reference of the outcome so that a moderator can check and verify the result of the poll.</li>
 </ul>
 </details>
 <details> 
@@ -43,9 +49,9 @@
 <ul>
   <li>1.4.1: Moderators shall be able to inspect the prediction poll creation requests of the users.</li>
   <li>1.4.2: Moderators shall approve/disapprove the prediction poll creation requests of the users.</li>
-  <li>1.4.3: Moderators shall be able to check and approve/disapprove the outcome result request of the users.</li>
-  <li>1.4.4: Moderators shall be able to modify the tags of the prediction poll. </li>
-  <li>1.4.5: Moderators shall give their reasons for disapproval to the users.</li>
+  <li>1.4.3: Moderators shall be able to check and approve/disapprove the outcome result requests of the users.</li>
+  <li>1.4.4: Moderators shall be able to modify the tags of a prediction poll creation request. </li>
+  <li>1.4.5: Moderators shall provide their reasons for disapproval of a poll creation request to the user who has sent the request.</li>
   <li>1.4.6: Moderators should be able to ban users who misbehave/get reported.</li>
 </ul>
 </details>
@@ -53,7 +59,7 @@
 <details> 
 <summary>2.1: Rating </summary>
 <ul>
-  <li>2.1.1: The system shall calculate the weight of the event and add/distract it to/from the rating of the user after the event's outcome is settled.</li>
+  <li>2.1.1: The system shall calculate the weight of the event and add/subtract it to/from the rating of the user after the event's outcome is settled.</li>
 </ul>
 </details>
 <details> 
@@ -77,27 +83,27 @@
 <details> 
 <summary>2.5: Ranking System </summary>
 <ul>
-  <li>2.5.1: Platform shall include a ranking system based on general and tag specific ratings.</li>
+  <li>2.5.1: The platform shall include a ranking system based on general and tag specific ratings.</li>
 </ul>
 </details>
 <details> 
-<summary>2.6: Popular Section </summary>
+<summary>2.6: Trending Section </summary>
 <ul>
-  <li>2.6.1: Platform should have a section called "popular" which shows the most popular polls in the platform.</li>
+  <li>2.6.1: The platform should have a section called "trending" which includes the most popular polls in the platform.</li>
 </ul>
 </details>
 <details> 
 <summary>2.7: Poll Types </summary>
 <ul>
-  <li>2.7.1: There shall be different poll options in the platform such as true-false polls, multiple choice etc.</li>
+  <li>2.7.1: There shall be different poll type options in the platform such as yes-no polls, true-false polls, multiple choice polls etc.</li>
 </ul>
 </details>
 <h1> Nonfunctional Requirements </h1>
 <details> 
 <summary>3.1: Portability </summary>
 <ul>
-  <li>3.1.1: People should be able to access webpage of the platform from commonly used browsers such as Chrome, Safari, Firefox and Internet Explorer. UI,UX and performance should not be effected much from browser to browser.</li>
-  <li>3.1.2: Mobile App should be supported on all Android versions later than Android 13 without any UI,UX or performance issues.</li>
+  <li>3.1.1: People should be able to access the platform's webpage from commonly used browsers such as Chrome, Safari, Firefox, and Internet Explorer. UI, UX, and performance should not be affected much from browser to browser.</li>
+  <li>3.1.2: The mobile App should be supported on all Android versions later than Android 13 without any UI, UX or performance issues.</li>
 </ul>
 </details>
 <details> 
@@ -105,7 +111,7 @@
 <ul>
   <li>3.2.1: The platform shall comply with the rules specified by KVKK and GDPR.</li>
   <li>3.2.2: Users shall agree to the Privacy Policy and Terms of Service before signing up.</li>
-  <li>3.2.3: If the Privacy Policy changes, users must be notified about it.</li>
+  <li>3.2.3: If the Privacy Policy changes, users must be notified about the changes.</li>
 </ul>
 </details>
 <details> 
