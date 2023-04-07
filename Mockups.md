@@ -10,7 +10,7 @@
 <h2> Poll Creation Request </h2>
 <img width="657" alt="image" src="https://user-images.githubusercontent.com/93255363/230602312-3fa5b2dd-cc6b-48ac-997e-23101e6aa202.png">
 <h2> Moderator's View of Pending Requests </h2>
-<img width="577" alt="image" src="https://user-images.githubusercontent.com/93255363/230603851-4d90bc6a-78ac-4091-b45c-a30e0b484d21.png">
+<img width="657" alt="image" src="https://user-images.githubusercontent.com/93255363/230603851-4d90bc6a-78ac-4091-b45c-a30e0b484d21.png">
 <h2> Approval Screen Of The Moderator </h2>
 <img width="657" alt="image" src="https://user-images.githubusercontent.com/93255363/230602447-20865ee0-2a0a-4e04-8510-e3d4840b467b.png">
 
