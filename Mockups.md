@@ -1,11 +1,16 @@
 <h2> Home Page </h2>
-<img src=https://user-images.githubusercontent.com/94313316/228033265-90a87c6b-64b8-4735-b010-edc7e216c3ac.png height=705 widgth=657>
+<img width="657" alt="image" src="https://user-images.githubusercontent.com/93255363/230604980-4c806ef5-5dfd-4af5-99cb-4473763673fc.png">
+<img width="657" alt="image" src="https://user-images.githubusercontent.com/93255363/230604550-a99ccc01-6798-4bf7-bbb3-47218c2eb92d.png">
 <h2> Detailed View Of A Poll </h2>
-<img src=https://user-images.githubusercontent.com/94313316/228033400-45ceb655-530b-44cb-8cf1-109bacd64eb5.png height=705 widgth=657>
+<img width="657" alt="image" src="https://user-images.githubusercontent.com/93255363/230603139-c6275c6d-7a74-4270-b44b-9817e4896f07.png">
+<h2> Profile of Another User </h2>
+<img width="657" alt="image" src="https://user-images.githubusercontent.com/93255363/230604715-fdc2e817-4921-4976-a8ae-bfded8b9e4e5.png">
+<h2> User's Own Profile </h2>
+<img width="657" alt="image" src="https://user-images.githubusercontent.com/93255363/230604875-c9183c5a-0596-4e7f-b11b-0020a14ae85b.png">
 <h2> Poll Creation Request </h2>
-<img src=https://user-images.githubusercontent.com/94313316/228033632-80ca33a8-6fc1-447d-a98b-95cda1f65ede.png height=705 widgth=657>
+<img width="657" alt="image" src="https://user-images.githubusercontent.com/93255363/230602312-3fa5b2dd-cc6b-48ac-997e-23101e6aa202.png">
+<h2> Moderator's View of Pending Requests </h2>
+<img width="577" alt="image" src="https://user-images.githubusercontent.com/93255363/230603851-4d90bc6a-78ac-4091-b45c-a30e0b484d21.png">
 <h2> Approval Screen Of The Moderator </h2>
-<img src=https://user-images.githubusercontent.com/94313316/228033756-8f251224-8986-4f78-a1fa-5e12b550179e.png height=705 widgth=657>
-<h2> User Profile </h2>
-<img src=https://user-images.githubusercontent.com/94313316/228033825-7dfb05e3-9dbf-4d61-b72e-5aa8b178244d.png height=705 widgth=657>
+<img width="657" alt="image" src="https://user-images.githubusercontent.com/93255363/230602447-20865ee0-2a0a-4e04-8510-e3d4840b467b.png">
 
