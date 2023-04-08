@@ -8,6 +8,10 @@ A platform where users open “polls” for the other users (and themselves) to 
 ### [Software Requirements Specification](https://github.com/bounswe/bounswe2023group3/wiki/Software-Requirements-Speci%EF%AC%81cation)
 ### [Mockups](https://github.com/bounswe/bounswe2023group3/wiki/Mockups)
 
+## 📈 Diagrams ##
+### [Class Diagram](https://github.com/bounswe/bounswe2023group3/wiki/Class-Diagram)
+### Use Case Diagram
+### Sequence Diagram
 ## 📝  Meeting Notes ##
 
 * [Meeting #1 - 05.03.2023](https://github.com/bounswe/bounswe2023group3/wiki/Meeting-Notes-of-05.03.2023)
