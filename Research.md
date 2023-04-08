@@ -122,8 +122,11 @@ CleanCode repository is about the software engineering principles, from Robert C
 
 ### Comments on the repo
 * I chose this repo for a few reasons:
-  * I believe that a code written in a ‘clean’ manner provides great help, and it is a must-learn skill for developers. So, I think this repository is useful for so many people, including myself. 
+  * I believe that a code written in a ‘clean’ manner provides great help, and it is a must-learn skill for developers. So, I think this repository is useful for so many developers, including myself. 
   * I also like that it is very inclusive since the translations for most of the other languages are available.
+* Some remarks:
+  * In my opinion, the repo would have been more organized and practical if Wiki were used for documenting the content instead of keeping them all in the README page. It would be much easier to navigate and find a specific topic. 
+  * Issues on the repo do not contain detailed explanations about the problems, and issue titles are usually very short and ambiguous. Also, most of the time, they are not assigned to any users.
 
 You can check out the Clean Code JavaScript repo [here](https://github.com/ryanmcdermott/clean-code-javascript).
 
