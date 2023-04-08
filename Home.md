@@ -8,7 +8,7 @@ A platform where users open “polls” for the other users (and themselves) to 
 ### [Software Requirements Specification](https://github.com/bounswe/bounswe2023group3/wiki/Software-Requirements-Speci%EF%AC%81cation)
 ### [Mockups](https://github.com/bounswe/bounswe2023group3/wiki/Mockups)
 
-## 📈 Diagrams ##
+## 📈 UML Diagrams ##
 ### [Class Diagram](https://github.com/bounswe/bounswe2023group3/wiki/Class-Diagram)
 ### Use Case Diagram
 ### Sequence Diagram
