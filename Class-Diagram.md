@@ -1,4 +1,4 @@
-###  Welcome to our class diagram page! You can find our class diagram below.
+Welcome to our class diagram page! You can find our class diagram below.
 <br>
 <br>
 <br>
