@@ -20,6 +20,9 @@ A platform where users open “polls” for the other users (and themselves) to 
 * [Meeting #4 - 18.03.2023](https://github.com/bounswe/bounswe2023group3/wiki/Meeting-Notes-of-18.03.2023)
 * [Meeting #5 - 22.03.2023](https://github.com/bounswe/bounswe2023group3/wiki/Meeting-Notes-of-22.03.2023)
 * [Meeting #6 - 30.03.2023](https://github.com/bounswe/bounswe2023group3/wiki/Meeting-Notes-of-30.03.2023)
+* [Meeting #7 - 05.04.2023](https://github.com/bounswe/bounswe2023group3/wiki/Meeting-Notes-of-05.04.2023)
+* [Meeting #8 - 06.04.2023](https://github.com/bounswe/bounswe2023group3/wiki/Meeting-Notes-of-06.04.2023)
+
 
 
 ## 🎓 Team Members ##
