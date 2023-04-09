@@ -31,13 +31,15 @@
 ## 1. Executive Summary
 ### 1.1. Introduction
 
-A platform where users open “polls” for the other users (and themselves) to make predictions about the properties of events that will be settled in the future. Predictions are evaluated for their accuracy once the property they guess is settled, which then counts towards the rating of its user. Events are to be tagged/categorized, and consequently, users’ scores will also be tagged/categorized. Users may or may not be able to control the public availability of the collective estimate of the properties before they are settled, which is one of the many design decisions the team should make. Profile badges, achievements, and other social features are some others to be considered alongside the scores to hook the users in.
+Our project is about a platform where users open “polls” for the other users (and themselves) to make predictions about the properties of events that will be settled in the future. Predictions are evaluated for their accuracy once the property they guess is settled, which then counts towards the rating of its user. Events are to be tagged/categorized, and consequently, users’ scores will also be tagged/categorized. Users may or may not be able to control the public availability of the collective estimate of the properties before they are settled, which is one of the many design decisions the team should make. Profile badges, achievements, and other social features are some others to be considered alongside the scores to hook the users in.
 
 ### 1.2. Project Status
+A good project requires detailed and careful preperation before the actual implemention starts. With this in mind, we have focused on the requirements, design and planning parts of our project so far, and we are building the base of our project step by step with care. The implemention of the project hasn't started yet and we are working on the designing process. Our collective work up to now can be mainly listed as below: 
+   
 - We created a Wiki page
-- Everyone created their own AboutMe Page
+- Everyone created their own About Me Page
 - To communicate easier, we created a Discord channel
-- We created a ReadMe page
+- We created a Read Me page
 - To share files easier, we created a Google Drive folder
 - We discussed about the requirements and the aim of the project
 - We selected a communicator and a not taker of the meetings
@@ -48,38 +50,47 @@ A platform where users open “polls” for the other users (and themselves) to 
 - We assigned the task which is creating the milestone 1 report to group members
 
 ### 1.3. Future Plans
-In the future of our project, we plan to revise our project requirements, and other design drafts. Later, we will continue assigning different parts of the project to the group members and specialize further about the project. After the completion of the design process, we will begin with implementation.
+In the future of our project, we plan to revise, hence extend our project requirements, and other design drafts. Later, we will continue assigning different parts of the project to the group members and specialize further about the project. We will be identifying and allocating some major tasks related to our system, continue planning and making milestones. After the completion of all the design and planning processes, we will begin with the implementation.
 
 *** 
 
 ## 2. List and Status of Deliverables
-- [Git Researches and Favorite Repos](https://github.com/bounswe/bounswe2023group3/wiki/Research)
-- [About Me](https://github.com/bounswe/bounswe2023group3/wiki/Who-We-Are)
-- [Requirements](https://github.com/bounswe/bounswe2023group3/wiki/Software-Requirements-Speci%EF%AC%81cation)
-- [Mockups](https://github.com/bounswe/bounswe2023group3/wiki/Mockups)
-- [Class Diagram](https://github.com/bounswe/bounswe2023group3/wiki/Class-Diagram)
-- [Sequence Diagram](https://github.com/bounswe/bounswe2023group3/wiki/Sequence-Diagram)
-- [Use Case Diagram](https://github.com/bounswe/bounswe2023group3/issues/29)
+- [Git Researches and Favorite Repos](https://github.com/bounswe/bounswe2023group3/wiki/Research) : Completed
+- [About Me](https://github.com/bounswe/bounswe2023group3/wiki/Who-We-Are) : Completed
+- [Requirements](https://github.com/bounswe/bounswe2023group3/wiki/Software-Requirements-Speci%EF%AC%81cation) : Completed
+- [Mockups](https://github.com/bounswe/bounswe2023group3/wiki/Mockups) : Completed
+- [Class Diagram](https://github.com/bounswe/bounswe2023group3/wiki/Class-Diagram) : Completed
+- [Sequence Diagram](https://github.com/bounswe/bounswe2023group3/wiki/Sequence-Diagram) : Completed
+- [Use Case Diagram](https://github.com/bounswe/bounswe2023group3/issues/29) : Completed
 
 ***
 
 ## 3. Evaluation of the Status of Deliverables
+### Project Repository
+### Requirements
+### Mockups
+### UML Design Documents
+### Project Plan
+### RAM
+### Communication Plan
+### Milestone Report
+
 
 ***
 
 ## 4. Evaluation of Tools and Processes
 ### Github
-We used github to upload our complete tasks to github, created relevant issues, communicate with each other and revise our works.
+We used github to upload our complete tasks, create relevant issues, communicate with each other and revise our works. We have been managing our project through github, and with this platform we can easily track the status of each task related to the project, assign ourselves or other group members some tasks, or see the updates on the project. Github makes the process of developing a group project smoother, and helps us with its user friendly interface. 
 ### Discord
-We used the server created for the course to communicate with the teaching assistant and with each other. Then we created our own group server and created different channels for different topics.
+We used the server created for the course to communicate with the teaching assistant and with each other. Then we created our own group server and made different channels for different topics. Discord was used as the basis for our written communication, and we kept each other updated through here. 
 ### Canva
-We used Canva to prepare our Mockups for the Home Page, Detailed View Of A Poll, Profile of Another User, User's Own Profile, Poll Creation Request, Moderator's View of Pending Requests and Moderator's View of Pending Requests.
-### LucidChart
-We created the Use Case, Class and Sequence diagrams of our project through LucidChart.
+We used Canva to prepare our Mockups for the Home Page, Detailed View Of A Poll, Profile of Another User, User's Own Profile, Poll Creation Request, Moderator's View of Pending Requests and Moderator's View of Pending Requests. We chose Canva, because with this platform we can easily create some simple user interfaces. Canva helped us in visiualising our project better, revise our requirement ideas and it made the later design process faster.  
+### Draw.io
+We created the Use Case, Class and Sequence diagrams of our project through draw.io. Draw.io is a common platform for creating UML diagrams and has very useful tools. This platform gives our diagrams a more standard and professional look.
 ### Whatsapp
-We used Whatsapp for fast communication, and to arrange meeting times.
+We used Whatsapp mainly for fast communication, and to arrange the meeting times.
 ### Google Drive
-We created a Google Drive folder to share our documents with the group members.
+We created a Google Drive folder to share our documents with the group members. We can see our common work through Github easily, but Google Drive was also used to make quick uploads of drafts to a common folder.
 
 ***
 
