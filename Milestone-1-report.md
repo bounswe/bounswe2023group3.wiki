@@ -52,5 +52,20 @@ In the future of our project, we plan to revise our project requirements, and ot
 - [Use Case Diagram](https://github.com/bounswe/bounswe2023group3/issues/29)
 
 3. Evaluation of the Status of Deliverables
+
+
 4. Evaluation of Tools and Processes
+4.1. Github
+We used github to upload our complete tasks to github, created relevant issues, communicate with each other and revise our works.
+4.2. Discord
+We used the server created for the course to communicate with the teaching assistant and with each other. Then we created our own group server and created different channels for different topics.
+4.3. Canva
+We used Canva to prepare our Mockups for the Home Page, Detailed View Of A Poll, Profile of Another User, User's Own Profile, Poll Creation Request, Moderator's View of Pending Requests and Moderator's View of Pending Requests.
+4.4. LucidChart
+We created the Use Case, Class and Sequence diagrams of our project through LucidChart.
+4.5. Whatsapp
+We used Whatsapp for fast communication, and to arrange meeting times.
+4.6. Google Drive
+We created a Google Drive folder to share our documents with the group members.
+
 5. Individual Contribution Reports
