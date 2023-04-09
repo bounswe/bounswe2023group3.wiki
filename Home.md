@@ -41,5 +41,8 @@ A platform where users open “polls” for the other users (and themselves) to 
 
 
 
+## Milestone Deliverables ##
+
+
 
 
