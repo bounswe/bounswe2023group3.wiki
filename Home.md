@@ -11,7 +11,7 @@ A platform where users open “polls” for the other users (and themselves) to 
 ## 📈 UML Diagrams ##
 ### [Class Diagram](https://github.com/bounswe/bounswe2023group3/wiki/Class-Diagram)
 ### Use Case Diagram
-### Sequence Diagram
+### [Sequence Diagram](https://github.com/bounswe/bounswe2023group3/wiki/Sequence-Diagram)
 ## 📝  Meeting Notes ##
 
 * [Meeting #1 - 05.03.2023](https://github.com/bounswe/bounswe2023group3/wiki/Meeting-Notes-of-05.03.2023)
