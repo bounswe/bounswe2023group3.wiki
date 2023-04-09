@@ -20,9 +20,9 @@
 ## Table of Contents
 
 - 1. Executive Summary
-  - 1.1. Introduction
-  - 1.2. Project Status
-  - 1.3. Future Plans
+  - 1.1 Introduction
+  - 1.2 Project Status
+  - 1.3 Future Plans
 - 2. List and Status of Deliverables
 - 3. Evaluation of the Status of Deliverables
 - 4. Evaluation of Tools and Processes
