@@ -32,4 +32,7 @@
   - [18.03.2023](https://github.com/bounswe/bounswe2023group3/wiki/Meeting-Notes-of-18.03.2023)
   - [22.03.2023](https://github.com/bounswe/bounswe2023group3/wiki/Meeting-Notes-of-22.03.2023)
   - [30.03.2023](https://github.com/bounswe/bounswe2023group3/wiki/Meeting-Notes-of-30.03.2023)
+  - [05.04.2023](https://github.com/bounswe/bounswe2023group3/wiki/Meeting-Notes-of-05.04.2023)
+  - [06.04.2023](https://github.com/bounswe/bounswe2023group3/wiki/Meeting-Notes-of-06.04.2023)
+
 </details>
