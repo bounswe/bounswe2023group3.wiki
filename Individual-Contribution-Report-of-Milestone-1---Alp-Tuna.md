@@ -7,7 +7,7 @@ Hello everyone! I am Alp from CMPE352 Group3 Prediction Poll. You can learn more
 * I am the communicator of our group. I contacted with our boss(i.e TA Utkan) several times and arranged a meeting for our group.
 * I have been assigned to create the README of our page. 
 * I have been assigned to create the first draft of our glossary to enhance the efficiency of our discussion.
-* I have been assigned together with Simar Ahmet Kaya to document our class diagrams on a digital platform.
+* I have been assigned together with Simar Achmet Kechagia to document our class diagrams on a digital platform.
 * I have been assigned to review mockup designs created by other team members.
 * I have been assigned to come up with comprehensive non-functional requirements for our project and documenting them. These requirements laid the foundation of our discussions before deciding on the actual ones, therefore my task's aim was mainly
 helping the general discussion more efficient by starting with a draft.
@@ -25,7 +25,7 @@ helping the general discussion more efficient by starting with a draft.
 * I took an active role on the meeting in which we discussed the structure of our mockups, I didn't take any active role on documentation of those tasks. 
 * Our wiki page was unorganized and hard to follow. I changed the design and made it easy to follow. [Link](https://github.com/bounswe/bounswe2023group3/issues/19)
 * I have reviewed and gave feedback to our team members about mockups. After my feedback, we made minor changes such as the placement of leaderboard.
-* I took an active role on the meeting in which we decided the structure of our UML Diagrams. With Simar Ahmet Kaya, we documented our class diagram with the help of an online tool. I published it on github. [Link](https://github.com/bounswe/bounswe2023group3/issues/31)
+* I took an active role on the meeting in which we decided the structure of our UML Diagrams. With Simar Achmet Kechagia, we documented our class diagram with the help of an online tool. I published it on github. [Link](https://github.com/bounswe/bounswe2023group3/issues/31)
 
 ## :triangular_flag_on_post: Management Related Significant Issues
 
