@@ -87,6 +87,8 @@ We designed UML diagrams for our system to help us in the implentation step our 
 We also created a sequence diagram by showing the sequence of how an action would go, how an actor, a class, and the database would be related to the action, and how an action would affect the status of the system. We created sequence diagrams about poll interaction actions, sign up and log in, poll filtering, poll creation process actions and so on.
 
 ### Project Plan
+<img width="613" alt="project plan" src="https://user-images.githubusercontent.com/77202451/230954584-4702dc36-228c-4c1e-ba6f-29fc145b453b.png">
+
 ### RAM
 ### Communication Plan
 On the first meeting of our group, we discussed the possible time slots/platforms of our future meetings. By time, we decided on our communication plan as such:
