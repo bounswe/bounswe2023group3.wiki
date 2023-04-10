@@ -25,6 +25,8 @@
 
 [Project Plan](https://github.com/bounswe/bounswe2023group3/wiki/Project-Plan)
 
+[RAM](https://github.com/bounswe/bounswe2023group3/wiki/Responsibility-Assignment-Matrix)
+
 [Software Requirements Speciﬁcation](https://github.com/bounswe/bounswe2023group3/wiki/Software-Requirements-Speciﬁcation)
 
 [Mockups](https://github.com/bounswe/bounswe2023group3/wiki/Mockups)
