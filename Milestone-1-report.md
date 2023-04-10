@@ -95,9 +95,9 @@ On the first meeting of our group, we discussed the possible time slots/platform
 - Weekly meetings: Face to Face/Discord(Wednesday 20.00)
 - Fast Communication: Whatsapp(Whenever)
 - Project Updates: Github(Almost Daily)
+- Our communication plan can be found [here](https://github.com/bounswe/bounswe2023group3/wiki/Communication-Plan).
 ### Milestone Report
 On our first milestone report, we introduce ourselves and our project, present our current deliverables, evaluate each step on our way here, make a general evaluation, and report our contributions.
-
 
 ***
 
