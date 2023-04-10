@@ -90,6 +90,7 @@ We also created a sequence diagram by showing the sequence of how an action woul
 Our project plan can be found [here](https://github.com/bounswe/bounswe2023group3/wiki/Project-Plan)
 
 ### RAM
+Our Responsibility Assignment Matrix can be found [here](https://github.com/bounswe/bounswe2023group3/wiki/Responsibility-Assignment-Matrix).
 ### Communication Plan
 On the first meeting of our group, we discussed the possible time slots/platforms of our future meetings. By time, we decided on our communication plan as such:
 - Weekly meetings: Face to Face/Discord(Wednesday 20.00)
