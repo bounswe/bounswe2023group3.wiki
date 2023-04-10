@@ -20,9 +20,9 @@
 ## Table of Contents
 
 - [Executive Summary](https://github.com/bounswe/bounswe2023group3/wiki/Milestone-1-report#1-executive-summary)
-  - [Introduction](https://github.com/bounswe/bounswe2023group3/wiki/Milestone-1-report#11-introduction)
-  - [Project Status](https://github.com/bounswe/bounswe2023group3/wiki/Milestone-1-report#12-project-status)
-  - [Future Plans](https://github.com/bounswe/bounswe2023group3/wiki/Milestone-1-report#13-future-plans)
+- [Introduction](https://github.com/bounswe/bounswe2023group3/wiki/Milestone-1-report#11-introduction)
+- [Project Status](https://github.com/bounswe/bounswe2023group3/wiki/Milestone-1-report#12-project-status)
+- [Future Plans](https://github.com/bounswe/bounswe2023group3/wiki/Milestone-1-report#13-future-plans)
 - [List and Status of Deliverables](https://github.com/bounswe/bounswe2023group3/wiki/Milestone-1-report#2-list-and-status-of-deliverables)
 - [Evaluation of the Status of Deliverables](https://github.com/bounswe/bounswe2023group3/wiki/Milestone-1-report#3-evaluation-of-the-status-of-deliverables)
 - [Evaluation of Tools and Processes](https://github.com/bounswe/bounswe2023group3/wiki/Milestone-1-report#4-evaluation-of-tools-and-processes)
