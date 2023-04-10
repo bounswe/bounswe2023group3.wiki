@@ -7,6 +7,8 @@ A platform where users open “polls” for the other users (and themselves) to 
 ### [Research](https://github.com/bounswe/bounswe2023group3/wiki/Research)
 ### [Software Requirements Specification](https://github.com/bounswe/bounswe2023group3/wiki/Software-Requirements-Speci%EF%AC%81cation)
 ### [Mockups](https://github.com/bounswe/bounswe2023group3/wiki/Mockups)
+### [User Scenario](https://github.com/bounswe/bounswe2023group3/wiki/User-Scenario,-Jane-Smith)
+### [Moderator Scenario](https://github.com/bounswe/bounswe2023group3/wiki/Moderator-Scenario,-Halis-Celal)
 
 ## 📈 UML Diagrams ##
 ### [Class Diagram](https://github.com/bounswe/bounswe2023group3/wiki/Class-Diagram)
