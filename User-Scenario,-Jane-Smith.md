@@ -1,4 +1,3 @@
-# User Scenario, Jane Smith
 
 ## Persona
 - Jane Smith
