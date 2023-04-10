@@ -67,13 +67,20 @@ In the future of our project, we plan to revise, hence extend our project requir
 
 ## 3. Evaluation of the Status of Deliverables
 ### Project Repository
+Our main project repository can be accessed on Github [here](https://github.com/bounswe/bounswe2023group3). You can read a brief description of the project and get information about our group members through this site. In our [wiki section](https://github.com/bounswe/bounswe2023group3/wiki), you can find a list of pages we created in order to find out more about our design process and check out the work we have done so far.
+In our repository, we have also created many issues, and the development of the project, task allocation, and comments/discussions on some topics can be seen in these issues.
 ### Requirements
 ### Mockups
 ### UML Design Documents
 ### Project Plan
 ### RAM
 ### Communication Plan
+On the first meeting of our group, we discussed the possible time slots/platforms of our future meetings. By time, we decided on our communication plan as such:
+- Weekly meetings: Face to Face/Discord(Wednesday 20.00)
+- Fast Communication: Whatsapp(Whenever)
+- Project Updates: Github(Almost Daily)
 ### Milestone Report
+On our first milestone report, we introduce ourselves and our project, present our current deliverables, evaluate each step on our way here, make a general evaluation, and report our contributions.
 
 
 ***
