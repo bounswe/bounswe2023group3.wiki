@@ -5,4 +5,5 @@ Welcome to our class diagram page! You can find our class diagram below.
 <br>
 <br>
 
-![Cmpe352_ClassDiagram drawio (1)](https://user-images.githubusercontent.com/56367500/230736591-efad65ca-c94e-4f10-9792-704bf7ac1ae0.png)
+
+![Cmpe352_ClassDiagram (2)-1](https://user-images.githubusercontent.com/56367500/230956520-71a0e663-a7f1-46ee-9b3d-1649c17b0a3d.png)
