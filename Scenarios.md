@@ -1,0 +1,2 @@
+### [User Scenario](https://github.com/bounswe/bounswe2023group3/wiki/User-Scenario,-Jane-Smith)
+### [Moderator Scenario](https://github.com/bounswe/bounswe2023group3/wiki/Moderator-Scenario,-Halis-Celal)
