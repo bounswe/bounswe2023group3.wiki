@@ -62,6 +62,7 @@ In the future of our project, we plan to revise, hence extend our project requir
 - [Class Diagram](https://github.com/bounswe/bounswe2023group3/wiki/Class-Diagram) : Completed
 - [Sequence Diagram](https://github.com/bounswe/bounswe2023group3/wiki/Sequence-Diagram) : Completed
 - [Use Case Diagram](https://github.com/bounswe/bounswe2023group3/wiki/Use-Case-Diagram) : Completed
+- [Scenarios](https://github.com/bounswe/bounswe2023group3/wiki/Scenarios) : Completed
 
 ***
 
