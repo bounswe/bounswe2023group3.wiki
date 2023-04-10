@@ -11,7 +11,7 @@ My name is Esad Yusuf Atik and I am a member of the Group3 for the CMPE 352 cour
 ## Main Contributions:
 * In general, I took a collaborative role in the project planning phase. 
 * I completed every task I was given and provided feedback on the tasks I have been asked to review.
-* I participated in the meetings until the meetings started to be held face to face.
+* I participated in the meetings until the meetings started were held face to face.
 
 ## Management related significant issues:
 * I only contributed to management of the first meeting. 
