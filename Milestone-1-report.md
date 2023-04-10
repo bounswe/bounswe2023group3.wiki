@@ -90,7 +90,7 @@ We also created a sequence diagram by showing the sequence of how an action woul
 <img width="613" alt="project plan" src="https://user-images.githubusercontent.com/77202451/230954584-4702dc36-228c-4c1e-ba6f-29fc145b453b.png">
 
 ### RAM
-### [Communication Plan](https://github.com/bounswe/bounswe2023group3/wiki/Communication-Plan)
+### Communication Plan
 On the first meeting of our group, we discussed the possible time slots/platforms of our future meetings. By time, we decided on our communication plan as such:
 - Weekly meetings: Face to Face/Discord(Wednesday 20.00)
 - Fast Communication: Whatsapp(Whenever)
