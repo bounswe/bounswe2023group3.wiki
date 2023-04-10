@@ -77,6 +77,8 @@ Software requirements are a huge part of this project, and we carefully attended
 
 We mentioned some requirements about authentication, possible user, moderator and guest actions our user requirements section. On system requirements, we proposed some requirements about ranking system, user roles, poll types, rating, categorization and so on. In general we decided what our system should be able to do in this section, and explained what the polls in this platform would be able to perform and how so. Lastly, we specified some non-functional requirements such as portability, privacy, security and performance related requirements. Overall, we gave great attention to this step of our group project, and created many useful and detailed requirements to the system. Moreover, we will continue on revising and updating our requirements in the coming weeks. 
 
+Software requirements specification can be found [here](https://github.com/bounswe/bounswe2023group3/wiki/Software-Requirements-Speci%EF%AC%81cation).
+
 ### Mockups
 We created some mockups so that we would be able to visualise the sytem we are going to build better, and have this guide us along the  way. We created different screen mockups for different scenarios (according to whom the actor would be in the platform). We created a home page mockup for a user and on a seperate mockup, showed how the detailed view of a poll would be like. We designed how the profile of another user, and how the user's own profile would look like. We created some mockups about user poll creation request screen, moderator's view of pending requests and approval screens. 
 
@@ -89,7 +91,7 @@ We designed UML diagrams for our system to help us in the implentation step our 
 We also created a sequence diagram by showing the sequence of how an action would go, how an actor, a class, and the database would be related to the action, and how an action would affect the status of the system. We created sequence diagrams about poll interaction actions, sign up and log in, poll filtering, poll creation process actions and so on.
 
 ### Project Plan
-Our project plan can be found [here](https://github.com/bounswe/bounswe2023group3/wiki/Project-Plan)
+Our project plan can be found [here](https://github.com/bounswe/bounswe2023group3/wiki/Project-Plan).
 
 ### RAM
 Our Responsibility Assignment Matrix can be found [here](https://github.com/bounswe/bounswe2023group3/wiki/Responsibility-Assignment-Matrix).
