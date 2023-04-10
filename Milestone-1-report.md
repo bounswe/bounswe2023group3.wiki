@@ -132,4 +132,4 @@ We created a Google Drive folder to share our documents with the group members. 
 - [Simar Achmet Kechagia](https://github.com/bounswe/bounswe2023group3/wiki/Individual-Contribution-Report---Simar-Achmet-Kechagia)
 - [Alp Tuna](https://github.com/bounswe/bounswe2023group3/wiki/Individual-Contribution-Report-of-Milestone-1---Alp-Tuna)
 - [Ali Üçer]()
-- [Faruk Yıldırım]()
+- [Faruk Yıldırım](https://github.com/bounswe/bounswe2023group3/wiki/Individual-Contribution-Report-of-Milestone-1---Faruk-Y%C4%B1ld%C4%B1r%C4%B1m)
