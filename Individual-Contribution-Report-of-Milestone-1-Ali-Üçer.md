@@ -12,15 +12,19 @@ Hello, I am Ali. I am a member of Cmpe352 Spring'23 Group 3. You can find me [he
 * I have been assigned to find requirements related to our project.
 * I have been assigned to review our diagrams.
 
+***
+
 ## Main Contributions:
 * I discussed and contributed to the project's purpose, requirements and roadmap.
 * I edited the wiki page, added new pages.
 * I have made many contributions to the planning of our project and our Wiki page.
-* I have added the sub-titles and contents that I mentioned in the section I have created Milestone report 1 with Serra and responsibilities.
+* I have created a [milestone 1 report](https://github.com/bounswe/bounswe2023group3/wiki/Milestone-1-report), added titles, sub-titles and contents that I mentioned in the section I have created Milestone report 1 with Serra.
 * I contributed to the creation of the Responsibility Assignment Matrix and transferred it to github in an appropriate format.
 * I have designed poll view and vote result mockups with Serra. You can view our mockups through [here](https://github.com/bounswe/bounswe2023group3/wiki/Mockups).
 * I have updated sidebar regularly.
 * I have created an [about me page](https://github.com/bounswe/bounswe2023group3/wiki/About-Ali-Üçer) and made a research about KOReader. You can reach our researches through [here](https://github.com/bounswe/bounswe2023group3/wiki/Research).
 * I have reviewed UML Diagrams and give feedbacks about it.
+
+***
 
 ## Management related significant issues:
