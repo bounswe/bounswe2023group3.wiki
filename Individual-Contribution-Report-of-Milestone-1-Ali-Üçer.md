@@ -31,3 +31,5 @@ Hello, I am Ali. I am a member of Cmpe352 Spring'23 Group 3. You can find me [he
 In first weeks, we arranged our meetings online, however it was not effective as expected. Therefore, we decided to meet in person and our efficiency has been increased. 
 
 We had to repeatedly request the files we shared and we were losing links, so I created a drive link and shared it with the group, so we shared data more effectively.
+
+Projenin amacı ve ana hatları konusunda anlaşmazlıklar yaşadık, ancak takımımızda herkes sorumluluk sahibi ve çözüm odaklıydı bu nedenle orta yolu bulmak kolay oldu.
