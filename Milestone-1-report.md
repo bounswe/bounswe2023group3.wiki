@@ -130,7 +130,7 @@ We created a Google Drive folder to share our documents with the group members. 
 - [Batuhan Çetin](https://github.com/bounswe/bounswe2023group3/wiki/Individual-Contribution-Report-of-Milestone-1-Batuhan-%C3%87etin)
 - [Hatice Serra Hakyemez](https://github.com/bounswe/bounswe2023group3/wiki/Individual-Contribution-Report-of-Milestone-1-Hatice-Serra-Hakyemez)
 - [Sait Hızlı]()
-- [Muhammet Batuhan İlhan]()
+- [Muhammet Batuhan İlhan](https://github.com/bounswe/bounswe2023group3/wiki/Individual-Contribution-Report---Muhammet-Batuhan-%C4%B0lhan)
 - [Ozan Oytun Karakaya](https://github.com/bounswe/bounswe2023group3/wiki/Individual-Contribution-Report---Ozan-Oytun-Karakaya)
 - [Simar Achmet Kechagia](https://github.com/bounswe/bounswe2023group3/wiki/Individual-Contribution-Report---Simar-Achmet-Kechagia)
 - [Alp Tuna](https://github.com/bounswe/bounswe2023group3/wiki/Individual-Contribution-Report-of-Milestone-1---Alp-Tuna)
