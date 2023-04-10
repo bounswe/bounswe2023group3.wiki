@@ -28,8 +28,6 @@ Hello, I am Ali. I am a member of Cmpe352 Spring'23 Group 3. You can find me [he
 ***
 
 ## Management issues:
-In first weeks, we arranged our meetings online, however it was not effective as expected. Therefore, we decided to meet in person and our efficiency has been increased. 
-
-We had to repeatedly request the files we shared and we were losing links, so I created a drive link and shared it with the group, so we shared data more effectively.
-
-We had disagreements about the purpose and outline of the project, but everyone on our team was responsible and solution oriented so it was easy to find a middle ground.
+* In first weeks, we arranged our meetings online, however it was not effective as expected. Therefore, we decided to meet in person and our efficiency has been increased. 
+* We had to repeatedly request the files we shared and we were losing links, so I created a drive link and shared it with the group, so we shared data more effectively.
+* We had disagreements about the purpose and outline of the project, but everyone on our team was responsible and solution oriented so it was easy to find a middle ground.
