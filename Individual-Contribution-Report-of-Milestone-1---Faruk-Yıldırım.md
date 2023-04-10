@@ -5,7 +5,7 @@ I am [Faruk Yıldırım](https://github.com/bounswe/bounswe2023group3/wiki/About
 ## My Responsibilities
 
 * I have been assigned to add some requirements to our template rewuirements list (the one on the google drive we filled before passing requirements into github). 
-* I have been assigned to create my profile/other user's profile page in the mockup with [Batuhan](https://github.com/bounswe/bounswe2023group3/wiki/About-Batuhan-%C3%87etin) based on meeting decisions.
+* I have been assigned to create my profile/other user's profile page in the [mockup](https://github.com/bounswe/bounswe2023group3/wiki/Mockups) with [Batuhan](https://github.com/bounswe/bounswe2023group3/wiki/About-Batuhan-%C3%87etin) based on meeting decisions.
 * I have been assigned to create [sequence diagram's](https://github.com/bounswe/bounswe2023group3/wiki/Sequence-Diagram) "report comment", "report poll" and "filter" parts.
 * I have been assigned to prepare an about me and a [part](https://github.com/bounswe/bounswe2023group3/wiki/Research#logisim-evolution) of research page. 
 
