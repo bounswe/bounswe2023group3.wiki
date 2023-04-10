@@ -19,14 +19,14 @@
 
 ## Table of Contents
 
-- [Executive Summary](https://github.com/bounswe/bounswe2023group3/wiki/Milestone-1-report#1-executive-summary)
-- [Introduction](https://github.com/bounswe/bounswe2023group3/wiki/Milestone-1-report#11-introduction)
-- [Project Status](https://github.com/bounswe/bounswe2023group3/wiki/Milestone-1-report#12-project-status)
-- [Future Plans](https://github.com/bounswe/bounswe2023group3/wiki/Milestone-1-report#13-future-plans)
-- [List and Status of Deliverables](https://github.com/bounswe/bounswe2023group3/wiki/Milestone-1-report#2-list-and-status-of-deliverables)
-- [Evaluation of the Status of Deliverables](https://github.com/bounswe/bounswe2023group3/wiki/Milestone-1-report#3-evaluation-of-the-status-of-deliverables)
-- [Evaluation of Tools and Processes](https://github.com/bounswe/bounswe2023group3/wiki/Milestone-1-report#4-evaluation-of-tools-and-processes)
-- [Individual Contribution Reports](https://github.com/bounswe/bounswe2023group3/wiki/Milestone-1-report#5-individual-contribution-reports)
+1. [Executive Summary](https://github.com/bounswe/bounswe2023group3/wiki/Milestone-1-report#1-executive-summary)
+- 1.1 [Introduction](https://github.com/bounswe/bounswe2023group3/wiki/Milestone-1-report#11-introduction)
+- 1.2 [Project Status](https://github.com/bounswe/bounswe2023group3/wiki/Milestone-1-report#12-project-status)
+- 1.3 [Future Plans](https://github.com/bounswe/bounswe2023group3/wiki/Milestone-1-report#13-future-plans)
+2. [List and Status of Deliverables](https://github.com/bounswe/bounswe2023group3/wiki/Milestone-1-report#2-list-and-status-of-deliverables)
+3. [Evaluation of the Status of Deliverables](https://github.com/bounswe/bounswe2023group3/wiki/Milestone-1-report#3-evaluation-of-the-status-of-deliverables)
+4. [Evaluation of Tools and Processes](https://github.com/bounswe/bounswe2023group3/wiki/Milestone-1-report#4-evaluation-of-tools-and-processes)
+5. [Individual Contribution Reports](https://github.com/bounswe/bounswe2023group3/wiki/Milestone-1-report#5-individual-contribution-reports)
 
 ## 1. Executive Summary
 ### 1.1. Introduction
@@ -113,7 +113,7 @@ We used github to upload our complete tasks, create relevant issues, communicate
 ### Discord
 We used the server created for the course to communicate with the teaching assistant and with each other. Then we created our own group server and made different channels for different topics. Discord was used as the basis for our written communication, and we kept each other updated through here. 
 ### Canva
-We used Canva to prepare our Mockups for the Home Page, Detailed View Of A Poll, Profile of Another User, User's Own Profile, Poll Creation Request, Moderator's View of Pending Requests and Moderator's View of Pending Requests. We chose Canva, because with this platform we can easily create some simple user interfaces. Canva helped us in visiualising our project better, revise our requirement ideas and it made the later design process faster.  
+We used Canva to prepare our Mockups for the Home Page, Detailed View Of A Poll, Profile of Another User, User's Own Profile, Poll Creation Request, Moderator's View of Pending Requests and Moderator's View of Pending Requests. We chose Canva, because with this platform we can easily create some simple user interfaces. Canva helped us visualize our project better, revise our requirement ideas, and it made the later design process faster.
 ### Draw.io
 We created the Use Case, Class and Sequence diagrams of our project through draw.io. Draw.io is a common platform for creating UML diagrams and has very useful tools. This platform gives our diagrams a more standard and professional look.
 ### Whatsapp
