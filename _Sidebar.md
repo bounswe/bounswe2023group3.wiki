@@ -19,9 +19,24 @@
 
 [Research](https://github.com/bounswe/bounswe2023group3/wiki/Research)
 
+[Milestone-1 Report](https://github.com/bounswe/bounswe2023group3/wiki/Milestone-1-report)
+
+[Communication Plan](https://github.com/bounswe/bounswe2023group3/wiki/Communication-Plan)
+
+[Project Plan](https://github.com/bounswe/bounswe2023group3/wiki/Project-Plan)
+
 [Software Requirements Speciﬁcation](https://github.com/bounswe/bounswe2023group3/wiki/Software-Requirements-Speciﬁcation)
 
 [Mockups](https://github.com/bounswe/bounswe2023group3/wiki/Mockups)
+
+<details>
+  <summary>Diagrams</summary>
+
+  - [Use Case Diagram]()
+  - [Class Diagram](https://github.com/bounswe/bounswe2023group3/wiki/Class-Diagram)
+  - [Sequence Diagrams](https://github.com/bounswe/bounswe2023group3/wiki/Sequence-Diagram)
+
+</details>
 
 <details>
   <summary><a href="https://github.com/bounswe/bounswe2023group3/wiki/Meeting-Notes">Meeting Notes</a></summary>
