@@ -124,7 +124,7 @@ We created a Google Drive folder to share our documents with the group members. 
 ***
 
 ## 5. Individual Contribution Reports
-
+- [Simar Achmet Kechagia](https://github.com/bounswe/bounswe2023group3/wiki/Individual-Contribution-Report---Simar-Achmet-Kechagia)
 - [Beyza Akçınar](https://github.com/bounswe/bounswe2023group3/wiki/Individual-Contribution-Report-Beyza-Ak%C3%A7%C4%B1nar)
 - [Esad Yusuf Atik](https://github.com/bounswe/bounswe2023group3/wiki/Individual-Contribution-Report-Esad-Yusuf-Atik)
 - [Batuhan Çetin](https://github.com/bounswe/bounswe2023group3/wiki/Individual-Contribution-Report-of-Milestone-1-Batuhan-%C3%87etin)
@@ -132,7 +132,6 @@ We created a Google Drive folder to share our documents with the group members. 
 - [Sait Hızlı]()
 - [Muhammet Batuhan İlhan](https://github.com/bounswe/bounswe2023group3/wiki/Individual-Contribution-Report---Muhammet-Batuhan-%C4%B0lhan)
 - [Ozan Oytun Karakaya](https://github.com/bounswe/bounswe2023group3/wiki/Individual-Contribution-Report---Ozan-Oytun-Karakaya)
-- [Simar Achmet Kechagia](https://github.com/bounswe/bounswe2023group3/wiki/Individual-Contribution-Report---Simar-Achmet-Kechagia)
 - [Alp Tuna](https://github.com/bounswe/bounswe2023group3/wiki/Individual-Contribution-Report-of-Milestone-1---Alp-Tuna)
 - [Ali Üçer]()
 - [Faruk Yıldırım](https://github.com/bounswe/bounswe2023group3/wiki/Individual-Contribution-Report-of-Milestone-1---Faruk-Y%C4%B1ld%C4%B1r%C4%B1m)
