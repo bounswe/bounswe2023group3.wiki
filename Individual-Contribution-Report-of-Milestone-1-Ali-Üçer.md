@@ -27,4 +27,5 @@ Hello, I am Ali. I am a member of Cmpe352 Spring'23 Group 3. You can find me [he
 
 ***
 
-## Management related significant issues:
+## Management issues:
+In first week, we arranged our meetings online, however it was not effective as expected. Therefore, we decided to meet in person and our efficiency has been increased. 
