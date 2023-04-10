@@ -125,7 +125,7 @@ We created a Google Drive folder to share our documents with the group members. 
 
 ## 5. Individual Contribution Reports
 
-- [Beyza Akçınar]()
+- [Beyza Akçınar](https://github.com/bounswe/bounswe2023group3/wiki/Individual-Contribution-Report-Beyza-Ak%C3%A7%C4%B1nar)
 - [Esad Yusuf Atik]()
 - [Batuhan Çetin](https://github.com/bounswe/bounswe2023group3/wiki/Individual-Contribution-Report-of-Milestone-1-Batuhan-%C3%87etin)
 - [Hatice Serra Hakyemez](https://github.com/bounswe/bounswe2023group3/wiki/Individual-Contribution-Report-of-Milestone-1-Hatice-Serra-Hakyemez)
