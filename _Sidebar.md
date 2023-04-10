@@ -32,7 +32,7 @@
 <details>
   <summary>Diagrams</summary>
 
-  - [Use Case Diagram]()
+  - [Use Case Diagram](https://github.com/bounswe/bounswe2023group3/wiki/Use-Case-Diagram)
   - [Class Diagram](https://github.com/bounswe/bounswe2023group3/wiki/Class-Diagram)
   - [Sequence Diagrams](https://github.com/bounswe/bounswe2023group3/wiki/Sequence-Diagram)
 
