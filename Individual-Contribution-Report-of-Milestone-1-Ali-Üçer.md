@@ -32,4 +32,4 @@ In first weeks, we arranged our meetings online, however it was not effective as
 
 We had to repeatedly request the files we shared and we were losing links, so I created a drive link and shared it with the group, so we shared data more effectively.
 
-Projenin amacı ve ana hatları konusunda anlaşmazlıklar yaşadık, ancak takımımızda herkes sorumluluk sahibi ve çözüm odaklıydı bu nedenle orta yolu bulmak kolay oldu.
+We had disagreements about the purpose and outline of the project, but everyone on our team was responsible and solution oriented so it was easy to find a middle ground.
