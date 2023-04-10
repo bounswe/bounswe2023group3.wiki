@@ -44,6 +44,6 @@ A platform where users open “polls” for the other users (and themselves) to 
 
 ## Milestone Deliverables ##
 
-[Milestone 1 report](https://github.com/bounswe/bounswe2023group3/wiki/Milestone-1-report)
+* [Milestone 1 report](https://github.com/bounswe/bounswe2023group3/wiki/Milestone-1-report)
 
 
