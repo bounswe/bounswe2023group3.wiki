@@ -82,6 +82,8 @@ We created some mockups so that we would be able to visualise the sytem we are g
 
 Overall, we created our mockups according to the software requirements we specified and although these mockups are not final and just show how our platform can potentially look like, we payed great attention to detail and tried to design as best as we can.
 
+Click [here](https://github.com/bounswe/bounswe2023group3/wiki/Mockups) to see mockups.
+
 ### UML Design Documents
 We designed UML diagrams for our system to help us in the implentation step our project. We built the class diagram in order to specify the main elements of our system and showed how the relationship between each of them would be like. We listed the main attributes of the classes and proposed some methods for each of them. 
 We also created a sequence diagram by showing the sequence of how an action would go, how an actor, a class, and the database would be related to the action, and how an action would affect the status of the system. We created sequence diagrams about poll interaction actions, sign up and log in, poll filtering, poll creation process actions and so on.
