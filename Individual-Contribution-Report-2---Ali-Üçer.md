@@ -21,9 +21,9 @@ This Django application provides functionality to search for country information
 
 ##  views.py: This file contains the view functions that handle HTTP requests and return responses.
 
-# search_country: Handles a GET request to search for country information. It calls the get_country_info function from the services.py module to retrieve the country information and returns it as a JSON response.
+ search_country: Handles a GET request to search for country information. It calls the get_country_info function from the services.py module to retrieve the country information and returns it as a JSON response.
 
-# add_to_favorites: Handles a GET request to add a country to the favorites. It creates a new FavoriteCountry object with the provided country name and returns a JSON response with a success message.
+ add_to_favorites: Handles a GET request to add a country to the favorites. It creates a new FavoriteCountry object with the provided country name and returns a JSON response with a success message.
 
 # remove_from_favorites: Handles a GET request to remove a country from the favorites. It deletes the FavoriteCountry object with the provided country name and returns a JSON response with a success message.
 
