@@ -91,6 +91,7 @@ SQLite became a real asset when we incorporated it into the Django web applicati
 ### Swagger
 Our API's functionality and use cases were effectively communicated through well-crafted and intuitive documentation, which greatly facilitated our understanding and utilization of the API. This resulted in a seamless user experience for both ourselves and potential users, ensuring efficient utilization of our API without compromising on its professionalism.
 ### Docker
+Docker has made significant contributions to this project. It has ensured portability of the application, packaging all dependencies and environment in one container, making it work seamlessly in any environment. In addition, it provides the opportunity for rapid deployment, enabling containers to be easily deployed to different servers or cloud environments. It has made test processes more efficient by enabling the rapid creation and demolition of test environments.
 ### Amazon Web Services
 
 ## 4. Challenges Faced During the Process
