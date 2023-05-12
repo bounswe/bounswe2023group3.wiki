@@ -107,6 +107,3 @@ Amazon Web Services (AWS) has provided reliable cloud computing services, enabli
 I learned how to use github and git better, although I made a mistake at first and committed to main, then I mastered concepts such as review, branch, pull request.
 I learned the technologies I mentioned above.
 I realized the benefits of asking my teammates for help and learning together.
-
-## Issues
-https://github.com/bounswe/bounswe2023group3/issues/112
