@@ -71,8 +71,8 @@ You can check my individual contribution report for detailed information of my a
 
 #### 1.3.5. weatherApp
 
-Weather application which takes an input city and returns some useful data and stores request on database.
-You can check the web application [here](http://13.50.251.248:8000/weather-app/)
+Weather application which takes an input city and returns some useful data and stores request on database. <br>
+You can check the web application [here](http://13.50.251.248:8000/weather-app/) <br>
 You can check the individual report which explains the app and give further data [here](https://github.com/bounswe/bounswe2023group3/wiki/Individual-Contribution-Report-of-Milestone-2---Alp-Tuna)
 
 ### 1.4. Docker Instructions
