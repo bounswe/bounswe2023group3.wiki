@@ -51,6 +51,10 @@ The work done by us as follows:
 
 ### 1.3. Functionalities of the Practice Application
 
+#### 1.3.1. commentVerification
+this app provides the basic functionality to check if a comment is appropriate to be published.
+one endpoint of this app receives comments from users by a simple form and evaluates them using [perspective api]() and saves the comment and evaluation result into database.
+other enpoint simply lists the history of the previously saved comment-evaluation result pairs.
 
 ### 1.4. Docker Instructions
 ### 1.5. Related Meeting Notes
