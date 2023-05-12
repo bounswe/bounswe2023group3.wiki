@@ -86,7 +86,8 @@ In our latest project, we found ourselves turning to SQLite as our choice of dat
 
 SQLite became a real asset when we incorporated it into the Django web application framework we were using. It's almost as if they were designed to work together. SQLite facilitated easy and efficient database operations, significantly smoothing out the development process. This integration and subsequent ease of operations is a testament to the well-rounded capabilities of SQLite.
 ### Swagger
-We used Swagger to to formalize the structure of the functionalities within our APIs.
+Swagger simplified the process of creating and maintaining our API documentation tremendously. Our API's functionality and use cases were effectively communicated through well-crafted and intuitive documentation, which greatly facilitated our understanding and utilization of the API. This resulted in a seamless user experience for both ourselves and potential users, ensuring efficient utilization of our API without compromising on its professionalism.
+
 ### Docker
 ### Amazon Web Services
 
