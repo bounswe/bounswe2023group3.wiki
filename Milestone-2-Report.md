@@ -68,6 +68,13 @@ Since this was a practice for our main project about prediction polls, choosing 
 
 #### 1.3.4. public_transportation_app
 You can check my individual contribution report for detailed information of my app [here](https://github.com/bounswe/bounswe2023group3/wiki/Individual-Contribution-Report-2---Simar-Achmet-Kechagia)
+
+#### 1.3.5. weatherApp
+
+Weather application which takes an input city and returns some useful data and stores request on database.
+You can check the web application [here](http://13.50.251.248:8000/weather-app/)
+You can check the individual report which explains the app and give further data [here](https://github.com/bounswe/bounswe2023group3/wiki/Individual-Contribution-Report-of-Milestone-2---Alp-Tuna)
+
 ### 1.4. Docker Instructions
 You can check the dockerfile which was used to build the image by clicking [here](https://github.com/bounswe/bounswe2023group3/blob/main/practice-app/Dockerfile).
  
