@@ -8,14 +8,11 @@ screenshot
 
 ## External API
 
-# Rest Countries API
-
 Rest Countries API is a web service that provides developers with various information about countries. Using this API, you can get a country's name, population, area, capital, geographic coordinates, official languages, currencies, territory and sub-region information, borders and many other information.
 
 For example, while developing an application, you can use this API to provide your users with comprehensive information about the whole world. You can also collect data for maps, geographic statistics and similar data driven projects using this API
 
-## Documentation
-
+## Documentation of My App
 
 This Django application provides functionality to search for country information, add countries to favorites, remove countries from favorites, and list the favorite countries. Here's a breakdown of the components and their functionalities:
 
