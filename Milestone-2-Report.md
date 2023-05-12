@@ -69,7 +69,11 @@ We used the server created for the course to communicate with the teaching assis
 ### Whatsapp
 We used Whatsapp mainly for fast communication, and to arrange the meeting times.
 ### Django Rest Framework
-We used Django and its modules to help us create our own practice apps to prepare for the actual implementation of our project. We practiced on json formatted information sending, get and post functionalities, html structure, api views and made use of general API methods.
+Django and its additional features helped us launch our project in the real world. At this stage, we have gained important abilities such as using basic API functions and exchanging information in JSON format. Our knowledge of these matters is invaluable, as they are critical to many of today's web applications.
+
+We learned to use and understand HTML, the heart of web design. Django has given us ample possibilities in this area on how to create web pages and add content. This gives us unlimited options to offer our users a more interactive and rich experience.
+
+We've also gained experience using APIs. APIs enable our applications to interact with other systems and services. Gaining experience using Django has increased our capacity to connect with a wider network ecosystem.
 ### SQLite
 ### Swagger
 We used Swagger to to formalize the structure of the functionalities within our APIs.
