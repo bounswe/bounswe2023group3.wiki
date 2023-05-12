@@ -60,6 +60,13 @@ other enpoint simply lists the history of the previously saved comment-evaluatio
 This application is designed to take country names and provide corresponding information. The details include the capital city, flag, subregion, population, and spoken language of the selected country. An additional feature allows users to add countries to a favorites list, remove them when desired, and also view the favorites list. The user interface is engaging,
 
 ### 1.4. Docker Instructions
+You can check the dockerfile which was used to build the image by clicking [here](https://github.com/bounswe/bounswe2023group3/blob/main/practice-app/Dockerfile).
+ 
+* We used the following command to build the docker image: `docker build --tag cmpe352group3/practice_app:1.0 .`
+* After building the image we pushed the image to our dockerhub account: `docker push cmpe352group3/practice_app:1.0`
+* Then we pulled the image from the ec2 instance: `sudo docker pull cmpe352group3/practice_app:1.0`
+* Lastly we created a container and run it with the following command: `sudo docker run --detach -p 8000:8000 cmpe352group3/practice_app:1.0`
+
 ### 1.5. Related Meeting Notes
 
  - [Meeting Notes #9](https://github.com/bounswe/bounswe2023group3/wiki/Meeting-Notes-of-26.04.2023)
