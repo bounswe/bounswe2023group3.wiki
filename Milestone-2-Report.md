@@ -76,7 +76,7 @@ You can check the web application [here](http://13.50.251.248:8000/weather-app/)
 You can check the individual report which explains the app and give further data [here](https://github.com/bounswe/bounswe2023group3/wiki/Individual-Contribution-Report-of-Milestone-2---Alp-Tuna)
 
 #### 1.3.6. university app
-My app Gives and saves about universities. You can check my individual contribution report for detailed information of my app [here](https://github.com/bounswe/bounswe2023group3/wiki/Individual-Contribution-Report-2---Muhammet-Batuhan-%C4%B0lhan)
+My app gives and saves about universities. You can check my individual contribution report for detailed information of my app [here](https://github.com/bounswe/bounswe2023group3/wiki/Individual-Contribution-Report-2---Muhammet-Batuhan-%C4%B0lhan)
 
 ### 1.4. Docker Instructions
 You can check the dockerfile which was used to build the image by clicking [here](https://github.com/bounswe/bounswe2023group3/blob/main/practice-app/Dockerfile).
