@@ -8,7 +8,7 @@ Hi, I am Serra from CMPE352 Group3 Prediction Poll. You can learn more about me 
 - I have been assigned to help with milestone 2 report 
 
 ## My Main Contributions
-- I created my own practice app of an Online Shopping module. [Link](https://github.com/bounswe/bounswe2023group3/)
+- I created my own practice app of an Online Shopping module. [Link](https://github.com/bounswe/bounswe2023group3/tree/serra/practice-app/practice-app)
 - I reviewed Beyza's practice app and gave some comments.
 - I completed my own report and wrote some parts of our group milestone 2 report. 
 
