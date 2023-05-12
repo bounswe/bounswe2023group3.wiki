@@ -37,14 +37,17 @@ Our project is about a platform where users open “polls” for the other users
 
 ### 1.2. Project Status
 
+We have already prepared requirements and related diagrams with the [milesone 1](https://github.com/bounswe/bounswe2023group3/wiki/Milestone-1-report). By that time, we have been working on practice app, in which we learned utilizing external APIs. We also get into creating APIs that supports GET and POST requests. Additionally, learning a version control system, dockerizing and deploying an app are parts of our learning perspectives. 
 
-Up to the first milestone we mostly focused on the design aspect of our project. After that, we started on the preparation for the implementation part of our project. For this purpose, we practiced on API structures and exercised on common code implementation through github. Our collective work since the first milestone can be mainly listed as below: 
-   
-- We updated and built on some of our previous designs
-- We researched about some popular APIs
-- Each of us created a practice app on a common code base
-- We assigned the task which is creating the milestone 2 report to group members
-   
+The work done by us as follows:
+ - We decided on using django since it was recommended by our teacher and some of our friends adviced it is easy to use. We made research for django for some time collaboratively, asking questions to each others. 
+ - We researched on some useful APIs that may be related to our project. 
+ - We implemented external API utilization and implementation.
+ - By that time, we had been geting used to branching, pull requests, reviewing pull requests, merging branches, attaching issues to pull requests. 
+ - As time passes, we were completing our applications by adding tests and documenting our endpoints using swagger.
+ - Since django is compatible with all those libraries (swagger, testing) and provides both front-end developing tools and back-end frameworks, it made our job very easy.
+ - As we moving forward, some of our team-members worked on researching dockerization, account creation for AWS and deployment of application. And we documented our work on github/wiki.
+ 
 
 ### 1.3. Functionalities of the Practice Application
 
