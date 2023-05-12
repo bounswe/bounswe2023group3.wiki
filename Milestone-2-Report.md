@@ -37,6 +37,13 @@ Our project is about a platform where users open “polls” for the other users
 
 ### 1.2. Project Status
 
+
+Up to the first milestone we mostly focused on the design aspect of our project. After that, we started on the preparation for the implementation part of our project. For this purpose, we practiced on API structures and exercised on common code implementation through github. Our collective work since the first milestone can be mainly listed as below: 
+   
+- We updated and built on some of our previous designs
+- We researched about some popular APIs
+- Each of us created a practice app on a common code base
+- We assigned the task which is creating the milestone 2 report to group members
    
 
 ### 1.3. Functionalities of the Practice Application
