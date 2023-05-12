@@ -1,4 +1,4 @@
-## Some issues related to project
+## Some Issues Related to Project
 
 **[issue 1](https://github.com/bounswe/bounswe2023group3/issues/87)**
 
