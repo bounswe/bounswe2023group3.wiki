@@ -128,7 +128,7 @@ Our group also encountered challenges while learning new tools like the Django f
 
 ## 5. Individual Contribution Reports
 - [Simar Achmet Kechagia](https://github.com/bounswe/bounswe2023group3/wiki/Individual-Contribution-Report-2---Simar-Achmet-Kechagia)
-- [Beyza Akçınar]()
+- [Beyza Akçınar](https://github.com/bounswe/bounswe2023group3/wiki/Individual-Contribution-Report-2-Beyza-Ak%C3%A7%C4%B1nar)
 - [Esad Yusuf Atik]()
 - [Batuhan Çetin](https://github.com/bounswe/bounswe2023group3/wiki/Individual-Contribution-Report-2-Batuhan-%C3%87etin)
 - [Hatice Serra Hakyemez](https://github.com/bounswe/bounswe2023group3/wiki/Individual-Contribution-Report-of-Milestone-2-Hatice-Serra-Hakyemez)
