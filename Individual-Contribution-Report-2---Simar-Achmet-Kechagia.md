@@ -24,4 +24,4 @@ There are three unit tests in total:
 ## Sample API Calls:
 * You can check the Swagger Documentation of the practice app [here](http://13.50.251.248:8000/swagger/). You can check my API calls under the transportation section.
 ## Work Related To Release
-* I have contributed to the release of the application by helping the dockerization and deployment processes.  
+* I have contributed to the release of the application by helping the dockerization and deployment processes. Also I have tagged the application.
