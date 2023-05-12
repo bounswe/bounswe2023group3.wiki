@@ -63,7 +63,8 @@ URL of the Swagger: [Swagger](http://13.50.251.248:8000/swagger/)
 
 I used 3 unit tests
 
-`    def test_search_country_GET(self):
+`
+    def test_search_country_GET(self):
         response = self.client.get(self.search_url, {'country_name': 'Turkey'})
 
         self.assertEquals(response.status_code, 200)
