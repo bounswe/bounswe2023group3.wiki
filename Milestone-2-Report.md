@@ -56,6 +56,9 @@ this app provides the basic functionality to check if a comment is appropriate t
 one endpoint of this app receives comments from users by a simple form and evaluates them using [perspective api](https://perspectiveapi.com/) and saves the comment and evaluation result into database.
 other enpoint simply lists the history of the previously saved comment-evaluation result pairs.
 
+#### 1.3.2. countries
+This application is designed to take country names and provide corresponding information. The details include the capital city, flag, subregion, population, and spoken language of the selected country. An additional feature allows users to add countries to a favorites list, remove them when desired, and also view the favorites list. The user interface is engaging,
+
 ### 1.4. Docker Instructions
 ### 1.5. Related Meeting Notes
 
