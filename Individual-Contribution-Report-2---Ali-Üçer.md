@@ -56,10 +56,10 @@ models.py: This file defines the FavoriteCountry model, which represents a favor
 appear.html: This is an HTML template that renders a simple web page for interacting with the application. It includes input fields for country name, buttons to perform search, add to favorites, remove from favorites, and list favorites. The results are displayed in the designated <div> elements.
 
 
-URL of Deployed Application
+## URL of Deployed Application
 URL of the Deployed Application: [Deployed Application](http://13.50.251.248:8000/)
 
-URL of the Swagger
+## URL of the Swagger
 URL of the Swagger: [Swagger](http://13.50.251.248:8000/swagger/)
 
 
