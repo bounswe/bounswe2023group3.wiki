@@ -66,8 +66,8 @@ Weather Forecast and Air Quality Application has two main functionalities.
 It makes calls to the public API called “OpenWeatherAPI” to fetch weather and air quality data. If the user enters a valid city or country name, this application provides the weather forecast of 5 days in one endpoint and the air quality information in another endpoint. Air quality information includes the general condition of air corresponding to the air quality index and levels of some components in the atmosphere. 
 Since this was a practice for our main project about prediction polls, choosing an API related to our main project was of an importance. The main reason of choosing to use this API is that its functionality may be useful while making while coming up with poll options or voting on polls under the weather tag. Another important point is that this application also shares a similar front-end design with our mock up template.
 
-#### 1.3.4. public_transportation_app
-You can check my individual contribution report for detailed information of my app [here](https://github.com/bounswe/bounswe2023group3/wiki/Individual-Contribution-Report-2---Simar-Achmet-Kechagia)
+#### 1.3.4. public_transport_app
+You can check my individual contribution report for detailed information of my app [here](https://github.com/bounswe/bounswe2023group3/wiki/Individual-Contribution-Report-2---Simar-Achmet-Kechagia).
 
 #### 1.3.5. weatherApp
 
