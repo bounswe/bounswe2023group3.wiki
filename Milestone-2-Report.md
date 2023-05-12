@@ -117,4 +117,4 @@ Our group also encountered challenges while learning new tools like the Django f
 - [Ozan Oytun Karakaya]()
 - [Alp Tuna]()
 - [Ali Üçer]()
-- [Faruk Yıldırım]()
+- [Faruk Yıldırım](https://github.com/bounswe/bounswe2023group3/wiki/Individual-Contribution-Report--Faruk-Y%C4%B1ld%C4%B1r%C4%B1m-2)
