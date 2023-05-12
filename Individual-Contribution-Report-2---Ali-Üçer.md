@@ -59,6 +59,33 @@ URL of the Deployed Application: [Deployed Application](http://13.50.251.248:800
 ## URL of the Swagger
 URL of the Swagger: [Swagger](http://13.50.251.248:8000/swagger/)
 
+## Unit Tests
+
+I used 3 unit tests
+
+`    def test_search_country_GET(self):
+        response = self.client.get(self.search_url, {'country_name': 'Turkey'})
+
+        self.assertEquals(response.status_code, 200)
+        self.assertJSONEqual(
+            str(response.content, encoding='utf8'),
+            get_country_info('Turkey')
+        )
+
+    def test_add_to_favorites_POST(self):
+        response = self.client.post(self.add_to_favorites_url, {'country_name': 'Turkey'})
+
+        self.assertEquals(response.status_code, 200)
+        self.assertEquals(FavoriteCountry.objects.count(), 1)
+``
+    def test_remove_from_favorites_POST(self):
+        self.client.post(self.add_to_favorites_url, {'country_name': 'Turkey'})
+        response = self.client.post(self.remove_from_favorites_url, {'country_name': 'Turkey'})
+
+        self.assertEquals(response.status_code, 200)
+        self.assertEquals(FavoriteCountry.objects.count(), 0)
+`
+
 ## Technologies I used
 
 The Django Rest Framework has been instrumental in providing me the ability to perform data exchanges in JSON format, a critical aspect of modern web applications. Coupled with HTML, it has enabled me to create rich and interactive web pages.
