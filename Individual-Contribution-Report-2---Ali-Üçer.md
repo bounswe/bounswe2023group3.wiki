@@ -61,8 +61,8 @@ URL of the Swagger: [Swagger](http://13.50.251.248:8000/swagger/)
 
 ## Unit Tests
 
-I used 3 unit tests
-
+I used 3 unit tests.
+First one tests search, second one tests add to favorites, third one tests remove from favorites of the program.
 `   '
 
     def test_search_country_GET(self):
