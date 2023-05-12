@@ -12,9 +12,9 @@ You can find more information about the API [here](https://api.ibb.gov.tr/MetroI
 
 ## API Functions
 I have created three endpoints. The endpoints are the following:
-* get_ticket_prices(GET): Route=/transportation/ticket-prices. This function makes an HTTP GET request to the IBB MetroMobileV2 API and parses the JSON response. After that it returns the ticket prices for each Istanbulkart type as JSON response again.
-* feedback_list(GET): Route=/transportation/feedbacks. This function returns the feedback submitted by users. It returns a JSON response.
-* feedback_list(POST): Route=/transportation/feedbacks. This function accepts a JSON payload. The payload is a Feedback object in JSON format. It should contains the user's name, user's email and his/her feedback message.
+* get_ticket_prices(GET): Route=`/transportation/ticket-prices`. This function makes an HTTP GET request to the IBB MetroMobileV2 API and parses the JSON response. After that it returns the ticket prices for each Istanbulkart type as JSON response again.
+* feedback_list(GET): Route=`/transportation/feedbacks`. This function returns the feedback submitted by users. It returns a JSON response.
+* feedback_list(POST): Route=`/transportation/feedbacks`. This function accepts a JSON payload. The payload is a Feedback object in JSON format. It should contains the user's name, user's email and his/her feedback message.
 ## Unit Tests
 There are three unit tests in total:
 * test_feedback_creation: This test sends an HTTP POST request to the feedback_list(POST) function with a test payload. The test checks if the feedback object was created and the method returned the appropriate response by checking the status code. It also checks if the saved test data is correct.
