@@ -8,7 +8,7 @@
 You can find more information about the API [here](https://api.ibb.gov.tr/MetroIstanbul/Help).
 * I have used the following API function:
 * Name: Get Ticket Prices, [Route](https://api.ibb.gov.tr/MetroIstanbul/api/MetroMobile/V2/GetTicketPrice/en)
-* Description: This API function returns the ticket prices for each Istanbulkart type.  
+* Description: This API function returns the ticket prices for each public transport card type.  
 
 ## API Functions
 I have created three endpoints. The endpoints are the following:
