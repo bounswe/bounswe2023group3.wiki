@@ -10,7 +10,13 @@ I am Beyza Akçınar, a member of the Group #3 for the course CMPE 352. To find 
 I decided to use [OpenWeatherAPI](https://openweathermap.org/) while creating my application. OpenWeatherAPI is a weather data provider that offers access to a wide range of weather-related information and forecasts. I mainly used the 5 day weather forecast and air pollution APIs provided to retrieve weather data for various locations around the world.
 
 ## API Functions
-I implemented 3 GET and 2 POST api calls in my application. One of the GET call is /meal/getRandomMeal endpoint fetches a random meal from the external api. Another GET api call is /meal/reviews endpoint fetches the reviews that is sent through the post request. POST api call is /meal/reviews/ endpoint is used for sending reviews to the local database through form that includes name of the user, name of the mail and the review.
+I implemented 3 GET and 2 POST api calls in my application. 
+
+* weather(GET): Route=`/weather/`.
+* forecast(GET): Route=`/weather/forecast`. 
+* forecast(POST): Route=`/weather/forecast`.
+* air_quality(GET): Route=`/weather/air_quality`.
+* air_quality(POST): Route=`/weather/air_quality`.
 
 ```
 def fetch_weather_data(city, API_key, weather_url, forecast_url):
@@ -75,7 +81,7 @@ def fetch_air_quality_data(city, API_key, weather_url, air_url):
 
     return weather_data, air_quality_data
 ```
-Each of these functions are called from POST functions and fetched json data is processed to return only the needed parts.
+Each of these functions are called from POST functions and fetched json data is processed to return only the needed parts. You can view my application [here](http://13.50.251.248:8000/weather/).
 
 ## Unit Tests
 ```
