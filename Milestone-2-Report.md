@@ -133,6 +133,6 @@ Our group also encountered challenges while learning new tools like the Django f
 - [Sait Hızlı]()
 - [Muhammet Batuhan İlhan]()
 - [Ozan Oytun Karakaya]()
-- [Alp Tuna]()
+- [Alp Tuna](https://github.com/bounswe/bounswe2023group3/wiki/Individual-Contribution-Report-of-Milestone-2---Alp-Tuna)
 - [Ali Üçer](https://github.com/bounswe/bounswe2023group3/wiki/Individual-Contribution-Report-2---Ali-%C3%9C%C3%A7er)
 - [Faruk Yıldırım](https://github.com/bounswe/bounswe2023group3/wiki/Individual-Contribution-Report--Faruk-Y%C4%B1ld%C4%B1r%C4%B1m-2)
