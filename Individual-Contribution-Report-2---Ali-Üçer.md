@@ -14,22 +14,22 @@ Rest Countries API is a web service that provides developers with various inform
 
 For example, while developing an application, you can use this API to provide your users with comprehensive information about the whole world. You can also collect data for maps, geographic statistics and similar data driven projects using this API
 
-# Documentation
+## Documentation
 
 
 This Django application provides functionality to search for country information, add countries to favorites, remove countries from favorites, and list the favorite countries. Here's a breakdown of the components and their functionalities:
 
-views.py: This file contains the view functions that handle HTTP requests and return responses.
+##  views.py: This file contains the view functions that handle HTTP requests and return responses.
 
-search_country: Handles a GET request to search for country information. It calls the get_country_info function from the services.py module to retrieve the country information and returns it as a JSON response.
+# search_country: Handles a GET request to search for country information. It calls the get_country_info function from the services.py module to retrieve the country information and returns it as a JSON response.
 
-add_to_favorites: Handles a GET request to add a country to the favorites. It creates a new FavoriteCountry object with the provided country name and returns a JSON response with a success message.
+# add_to_favorites: Handles a GET request to add a country to the favorites. It creates a new FavoriteCountry object with the provided country name and returns a JSON response with a success message.
 
-remove_from_favorites: Handles a GET request to remove a country from the favorites. It deletes the FavoriteCountry object with the provided country name and returns a JSON response with a success message.
+# remove_from_favorites: Handles a GET request to remove a country from the favorites. It deletes the FavoriteCountry object with the provided country name and returns a JSON response with a success message.
 
-list_favorites: Handles a GET request to list all the favorite countries. It retrieves all the FavoriteCountry objects and returns their names as a JSON response.
+# list_favorites: Handles a GET request to list all the favorite countries. It retrieves all the FavoriteCountry objects and returns their names as a JSON response.
 
-urls.py: This file defines the URL patterns for the application.
+## urls.py: This file defines the URL patterns for the application.
 
 The empty path ('') maps to the home view.
 
@@ -41,7 +41,9 @@ The 'remove_from_favorites/' path maps to the remove_from_favorites view.
 
 The 'list_favorites/' path maps to the list_favorites view.
 
-tests.py: This file contains test cases for the views.
+## tests.py:
+
+This file contains test cases for the views.
 
 test_search_country_GET: Tests the search_country view by sending a GET request with a country name and asserts that the response status code is 200 and the returned data matches the expected country information.
 
