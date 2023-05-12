@@ -25,11 +25,11 @@ This Django application provides functionality to search for country information
 
  add_to_favorites: Handles a GET request to add a country to the favorites. It creates a new FavoriteCountry object with the provided country name and returns a JSON response with a success message.
 
-# remove_from_favorites: Handles a GET request to remove a country from the favorites. It deletes the FavoriteCountry object with the provided country name and returns a JSON response with a success message.
+ remove_from_favorites: Handles a GET request to remove a country from the favorites. It deletes the FavoriteCountry object with the provided country name and returns a JSON response with a success message.
 
-# list_favorites: Handles a GET request to list all the favorite countries. It retrieves all the FavoriteCountry objects and returns their names as a JSON response.
+ list_favorites: Handles a GET request to list all the favorite countries. It retrieves all the FavoriteCountry objects and returns their names as a JSON response.
 
-## urls.py: This file defines the URL patterns for the application.
+ urls.py: This file defines the URL patterns for the application.
 
 The empty path ('') maps to the home view.
 
@@ -41,7 +41,7 @@ The 'remove_from_favorites/' path maps to the remove_from_favorites view.
 
 The 'list_favorites/' path maps to the list_favorites view.
 
-## tests.py:
+ tests.py:
 
 This file contains test cases for the views.
 
