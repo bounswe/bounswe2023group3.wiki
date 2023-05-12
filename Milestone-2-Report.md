@@ -51,6 +51,8 @@ The work done by us as follows:
 
 ### 1.3. Functionalities of the Practice Application
 
+You can click [here](http://13.50.251.248:8000/) to see our application's home page. We implemented several functionalities there to which you can try out by clicking on them. you can see swagger documentation [here](http://13.50.251.248:8000/swagger/).
+
 #### 1.3.1. commentVerification
 this app provides the basic functionality to check if a comment is appropriate to be published.
 one endpoint of this app receives comments from users by a simple form and evaluates them using [perspective api](https://perspectiveapi.com/) and saves the comment and evaluation result into database.
