@@ -82,8 +82,7 @@ I used 3 unit tests
         response = self.client.post(self.remove_from_favorites_url, {'country_name': 'Turkey'})
 
         self.assertEquals(response.status_code, 200)
-        self.assertEquals(FavoriteCountry.objects.count(), 0)
-`
+        self.assertEquals(FavoriteCountry.objects.count(), 0)`
 
 ## Technologies I used
 
