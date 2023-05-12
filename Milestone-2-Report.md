@@ -1,0 +1,89 @@
+# CmpE 352: Fundamentals of Software Engineering - Milestone 2 Report
+### Spring 2023 - Group 3
+
+## Contributors
+- [Beyza Akçınar](https://github.com/bounswe/bounswe2023group3/wiki/About-Beyza-Ak%C3%A7%C4%B1nar)
+- [Ozan Oytun Karakaya](https://github.com/bounswe/bounswe2023group3/wiki/About-Ozan-Oytun-Karakaya)
+- [Hatice Serra Hakyemez](https://github.com/bounswe/bounswe2023group3/wiki/About-Hatice-Serra-Hakyemez)
+- [Faruk Yıldırım](https://github.com/bounswe/bounswe2023group3/wiki/About-Faruk-Y%C4%B1ld%C4%B1r%C4%B1m)
+- [Sait Hızlı](https://github.com/bounswe/bounswe2023group3/wiki/About-Sait-H%C4%B1zl%C4%B1)
+- [Alp Tuna](https://github.com/bounswe/bounswe2023group3/wiki/About-Alp-Tuna)
+- [Esad Yusuf Atik](https://github.com/bounswe/bounswe2023group3/wiki/About-Esad-Yusuf-Atik)
+- [Ali Üçer](https://github.com/bounswe/bounswe2023group3/wiki/About-Ali-%C3%9C%C3%A7er)
+- [Muhammet Batuhan İlhan](https://github.com/bounswe/bounswe2023group3/wiki/About-Muhammet-Batuhan-%C4%B0lhan)
+- [Batuhan Çetin](https://github.com/bounswe/bounswe2023group3/wiki/About-Batuhan-%C3%87etin)
+- [Simar Achmet Kechagia](https://github.com/bounswe/bounswe2023group3/wiki/About-Simar-Achmet-Kechagia)
+
+
+***
+
+## Table of Contents
+
+1. [Executive Summary](https://github.com/bounswe/bounswe2023group3/wiki/Milestone-2-report#1-executive-summary)
+- 1.1 [Introduction](https://github.com/bounswe/bounswe2023group3/wiki/Milestone-2-report#11-introduction)
+- 1.2 [Project Status](https://github.com/bounswe/bounswe2023group3/wiki/Milestone-2-report#12-project-status)
+- 1.3 [Functionalities of the Practice Application]()
+- 1.4 [Docker Instructions]()
+- 1.5 [Related Meeting Notes]
+2. [Evaluation of the Status of Deliverables]()
+3. [Evaluation of Tools and Processes]()
+4. [Challenges Faced During the Process](https://github.com/bounswe/bounswe2023group3/wiki/Milestone-2-report#4-challenges-faced-during-the-process)
+5. [Individual Contribution Reports](https://github.com/bounswe/bounswe2023group3/wiki/Milestone-2-report#5-individual-contribution-reports)
+
+## 1. Executive Summary
+### 1.1. Introduction
+
+Our project is about a platform where users open “polls” for the other users (and themselves) to make predictions about the properties of events that will be settled in the future. Predictions are evaluated for their accuracy once the property they guess is settled, which then counts towards the rating of its user. Events are to be tagged/categorized, and consequently, users’ scores will also be tagged/categorized. Users may or may not be able to control the public availability of the collective estimate of the properties before they are settled, which is one of the many design decisions the team should make. Profile badges, achievements, and other social features are some others to be considered alongside the scores to hook the users in.
+
+### 1.2. Project Status
+
+   
+
+### 1.3. Functionalities of the Practice Application
+
+
+### 1.4. Docker Instructions
+### 1.5. Related Meeting Notes
+
+***
+
+## 2. Evaluation of the Status of Deliverables
+### Project Repository
+Our main project repository can be accessed on Github [here](https://github.com/bounswe/bounswe2023group3). You can read a brief description of the project and get information about our group members through this site. We begin to work on our project repository by preparing our introductory pages and each of us added a page about our research on interesting/useful github repositories, we selected a repository and gave a brief introduction about it on our research page. This research helped us visualize how our own project repository should be, and guided us along the way.
+
+In our [wiki section](https://github.com/bounswe/bounswe2023group3/wiki), you can find a list of pages we created in order to find out more about our design process and check out the work we have done so far.
+In our repository, we have also created many issues, and the development of the project, task allocation, and comments/discussions on some topics can be seen in these issues.
+
+
+
+***
+
+## 3. Evaluation of Tools and Processes
+### Github
+We used github to upload our complete tasks, create relevant issues, communicate with each other and revise our works. We have been managing our project through github, and with this platform we can easily track the status of each task related to the project, assign ourselves or other group members some tasks, or see the updates on the project. Github makes the process of developing a group project smoother, and helps us with its user friendly interface. 
+### Discord
+We used the server created for the course to communicate with the teaching assistant and with each other. Then we created our own group server and made different channels for different topics. Discord was used as the basis for our written communication, and we kept each other updated through here. 
+### Whatsapp
+We used Whatsapp mainly for fast communication, and to arrange the meeting times.
+### Django Rest Framework
+### SQLite
+### Swagger
+### Docker
+### Amazon Web Services
+
+## 4. Challenges Faced During the Process
+
+***
+
+## 5. Individual Contribution Reports
+- [Simar Achmet Kechagia]()
+- [Beyza Akçınar]()
+- [Esad Yusuf Atik]()
+- [Batuhan Çetin]()
+- [Hatice Serra Hakyemez]()
+- [Sait Hızlı]()
+- [Muhammet Batuhan İlhan]()
+- [Ozan Oytun Karakaya]()
+- [Alp Tuna]()
+- [Ali Üçer]()
+- [Faruk Yıldırım]()
