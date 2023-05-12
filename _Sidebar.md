@@ -21,6 +21,8 @@
 
 [Milestone-1 Report](https://github.com/bounswe/bounswe2023group3/wiki/Milestone-1-report)
 
+[Milestone-2 Report](https://github.com/bounswe/bounswe2023group3/wiki/Milestone-2-report)
+
 [Communication Plan](https://github.com/bounswe/bounswe2023group3/wiki/Communication-Plan)
 
 [Project Plan](https://github.com/bounswe/bounswe2023group3/wiki/Project-Plan)
