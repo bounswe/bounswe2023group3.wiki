@@ -5,6 +5,8 @@
 
 **https://github.com/bounswe/bounswe2023group3/issues/87**
 **https://github.com/bounswe/bounswe2023group3/issues/107**
+**https://github.com/bounswe/bounswe2023group3/issues/112**
+**https://github.com/bounswe/bounswe2023group3/issues/113**
 
 ## External API
 
