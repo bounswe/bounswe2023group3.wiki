@@ -6,7 +6,7 @@
 I decided to use [The Meal Db](https://www.themealdb.com/api.php). It includes many meals from many different areas, their photographs, and their instructions. I used getRandomMeal functionality of the external API. It fetches a random meal from the database. I used test apikey that is 1.
 
 # API Functions
-I implemented 2 GET and 1 POST api calls. One of the GET call is /meal/getRandomMeal endpoint fetches a random meal from the external api. Another GET api call is /meal/reviews endpoint fetches the reviews that is sent through the post request. POST api call is /meal/reviews endpoint is used for sending reviews to the local database through form that includes name of the user, name of the mail and the review.
+I implemented 2 GET and 1 POST api calls. One of the GET call is /meal/getRandomMeal endpoint fetches a random meal from the external api. Another GET api call is /meal/reviews endpoint fetches the reviews that is sent through the post request. POST api call is /meal/reviews/ endpoint is used for sending reviews to the local database through form that includes name of the user, name of the mail and the review.
 
 # Unit Tests
 <img width="1440" alt="Ekran Resmi 2023-05-12 ÖS 11 17 44" src="https://github.com/bounswe/bounswe2023group3/assets/77202451/187fa256-9648-42c5-b184-b306e368374b">
