@@ -61,5 +61,17 @@ URL of the Deployed Application: [Deployed Application](http://13.50.251.248:800
 ## URL of the Swagger
 URL of the Swagger: [Swagger](http://13.50.251.248:8000/swagger/)
 
+## Öğrendiğim teknolojiler ve bana katkıları
+
+The Django Rest Framework has been instrumental in providing me the ability to perform data exchanges in JSON format, a critical aspect of modern web applications. Coupled with HTML, it has enabled me to create rich and interactive web pages.
+
+SQLite, as a disk-based, lightweight database system, has offered me efficiency and simplicity without the need for a dedicated server process. Its integration with Django has facilitated seamless database operations, streamlining my development process.
+
+Swagger has served as an intuitive documentation tool, aiding my understanding and effective use of APIs. It has enabled both myself and potential users to utilize my APIs efficiently, providing a seamless user experience.
+
+Docker has ensured the portability of my application by packaging all dependencies and environmental variables into a single container. It has allowed easy deployment across different servers or cloud environments and made my testing processes more efficient by quickly creating and demolishing test environments.
+
+Amazon Web Services (AWS) has provided reliable cloud computing services, enabling the swift and reliable deployment of my application. It has facilitated the creation and deployment of servers to run Docker images.
+
 ## Issues
 https://github.com/bounswe/bounswe2023group3/issues/112
