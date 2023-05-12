@@ -1,0 +1,13 @@
+## Info About Myself
+
+Hi, I am Serra from CMPE352 Group3 Prediction Poll. You can learn more about me [here](https://github.com/bounswe/bounswe2023group3/wiki/About-Hatice-Serra-Hakyemez)
+
+## My Responsibilities
+- I have been assigned to create my own practice app, add its unit tests and add swagger documentation to it.
+- I have been assigned to review some of my group members' practice app.
+
+## My Main Contributions
+- I created my own practice app of an Online Shopping module. [Link](https://github.com/bounswe/bounswe2023group3/)
+
+## Management Related Significant Issues
+- I contacted with my team partners to talk about the review of our works, and about the route of the project.
