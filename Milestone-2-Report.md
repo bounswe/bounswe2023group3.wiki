@@ -114,7 +114,7 @@ Our group also encountered challenges while learning new tools like the Django f
 - [Simar Achmet Kechagia]()
 - [Beyza Akçınar]()
 - [Esad Yusuf Atik]()
-- [Batuhan Çetin]()
+- [Batuhan Çetin](https://github.com/bounswe/bounswe2023group3/wiki/Individual-Contribution-Report-Batuhan-%C3%87etin-2)
 - [Hatice Serra Hakyemez](https://github.com/bounswe/bounswe2023group3/wiki/Individual-Contribution-Report-of-Milestone-2-Hatice-Serra-Hakyemez)
 - [Sait Hızlı]()
 - [Muhammet Batuhan İlhan]()
