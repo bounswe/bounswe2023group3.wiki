@@ -93,6 +93,7 @@ Our API's functionality and use cases were effectively communicated through well
 ### Docker
 Docker has made significant contributions to this project. It has ensured portability of the application, packaging all dependencies and environment in one container, making it work seamlessly in any environment. In addition, it provides the opportunity for rapid deployment, enabling containers to be easily deployed to different servers or cloud environments. It has made test processes more efficient by enabling the rapid creation and demolition of test environments.
 ### Amazon Web Services
+As a result, we were able to deploy the application quickly and reliably, thanks to the services provided by AWS. We created and deployed server to run Docker image
 
 ## 4. Challenges Faced During the Process
 
