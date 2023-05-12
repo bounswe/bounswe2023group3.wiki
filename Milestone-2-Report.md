@@ -67,6 +67,9 @@ Our main project repository can be accessed on Github [here](https://github.com/
 In our [wiki section](https://github.com/bounswe/bounswe2023group3/wiki), you can find a list of pages we created in order to find out more about our design process and check out the work we have done so far.
 In our repository, we have also created many issues, and the development of the project, task allocation, and comments/discussions on some topics can be seen in these issues.
 
+### Practice Application
+
+Click here to see our [practice application]().
 
 
 ***
