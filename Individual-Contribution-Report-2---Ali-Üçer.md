@@ -3,6 +3,9 @@
 
 ## Issues Related to Project
 
+**https://github.com/bounswe/bounswe2023group3/issues/87**
+**https://github.com/bounswe/bounswe2023group3/issues/107**
+
 ## External API
 
 Rest Countries API is a web service that provides developers with various information about countries. Using this API, you can get a country's name, population, area, capital, geographic coordinates, official languages, currencies, territory and sub-region information, borders and many other information.
