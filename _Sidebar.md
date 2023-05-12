@@ -20,7 +20,7 @@
 [Research](https://github.com/bounswe/bounswe2023group3/wiki/Research)
 
 <details>
-  <summary><a href="https://github.com/bounswe/bounswe2023group3/wiki/Scenarios">Deliverables</a></summary>
+  <summary><a>Deliverables</a></summary>
 
   - [Milestone-1 Report](https://github.com/bounswe/bounswe2023group3/wiki/Milestone-1-report)
   - [Milestone-2 Report](https://github.com/bounswe/bounswe2023group3/wiki/Milestone-2-report)
