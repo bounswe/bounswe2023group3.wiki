@@ -1,9 +1,9 @@
 ## Issues Related to Project
 
-**https://github.com/bounswe/bounswe2023group3/issues/87**
-**https://github.com/bounswe/bounswe2023group3/issues/107**
-**https://github.com/bounswe/bounswe2023group3/issues/112**
-**https://github.com/bounswe/bounswe2023group3/issues/113**
+**[issue 1](https://github.com/bounswe/bounswe2023group3/issues/87)**
+**[issue 2](https://github.com/bounswe/bounswe2023group3/issues/107)**
+**[issue 3](https://github.com/bounswe/bounswe2023group3/issues/112)**
+**[issue 4](https://github.com/bounswe/bounswe2023group3/issues/113)**
 
 
 ## External API
