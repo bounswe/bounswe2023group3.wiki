@@ -1,10 +1,7 @@
 ## Executive Summary
-Summary of Project and Overall Status: Bu projede çeşitli
 
-Description of Project: Our project is an application that connects people who have common interests. Here's a screenshot of our application:
-screenshot
 
-## Issues Related to the Practice Application
+## Issues Related to Project
 
 ## External API
 
