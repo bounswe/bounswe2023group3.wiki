@@ -61,6 +61,11 @@ other enpoint simply lists the history of the previously saved comment-evaluatio
 #### 1.3.2. countries
 This application is designed to take country names and provide corresponding information. The details include the capital city, flag, subregion, population, and spoken language of the selected country. An additional feature allows users to add countries to a favorites list, remove them when desired, and also view the favorites list. The user interface is engaging,
 
+#### 1.3.3. weather_app
+Weather Forecast and Air Quality Application has two main functionalities. 
+It makes calls to the public API called “OpenWeatherAPI” to fetch weather and air quality data. If the user enters a valid city or country name, this application provides the weather forecast of 5 days in one endpoint and the air quality information in another endpoint. Air quality information includes the general condition of air corresponding to the air quality index and levels of some components in the atmosphere. 
+Since this was a practice for our main project about prediction polls, choosing an API related to our main project was of an importance. The main reason of choosing to use this API is that its functionality may be useful while making while coming up with poll options or voting on polls under the weather tag. Another important point is that this application also shares a similar front-end design with our mock up template.
+
 ### 1.4. Docker Instructions
 You can check the dockerfile which was used to build the image by clicking [here](https://github.com/bounswe/bounswe2023group3/blob/main/practice-app/Dockerfile).
  
