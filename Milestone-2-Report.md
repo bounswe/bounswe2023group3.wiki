@@ -82,6 +82,11 @@ We learned to use and understand HTML, the heart of web design. Django has given
 
 We've also gained experience using APIs. APIs enable our applications to interact with other systems and services. Gaining experience using Django has increased our capacity to connect with a wider network ecosystem.
 ### SQLite
+In our latest project, we found ourselves turning to SQLite as our choice of database. This wasn't just a random decision - SQLite has some solid benefits. Being a disk-based database, it's very lightweight and doesn't demand a dedicated server process to handle operations, which is fantastic. It just fits perfectly into projects like ours, where we value efficiency and simplicity.
+
+SQLite became a real asset when we incorporated it into the Django web application framework we were using. It's almost as if they were designed to work together. SQLite facilitated easy and efficient database operations, significantly smoothing out the development process. This integration and subsequent ease of operations is a testament to the well-rounded capabilities of SQLite.
+
+In essence, our experience with SQLite in this project was a resounding success. It not only met our expectations but in many ways, it exceeded them, providing a streamlined, effective solution to our database needs.
 ### Swagger
 We used Swagger to to formalize the structure of the functionalities within our APIs.
 ### Docker
