@@ -60,16 +60,11 @@ The work done by us as follows:
  - [Meeting Notes #11](https://github.com/bounswe/bounswe2023group3/wiki/Meeting-Notes-of-10.05.2023)
 ***
 
-## 2. Evaluation of the Status of Deliverables
-### Project Repository
-Our main project repository can be accessed on Github [here](https://github.com/bounswe/bounswe2023group3). You can read a brief description of the project and get information about our group members through this site. We begin to work on our project repository by preparing our introductory pages and each of us added a page about our research on interesting/useful github repositories, we selected a repository and gave a brief introduction about it on our research page. This research helped us visualize how our own project repository should be, and guided us along the way.
+## 2. Practice Application Deliverables
 
-In our [wiki section](https://github.com/bounswe/bounswe2023group3/wiki), you can find a list of pages we created in order to find out more about our design process and check out the work we have done so far.
-In our repository, we have also created many issues, and the development of the project, task allocation, and comments/discussions on some topics can be seen in these issues.
-
-### Practice Application
-
-Click here to see our [practice application]().
+Click here to see our [practice application](http://13.50.251.248:8000/).
+Click here to see [code](https://github.com/bounswe/bounswe2023group3/tree/main/practice-app).
+Click here to see [tag](https://github.com/bounswe/bounswe2023group3/releases/tag/Group3-Practice-App-Release-v.0.1)
 
 
 ***
