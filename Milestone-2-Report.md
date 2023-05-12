@@ -66,8 +66,10 @@ We used the server created for the course to communicate with the teaching assis
 ### Whatsapp
 We used Whatsapp mainly for fast communication, and to arrange the meeting times.
 ### Django Rest Framework
+We used Django and its modules to help us create our own practice apps to prepare for the actual implementation of our project. We practiced on json formatted information sending, get and post functionalities, html structure, api views and made use of general API methods.
 ### SQLite
 ### Swagger
+We used Swagger to to formalize the structure of the functionalities within our APIs.
 ### Docker
 ### Amazon Web Services
 
@@ -80,7 +82,7 @@ We used Whatsapp mainly for fast communication, and to arrange the meeting times
 - [Beyza Akçınar]()
 - [Esad Yusuf Atik]()
 - [Batuhan Çetin]()
-- [Hatice Serra Hakyemez]()
+- [Hatice Serra Hakyemez](https://github.com/bounswe/bounswe2023group3/wiki/Individual-Contribution-Report-of-Milestone-2-Hatice-Serra-Hakyemez)
 - [Sait Hızlı]()
 - [Muhammet Batuhan İlhan]()
 - [Ozan Oytun Karakaya]()
