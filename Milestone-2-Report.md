@@ -22,11 +22,11 @@
 1. [Executive Summary](https://github.com/bounswe/bounswe2023group3/wiki/Milestone-2-report#1-executive-summary)
 - 1.1 [Introduction](https://github.com/bounswe/bounswe2023group3/wiki/Milestone-2-report#11-introduction)
 - 1.2 [Project Status](https://github.com/bounswe/bounswe2023group3/wiki/Milestone-2-report#12-project-status)
-- 1.3 [Functionalities of the Practice Application]()
-- 1.4 [Docker Instructions]()
-- 1.5 [Related Meeting Notes]
-2. [Evaluation of the Status of Deliverables]()
-3. [Evaluation of Tools and Processes]()
+- 1.3 [Functionalities of the Practice Application](https://github.com/bounswe/bounswe2023group3/wiki/Milestone-2-report#13-functionalities-of-the-practice-application)
+- 1.4 [Docker Instructions](https://github.com/bounswe/bounswe2023group3/wiki/Milestone-2-report#14-docker-instructions)
+- 1.5 [Related Meeting Notes]()
+2. [Evaluation of the Status of Deliverables](https://github.com/bounswe/bounswe2023group3/wiki/Milestone-2-report#2-evaluation-of-the-status-of-deliverables)
+3. [Evaluation of Tools and Processes](https://github.com/bounswe/bounswe2023group3/wiki/Milestone-2-report#3-evaluation-of-tools-and-processes)
 4. [Challenges Faced During the Process](https://github.com/bounswe/bounswe2023group3/wiki/Milestone-2-report#4-challenges-faced-during-the-process)
 5. [Individual Contribution Reports](https://github.com/bounswe/bounswe2023group3/wiki/Milestone-2-report#5-individual-contribution-reports)
 
