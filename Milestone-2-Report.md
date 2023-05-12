@@ -45,6 +45,9 @@ Our project is about a platform where users open “polls” for the other users
 ### 1.4. Docker Instructions
 ### 1.5. Related Meeting Notes
 
+ - [Meeting Notes #9](https://github.com/bounswe/bounswe2023group3/wiki/Meeting-Notes-of-26.04.2023)
+ - [Meeting Notes #10](https://github.com/bounswe/bounswe2023group3/wiki/Meeting-Notes-of-05.05.2023)
+ - [Meeting Notes #11](https://github.com/bounswe/bounswe2023group3/wiki/Meeting-Notes-of-10.05.2023)
 ***
 
 ## 2. Evaluation of the Status of Deliverables
