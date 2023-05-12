@@ -63,13 +63,7 @@ URL of the Swagger: [Swagger](http://13.50.251.248:8000/swagger/)
 
 I used 3 unit tests
 
-`    def setUp(self):
-        self.client = Client()
-        self.search_url = reverse('search_country')
-        self.add_to_favorites_url = reverse('add_to_favorites')
-        self.remove_from_favorites_url = reverse('remove_from_favorites')
-        self.list_favorites_url = reverse('list_favorites')
-
+`   
     def test_search_country_GET(self):
         response = self.client.get(self.search_url, {'country_name': 'Turkey'})
 
