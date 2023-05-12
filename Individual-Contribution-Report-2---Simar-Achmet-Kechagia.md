@@ -23,5 +23,6 @@ There are three unit tests in total:
 ![Screenshot from 2023-05-12 23-18-20](https://github.com/bounswe/bounswe2023group3/assets/94313316/ba46838f-4269-44ca-b46c-35d9b135db93)
 ## Sample API Calls:
 * You can check the Swagger Documentation of the practice app [here](http://13.50.251.248:8000/swagger/). You can check my API calls under the transportation section.
+* I have tested my API functions by sending example requests with Postman.
 ## Work Related To Release
 * I have contributed to the release of the application by helping the dockerization and deployment processes. Also I have tagged the application.
