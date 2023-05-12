@@ -8,6 +8,7 @@
 **https://github.com/bounswe/bounswe2023group3/issues/112**
 **https://github.com/bounswe/bounswe2023group3/issues/113**
 
+
 ## External API
 
 Rest Countries API is a web service that provides developers with various information about countries. Using this API, you can get a country's name, population, area, capital, geographic coordinates, official languages, currencies, territory and sub-region information, borders and many other information.
@@ -72,6 +73,12 @@ Swagger has served as an intuitive documentation tool, aiding my understanding a
 Docker has ensured the portability of my application by packaging all dependencies and environmental variables into a single container. It has allowed easy deployment across different servers or cloud environments and made my testing processes more efficient by quickly creating and demolishing test environments.
 
 Amazon Web Services (AWS) has provided reliable cloud computing services, enabling the swift and reliable deployment of my application. It has facilitated the creation and deployment of servers to run Docker images.
+
+## Lessons I learned
+
+I learned how to use github and git better, although I made a mistake at first and committed to main, then I mastered concepts such as review, branch, pull request.
+I learned the technologies I mentioned above.
+I realized the benefits of asking my teammates for help and learning together.
 
 ## Issues
 https://github.com/bounswe/bounswe2023group3/issues/112
