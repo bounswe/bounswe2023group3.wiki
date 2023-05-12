@@ -63,7 +63,8 @@ URL of the Swagger: [Swagger](http://13.50.251.248:8000/swagger/)
 
 I used 3 unit tests
 
-`    def test_search_country_GET(self):
+`    
+    def test_search_country_GET(self):
         response = self.client.get(self.search_url, {'country_name': 'Turkey'})
 
         self.assertEquals(response.status_code, 200)
@@ -77,7 +78,7 @@ I used 3 unit tests
 
         self.assertEquals(response.status_code, 200)
         self.assertEquals(FavoriteCountry.objects.count(), 1)
-``
+
     def test_remove_from_favorites_POST(self):
         self.client.post(self.add_to_favorites_url, {'country_name': 'Turkey'})
         response = self.client.post(self.remove_from_favorites_url, {'country_name': 'Turkey'})
