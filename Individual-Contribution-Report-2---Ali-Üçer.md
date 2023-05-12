@@ -1,6 +1,3 @@
-## Executive Summary
-
-
 ## Issues Related to Project
 
 **https://github.com/bounswe/bounswe2023group3/issues/87**
