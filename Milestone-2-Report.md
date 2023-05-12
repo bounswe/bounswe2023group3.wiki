@@ -69,7 +69,7 @@ other enpoint simply lists the history of the previously saved comment-evaluatio
  - Click here to see our [practice application](http://13.50.251.248:8000/).
  - Click here to see [code](https://github.com/bounswe/bounswe2023group3/tree/main/practice-app).
  - Click here to see [tag](https://github.com/bounswe/bounswe2023group3/releases/tag/Group3-Practice-App-Release-v.0.1).
- - Click here to see our [documented API](http://13.50.251.248:8000/swagger/)
+ - Click here to see our [documented API](http://13.50.251.248:8000/swagger/).
 
 
 ***
