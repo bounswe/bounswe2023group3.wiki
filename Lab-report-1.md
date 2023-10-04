@@ -13,10 +13,21 @@
 | Create a roadmap | [#119](https://github.com/bounswe/bounswe2023group3/issues/119) | Team | 10.10.2023 | 1hr |
 
 ## Risks
-Identify any risks that you anticipate in the upcoming week(s), and explain how you plan to mitigate them.
+- Front-end and mobile teams need to be more proficient in their respective frameworks, the learning time might be longer than expected. We will be using our time efficiently to catch up with the plans we make.
 
 ## Participants
 Every member attended this session.
+- [Ali Üçer](https://github.com/bounswe/bounswe2023group3/wiki/About-Ali-%C3%9C%C3%A7er)
+- [Alp Tuna](https://github.com/bounswe/bounswe2023group3/wiki/About-Alp-Tuna) (Communicator)
+- [Batuhan Çetin](https://github.com/bounswe/bounswe2023group3/wiki/About-Batuhan-%C3%87etin)
+- [Beyza Akçınar](https://github.com/bounswe/bounswe2023group3/wiki/About-Beyza-Ak%C3%A7%C4%B1nar)
+- [Faruk Yıldırım](https://github.com/bounswe/bounswe2023group3/wiki/About-Faruk-Y%C4%B1ld%C4%B1r%C4%B1m)
+- [Hatice Serra Hakyemez](https://github.com/bounswe/bounswe2023group3/wiki/About-Hatice-Serra-Hakyemez)
+- [Muhammet Batuhan İlhan](https://github.com/bounswe/bounswe2023group3/wiki/About-Muhammet-Batuhan-%C4%B0lhan)
+- [Simar Achmet Kechagia](https://github.com/bounswe/bounswe2023group3/wiki/About-Simar-Achmet-Kechagia)
+- [M. Berk Turgut]
+- [Taha Baturhan Akbulut]
+- [Berke]
 
 ## Additional Notes
 Include any other relevant information or comments regarding the week's progress or any additional insights you want to share. This section is optional.
