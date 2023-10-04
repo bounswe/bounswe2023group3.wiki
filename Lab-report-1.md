@@ -8,7 +8,7 @@
 ## Your plans for the next week
 | Description | Issue | Assignee | Due | Estimated Duration |
 | --- | --- | --- | --- | --- |
-| Complete the revision of the project requirements and design | [#5](#) | Team | 10.10.2023 | 0.5hr |
+| Complete the revision of the project requirements and design | [#117](#117) | Team | 10.10.2023 | 0.5hr |
 | Prepare the responsibility assignment matrix | [#10](#) | Team | 10.10.2023 | 0.5hr |
 | Create a roadmap | [#11](#) | Team | 10.10.2023 | 0.5hr |
 | Distribute the planned work for the upcoming milestones | [#11](#) | Team | 10.10.2023 | 0.5hr |
