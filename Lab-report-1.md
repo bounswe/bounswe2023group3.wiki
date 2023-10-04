@@ -19,6 +19,7 @@
 
 ## Risks
 - Front-end and mobile teams need to be more proficient in their respective frameworks, the learning time might be longer than expected. We will be using our time efficiently to catch up with the plans we make.
+- Revision of requirements and UML diagrams must be done carefully, otherwise there may be many conflicts on backend development.
 
 ## Participants
 Every member attended this session.
