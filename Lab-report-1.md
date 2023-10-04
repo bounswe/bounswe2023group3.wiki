@@ -33,6 +33,3 @@ Every member attended this session.
 - [M. Berk Turgut]
 - [Taha Baturhan Akbulut]
 - [Berke Çalışkan]
-
-## Additional Notes
-Include any other relevant information or comments regarding the week's progress or any additional insights you want to share. This section is optional.
