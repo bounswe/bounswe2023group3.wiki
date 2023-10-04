@@ -3,7 +3,7 @@
 **Date:** 4.10.2023
 
 ## Progress Summary
-Provide a high-level overview of **your progress during the week.** Mention any significant achievements, challenges, changes in the project plan, and write **the main objective for the following week** (not more than five sentences; you should be able to tell it to someone in 30 seconds in an elevator).
+**This week**, our team welcomed new members and ensured their access to our key communication channels like Discord, Github, and Whatsapp. We also established sub-teams for backend, frontend, and mobile development, while selecting the technologies to power our project. **Looking ahead to the next week**, our goal is to review our work from the previous semester, ensuring we are fully prepared to kickstart the implementation phase.
 
 ## Your plans for the next week
 | Description | Issue | Assignee | Due | Estimated Duration |
