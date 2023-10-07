@@ -1,3 +1,5 @@
+![IMG_3760 Cropped](https://github.com/bounswe/bounswe2023group3/assets/95189786/5a05ee6b-8e88-46f0-9562-e63ad91bddef)
+
 # About
 
 Hello! I am Berk. I am a senior Computer Engineering student in Bogazici University.
