@@ -11,7 +11,7 @@
 | Complete the revision of the project requirements and design | [#117](https://github.com/bounswe/bounswe2023group3/issues/117) | Team | 10.10.2023 | 4hr |
 | Prepare the responsibility assignment matrix | [#118](https://github.com/bounswe/bounswe2023group3/issues/118) | Team | 10.10.2023 | 1hr |
 | Create a roadmap | [#119](https://github.com/bounswe/bounswe2023group3/issues/119) | Team | 10.10.2023 | 1hr |
-| Creating about me pages for the new members | [#120](https://github.com/bounswe/bounswe2023group3/issues/120), [#121](https://github.com/bounswe/bounswe2023group3/issues/121) | Berk-Berke-Baturhan | 10.10.2023 | 0.5hr |
+| Creating about me pages for the new members | [#120](https://github.com/bounswe/bounswe2023group3/issues/120), [#121](https://github.com/bounswe/bounswe2023group3/issues/121), [#126](https://github.com/bounswe/bounswe2023group3/issues/126) | Berk-Berke-Baturhan | 10.10.2023 | 0.5hr |
 | Updating sidebar | [#122](https://github.com/bounswe/bounswe2023group3/issues/122) | Batuhan Çetin | 10.10.2023 | 0.5hr |
 | Decide on what technologies are going to be used for the mobile | [#123](https://github.com/bounswe/bounswe2023group3/issues/123) | Mobile Team | 10.10.2023 | 1hr |
 | Decide on what technologies are going to be used for the front-end | [#124](https://github.com/bounswe/bounswe2023group3/issues/124) | Front-end Team | 10.10.2023 | 1hr |
@@ -31,6 +31,6 @@ Every member attended this session.
 - [Hatice Serra Hakyemez](https://github.com/bounswe/bounswe2023group3/wiki/About-Hatice-Serra-Hakyemez)
 - [Muhammet Batuhan İlhan](https://github.com/bounswe/bounswe2023group3/wiki/About-Muhammet-Batuhan-%C4%B0lhan)
 - [Simar Achmet Kechagia](https://github.com/bounswe/bounswe2023group3/wiki/About-Simar-Achmet-Kechagia)
-- [M. Berk Turgut]
+- [M. Berk Turgut](https://github.com/bounswe/bounswe2023group3/wiki/About-Berk-Turgut)
 - [Taha Baturhan Akbulut]
 - [Berke Çalışkan]
