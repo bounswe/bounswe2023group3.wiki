@@ -32,5 +32,5 @@ Every member attended this session.
 - [Muhammet Batuhan İlhan](https://github.com/bounswe/bounswe2023group3/wiki/About-Muhammet-Batuhan-%C4%B0lhan)
 - [Simar Achmet Kechagia](https://github.com/bounswe/bounswe2023group3/wiki/About-Simar-Achmet-Kechagia)
 - [M. Berk Turgut](https://github.com/bounswe/bounswe2023group3/wiki/About-Berk-Turgut)
-- [Taha Baturhan Akbulut]
+- [Taha Baturhan Akbulut]()
 - [Berke Çalışkan](https://github.com/bounswe/bounswe2023group3/wiki/About-Berke-%C3%87al%C4%B1%C5%9Fkan)
