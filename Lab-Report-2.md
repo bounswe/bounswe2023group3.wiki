@@ -3,7 +3,7 @@
 **Date:** 10.10.2023
 
 ## Progress Summary
-**This week**,  **Looking ahead to the next week**, 
+**This week**, we completed the revision of our software requirements and decided on the technologies that are going to be used for the front-end, back-end and mobile front. **Looking ahead to the next week**, 
 
 ## What was planned for the week? How did it go?
 List the tasks that you planned to complete during the week. These should be based on the project plan and progress reports of previous weeks. If they are complete, include a reference to the related project development artifact.
@@ -14,8 +14,8 @@ Describe any discrepancies between the project plan and the actual progress. Did
 ## Your plans for the next week
 | Description | Issue | Assignee | Due | Estimated Duration |
 | --- | --- | --- | --- | --- |
-| Complete the project plan | [#117](https://github.com/bounswe/bounswe2023group3/issues/117) | Team | 12.10.2023 | 4hr |
-| Prepare the responsibility assignment matrix | [#118](https://github.com/bounswe/bounswe2023group3/issues/118) | Team | 10.10.2023 | 1hr |
+| Complete the project plan| [#119](https://github.com/bounswe/bounswe2023group3/issues/119) | Team | 12.10.2023 | 2hr |
+| Complete the responsibility assignment matrix | [#118](https://github.com/bounswe/bounswe2023group3/issues/118) | Team | 12.10.2023 | 2hr |
 
 ## Risks
 - 
@@ -29,5 +29,4 @@ Describe any discrepancies between the project plan and the actual progress. Did
 - [Muhammet Batuhan İlhan](https://github.com/bounswe/bounswe2023group3/wiki/About-Muhammet-Batuhan-%C4%B0lhan)
 - [Simar Achmet Kechagia](https://github.com/bounswe/bounswe2023group3/wiki/About-Simar-Achmet-Kechagia)
 - [M. Berk Turgut](https://github.com/bounswe/bounswe2023group3/wiki/About-Berk-Turgut)
-- [Taha Baturhan Akbulut]()
 - [Berke Çalışkan](https://github.com/bounswe/bounswe2023group3/wiki/About-Berke-%C3%87al%C4%B1%C5%9Fkan)
