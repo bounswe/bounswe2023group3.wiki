@@ -98,12 +98,6 @@
   <li>2.6.1: The platform should have a section called "trending" which includes the most popular polls in the platform.</li>
 </ul>
 </details>
-<details> 
-<summary>2.7: Poll Types </summary>
-<ul>
-  <li>2.7.1: There shall be different poll type options in the platform such as yes-no polls, true-false polls, multiple choice polls etc.</li>
-</ul>
-</details>
 <h1> Nonfunctional Requirements </h1>
 <details> 
 <summary>3.1: Portability </summary>
