@@ -8,7 +8,7 @@
 ## What was planned for the week? How did it go?
 | Description | Issue | Assignee | Due | PR | Estimated Duration | Actual Duration | 
 | -------- | ----- | -------- | --- | --- | --- | --- |
-| Requirement revision | [#117](#117) | Team | 10.10.2023 | -- |  4hr | 2.5hr |
+| Requirement revision | [#117](https://github.com/bounswe/bounswe2023group3/issues/120) | Team | 10.10.2023 | -- |  4hr | 2.5hr |
 | New members created their about me pages | [#120](https://github.com/bounswe/bounswe2023group3/issues/120) [#121](https://github.com/bounswe/bounswe2023group3/issues/121) [#126](https://github.com/bounswe/bounswe2023group3/issues/126) | Berk, Berke and Baturhan | 10.10.2023 | -- | 0.5hr | 0.5hr |
 | Decided on the technologies that we will use for the backend | [#125](https://github.com/bounswe/bounswe2023group3/issues/125) | Batuhan İlhan, Batuhan Çetin and Alp | 10.10.2023 | -- | 1.5hr | 1hr |
 | Decided on the technologies that we will use for the frontend | [#124](https://github.com/bounswe/bounswe2023group3/issues/124) | Beyza, Hatice Serra, Berk and Ali | 10.10.2023 | -- | 1.5hr | 1hr |
