@@ -23,9 +23,9 @@ Describe any discrepancies between the project plan and the actual progress. Did
 | --- | --- | --- | --- | --- |
 | Complete the project plan| [#119](https://github.com/bounswe/bounswe2023group3/issues/119) | Team | 12.10.2023 | 2hr |
 | Complete the responsibility assignment matrix | [#118](https://github.com/bounswe/bounswe2023group3/issues/118) | Team | 12.10.2023 | 2hr |
-| Learn Node.js  | [#129](https://github.com/bounswe/bounswe2023group3/issues/129) | Backend Team | 17.10.2023 | 10 hr |
-| Learn Flutter  | [#128](https://github.com/bounswe/bounswe2023group3/issues/128) | Mobil Team | 17.10.2023 | 10 hr |
-| Learn Angular  | [#130](https://github.com/bounswe/bounswe2023group3/issues/130) | Frontend Team | 17.10.2023 | 10 hr |
+| Research and get familiar with Node.js  | [#129](https://github.com/bounswe/bounswe2023group3/issues/129) | Backend Team | 17.10.2023 | 10 hr |
+| Research and get familiar with Flutter  | [#128](https://github.com/bounswe/bounswe2023group3/issues/128) | Mobil Team | 17.10.2023 | 10 hr |
+| Research and get familiar with Angular  | [#130](https://github.com/bounswe/bounswe2023group3/issues/130) | Frontend Team | 17.10.2023 | 10 hr |
 
 ## Risks
 - If project plan is prepared carelessly, things may go wrong during the semester. Therefore, we must determine and assign the tasks and timeline rigorously.
