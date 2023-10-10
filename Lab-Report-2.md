@@ -3,10 +3,9 @@
 **Date:** 10.10.2023
 
 ## Progress Summary
-**This week**, we completed the revision of our software requirements and decided on the technologies that are going to be used for the front-end, back-end and mobile front. **Looking ahead to the next week**, 
+**This week**, we completed the revision of our software requirements such as... We decided on the technologies that are going to be used for the front-end, back-end and mobile implementations. **Looking ahead to the next week**, we will be finalizing the revision of our UML diagrams, complete our project plans and get more familiar with the technologies we chose.
 
 ## What was planned for the week? How did it go?
-List the tasks that you planned to complete during the week. These should be based on the project plan and progress reports of previous weeks. If they are complete, include a reference to the related project development artifact.
 
 ## Planned vs. Actual
 Describe any discrepancies between the project plan and the actual progress. Did tasks take as much time as expected, or shorter/longer? Did you accomplish all the tasks planned for the week? Describe any new issues that you encountered during the week, which were not planned for. These could be technical or non-technical issues. Explain how you plan to address these issues in the upcoming week(s).
