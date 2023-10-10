@@ -6,6 +6,14 @@
 **This week**, we completed the revision of our software requirements such as moderator authentication and logout feature, and removed some ambiguities. We decided on the technologies that are going to be used for the front-end, back-end and mobile implementations. **Looking ahead to the next week**, we will be finalizing the revision of our UML diagrams, complete our project plans and get more familiar with the technologies we chose.
 
 ## What was planned for the week? How did it go?
+| Description | Issue | Assignee | Due | PR | Estimated Duration | Actual Duration | 
+| -------- | ----- | -------- | --- | --- | --- | --- |
+| Requirement revision | [#117](#117) | Team | 10.10.2023 | -- |  4hr | 2.5hr |
+| New members created their about me pages | [#120](https://github.com/bounswe/bounswe2023group3/issues/120) [#121](https://github.com/bounswe/bounswe2023group3/issues/121) [#126](https://github.com/bounswe/bounswe2023group3/issues/126) | Berk, Berke and Baturhan | 10.10.2023 | -- | 0.5hr | 0.5hr |
+| Decided on the technologies that we will use for the backend | [#125](https://github.com/bounswe/bounswe2023group3/issues/125) | Batuhan İlhan, Batuhan Çetin and Alp | 10.10.2023 | -- | 1.5hr | 1hr |
+| Decided on the technologies that we will use for the frontend | [#124](https://github.com/bounswe/bounswe2023group3/issues/124) | Beyza, Hatice Serra, Berk and Ali | 10.10.2023 | -- | 1.5hr | 1hr |
+| Decided on the technologies that we will use for the mobile | [#123](https://github.com/bounswe/bounswe2023group3/issues/123) | Simar, Baturhan, Berke and Faruk | 10.10.2023 | -- | 1hr | 1.5hr |
+| Updated the sidebar| [#122](#122) | Batuhan Çetin and Berke | 10.10.2023 | -- | 0.5hr | 0.5hr |
 
 ## Planned vs. Actual
 Describe any discrepancies between the project plan and the actual progress. Did tasks take as much time as expected, or shorter/longer? Did you accomplish all the tasks planned for the week? Describe any new issues that you encountered during the week, which were not planned for. These could be technical or non-technical issues. Explain how you plan to address these issues in the upcoming week(s).
