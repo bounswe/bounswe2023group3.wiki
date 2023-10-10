@@ -16,7 +16,7 @@
 | Updated the sidebar| [#122](#122) | Batuhan Çetin and Berke | 10.10.2023 | -- | 0.5hr | 0.5hr |
 
 ## Planned vs. Actual
-Describe any discrepancies between the project plan and the actual progress. Did tasks take as much time as expected, or shorter/longer? Did you accomplish all the tasks planned for the week? Describe any new issues that you encountered during the week, which were not planned for. These could be technical or non-technical issues. Explain how you plan to address these issues in the upcoming week(s).
+Except for some tasks, we managed to meet our initial expectations. However we were not able to complete the revision of the project design, the responsibility assignment matrix and the project roadmap due to lack of time. This week we are going to complete these tasks too. 
 
 ## Your plans for the next week
 | Description | Issue | Assignee | Due | Estimated Duration |
@@ -26,6 +26,7 @@ Describe any discrepancies between the project plan and the actual progress. Did
 | Research and get familiar with Node.js  | [#129](https://github.com/bounswe/bounswe2023group3/issues/129) | Backend Team | 17.10.2023 | 10 hr |
 | Research and get familiar with Flutter  | [#128](https://github.com/bounswe/bounswe2023group3/issues/128) | Mobil Team | 17.10.2023 | 10 hr |
 | Research and get familiar with Angular  | [#130](https://github.com/bounswe/bounswe2023group3/issues/130) | Frontend Team | 17.10.2023 | 10 hr |
+| Revision of the project design | [#131](https://github.com/bounswe/bounswe2023group3/issues/131) | Team | 17.10.2023 | 3 hr |
 
 ## Risks
 - If project plan is prepared carelessly, things may go wrong during the semester. Therefore, we must determine and assign the tasks and timeline rigorously.
