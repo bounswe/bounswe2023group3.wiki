@@ -30,7 +30,7 @@ Except for some tasks, we managed to meet our initial expectations. However we w
 
 ## Risks
 - If project plan is prepared carelessly, things may go wrong during the semester. Therefore, we must determine and assign the tasks and timeline rigorously.
-- If someone cannot learn the framework in a reasonable amount of time, they may not be able to start making contributions, which may cause delay in timeline.
+- If someone can not learn the his or her subject in a reasonable amount of time, they may not be able to start making contributions, which may cause delay in timeline.
 - If we distribute tasks inequally, some members may experience burnout and their productivity may decrease.
 
 ## Participants
