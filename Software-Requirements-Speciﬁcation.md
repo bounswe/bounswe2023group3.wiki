@@ -16,7 +16,7 @@
 <summary>1.1: Authentication </summary>
 <ul>
   <li>1.1.1: Authentication shall be available on the main page.</li>
-  <li>1.1.2: Users shall be able to authenticate with username/e-mail and password they've provided upon registering.</li>
+  <li>1.1.2: Users shall be able to authenticate with username and password they've provided upon registering.</li>
   <li>1.1.3: Users shall be treated as guests before authenticating.</li>
   <li>1.1.4: Users shall be able to do user actions after authenticating.</li>
   <li>1.1.5: Users shall stay authenticated for a certain time once they are authenticated. Users must be re-authenticated after this peroid ends.</li>
