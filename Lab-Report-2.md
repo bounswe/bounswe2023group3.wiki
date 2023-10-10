@@ -3,7 +3,7 @@
 **Date:** 10.10.2023
 
 ## Progress Summary
-**This week**, we completed the revision of our software requirements such as... We decided on the technologies that are going to be used for the front-end, back-end and mobile implementations. **Looking ahead to the next week**, we will be finalizing the revision of our UML diagrams, complete our project plans and get more familiar with the technologies we chose.
+**This week**, we completed the revision of our software requirements such as moderator authentication and logout feature, and removed some ambiguities. We decided on the technologies that are going to be used for the front-end, back-end and mobile implementations. **Looking ahead to the next week**, we will be finalizing the revision of our UML diagrams, complete our project plans and get more familiar with the technologies we chose.
 
 ## What was planned for the week? How did it go?
 
