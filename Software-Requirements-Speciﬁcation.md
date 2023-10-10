@@ -17,9 +17,11 @@
 <ul>
   <li>1.1.1: Authentication shall be available on the main page.</li>
   <li>1.1.2: Users shall be able to authenticate with username and password they've provided upon registering.</li>
-  <li>1.1.3: Users shall be treated as guests before authenticating.</li>
-  <li>1.1.4: Users shall be able to do user actions after authenticating.</li>
-  <li>1.1.5: Users shall stay authenticated for a certain time once they are authenticated. Users must be re-authenticated after this peroid ends.</li>
+  <li>1.1.3: Users must verify their e-mail after registration.</li>
+  <li>1.1.4: Users shall be treated as guests before authenticating.</li>
+  <li>1.1.5: Users shall be able to do user actions after authenticating.</li>
+  <li>1.1.6: Users shall stay authenticated for a certain time once they are authenticated. Users must be re-authenticated after this peroid ends.</li>
+  <li>1.1.7: User shall be able to reset password by clicking forgot password button.</li>
 </ul>
 </details>
 <details open> 
@@ -47,6 +49,7 @@
   <li>1.3.9: Users shall be able to send prediction poll creation requests to moderator users. They shall provide a deadline for the prediction poll voting. They shall provide the prediction poll creation request with at least one tag.</li>
   <li>1.3.10: Users shall be able to send the outcome verification request of a poll they created to the moderators. This outcome verification request should consist of the outcome and the reference of the outcome so that a moderator can check and verify the result of the poll.</li>
   <li>1.3.11: Users shall be able to logout from the system.</li>
+  <li>1.3.12: Users shall be able to change their passwords.</li>
 </ul>
 </details>
 <details open> 
