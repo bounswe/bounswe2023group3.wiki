@@ -58,6 +58,7 @@
   <li>1.4.4: Moderators shall be able to modify the tags of a prediction poll creation request. </li>
   <li>1.4.5: Moderators shall provide their reasons for disapproval of a poll creation request to the user who has sent the request.</li>
   <li>1.4.6: Moderators should be able to ban users who misbehave/get reported.</li>
+  <li>1.4.7: Moderators shall be able to logout.</li>
 </ul>
 </details>
 <h2> System Requirements </h2>
