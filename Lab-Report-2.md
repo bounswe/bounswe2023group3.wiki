@@ -17,7 +17,9 @@ Describe any discrepancies between the project plan and the actual progress. Did
 | Complete the responsibility assignment matrix | [#118](https://github.com/bounswe/bounswe2023group3/issues/118) | Team | 12.10.2023 | 2hr |
 
 ## Risks
-- 
+- If project plan is prepared carelessly, things may go wrong during the semester. Therefore, we must determine and assign the tasks and timeline rigorously.
+- If someone cannot learn the framework in a reasonable amount of time, they may not be able to start making contributions, which may cause delay in timeline.
+- If we distribute tasks inequally, some members may experience burnout and their productivity may decrease.
 
 ## Participants
 - [Alp Tuna](https://github.com/bounswe/bounswe2023group3/wiki/About-Alp-Tuna) (Communicator)
