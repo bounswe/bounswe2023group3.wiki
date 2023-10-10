@@ -12,7 +12,7 @@
 
 <h1> Functional Requirements </h1>
 <h2> User Requirements </h2>
-<details> 
+<details open> 
 <summary>1.1: Authentication </summary>
 <ul>
   <li>1.1.1: Authentication shall be available on the main page.</li>
@@ -22,7 +22,7 @@
   <li>1.1.5: Users shall stay authenticated for a certain time once they are authenticated. Users must be re-authenticated after this peroid ends.</li>
 </ul>
 </details>
-<details> 
+<details open> 
 <summary>1.2: Guest Actions </summary>
 <ul>
   <li>1.2.1: Guests shall be able to view polls on the platform.</li>
@@ -33,7 +33,7 @@
   <li>1.2.6: Guests shall not be able to follow users.</li>
 </ul>
 </details>
-<details> 
+<details open> 
 <summary>1.3: User Actions </summary>
 <ul>
   <li>1.3.1: Users shall be able to vote in prediction polls.</li>
@@ -49,7 +49,7 @@
   <li>1.3.11: Users shall be able to logout from the system.</li>
 </ul>
 </details>
-<details> 
+<details open> 
 <summary>1.4: Moderator Actions </summary>
 <ul>
   <li>1.4.1: Moderators shall be able to inspect the prediction poll creation requests of the users.</li>
@@ -62,51 +62,51 @@
 </ul>
 </details>
 <h2> System Requirements </h2>
-<details> 
+<details open> 
 <summary>2.1: Rating </summary>
 <ul>
   <li>2.1.1: The system shall calculate the weight of the event and add/subtract it to/from the rating of the user after the event's outcome is settled.</li>
 </ul>
 </details>
-<details> 
+<details open> 
 <summary>2.2: Categorization </summary>
 <ul>
   <li>2.2.1: Every poll and rating of the users shall be categorized using tags.</li>
 </ul>
 </details>
-<details> 
+<details open> 
 <summary>2.3: User Roles </summary>
 <ul>
   <li>2.3.1: There shall be users with different roles in the system. There shall be moderators and regular users.</li>
 </ul>
 </details>
-<details> 
+<details open> 
 <summary>2.4: Collective Estimate Of The Result Of The Predictions Made </summary>
 <ul>
   <li>2.4.1: There shall be an algorithm that calculates the contribution of the users to the collective estimate according to their rating.</li>
 </ul>
 </details>
-<details> 
+<details open> 
 <summary>2.5: Ranking System </summary>
 <ul>
   <li>2.5.1: The platform shall include a ranking system based on general and tag specific ratings.</li>
 </ul>
 </details>
-<details> 
+<details open> 
 <summary>2.6: Trending Section </summary>
 <ul>
   <li>2.6.1: The platform should have a section called "trending" which includes the most popular polls in the platform.</li>
 </ul>
 </details>
 <h1> Nonfunctional Requirements </h1>
-<details> 
+<details open> 
 <summary>3.1: Portability </summary>
 <ul>
   <li>3.1.1: People should be able to access the platform's webpage from commonly used browsers such as Chrome, Safari, Firefox, and Internet Explorer. UI, UX, and performance should not be affected much from browser to browser.</li>
   <li>3.1.2: The mobile App should be supported on all Android versions later than Android 13 without any UI, UX or performance issues.</li>
 </ul>
 </details>
-<details> 
+<details open> 
 <summary>3.2: Privacy </summary>
 <ul>
   <li>3.2.1: The platform shall comply with the rules specified by KVKK and GDPR.</li>
@@ -114,7 +114,7 @@
   <li>3.2.3: If the Privacy Policy changes, users must be notified about the changes.</li>
 </ul>
 </details>
-<details> 
+<details open> 
 <summary>3.3: Security </summary>
 <ul>
   <li>3.3.1: The platform shall use HTTPS protocol.</li>
@@ -124,7 +124,7 @@
   <li>3.3.5: Users shall be notified in the event of a password change.</li>
 </ul>
 </details>
-<details> 
+<details open> 
 <summary>3.4: Performance and Reliability </summary>
 <ul>
   <li>3.4.1: Load time of any page in the platform shall be maximum 6 seconds.</li>
