@@ -42,7 +42,7 @@
 
 [Mockups](https://github.com/bounswe/bounswe2023group3/wiki/Mockups)
 
-[Project Roadmap] (https://github.com/bounswe/bounswe2023group3/wiki/Project-Roadmap)
+[Project Roadmap](https://github.com/bounswe/bounswe2023group3/wiki/Project-Roadmap)
 
 <details>
   <summary>Diagrams</summary>
