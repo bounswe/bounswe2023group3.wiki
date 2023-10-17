@@ -3,12 +3,12 @@
 **Date:** 17.10.2023
 
 ## Progress Summary
-**This week**, we completed our project plan and prepared the responsibility assignment matrix. Next, we continued with the revision of our project design and revised our class, use case and sequence diagrams. Throughout the week, each team learned and practiced on the technologies that they are going to use in the implementation of the project. **Looking ahead to the next week**, each team will have completed some initial works in their respective part most of which is related to user login, authentication and basic design components, moreover the app base will be deployed.
+**This week**, we completed our project plan and prepared the responsibility assignment matrix. Next, we continued with the revision of our project design and revised our class, use case and sequence diagrams. Throughout the week, each team learned and practiced on the technologies that they are going to use in the implementation of the project. **Looking ahead to the next week**, each team will have completed some initial works in their respective part most of which is related to user login, authentication and basic design components, and more importantly, the app base will be deployed.
 
 ## What was planned for the week? How did it go?
 | Description | Issue | Assignee | Due | PR | Estimated Duration | Actual Duration |
 | --- | --- | --- | --- | --- | --- | --- |
-| Complete the project plan| [#119](https://github.com/bounswe/bounswe2023group3/issues/119) | Team | 12.10.2023 | 2hr | 3hr |
+| Complete the project plan| [#119](https://github.com/bounswe/bounswe2023group3/issues/119) | Team | 12.10.2023 | --- | 2hr | 3hr |
 | Complete the responsibility assignment matrix | [#118](https://github.com/bounswe/bounswe2023group3/issues/118) | Team | 12.10.2023 | --- | 2hr | 1.5hr |
 | Research and get familiar with Node.js  | [#129](https://github.com/bounswe/bounswe2023group3/issues/129) | Backend Team | 17.10.2023 | --- |10 hr | 10hr |
 | Research and get familiar with Flutter  | [#128](https://github.com/bounswe/bounswe2023group3/issues/128) | Mobil Team | 17.10.2023 | --- | 10 hr | 10hr |
@@ -16,18 +16,22 @@
 | Revision of the project design | [#131](https://github.com/bounswe/bounswe2023group3/issues/131) | Team | 17.10.2023 | --- | 3 hr | 2hr |
 
 ## Planned vs. Actual
-
+This week, almost everything went according to the plan and most tasks were in line with their estimated duration. We were behind on completing the revision of our UML diagrams, but eventually necessary parts were edited.
 
 ## Your plans for the next week
 | Description | Issue | Assignee | Due | Estimated Duration |
 | --- | --- | --- | --- | --- |
-| Complete the project plan| [#119](https://github.com/bounswe/bounswe2023group3/issues/119) | Team | 12.10.2023 | 2hr |
-| Complete the responsibility assignment matrix | [#118](https://github.com/bounswe/bounswe2023group3/issues/118) | Team | 12.10.2023 | 2hr |
-| Research and get familiar with Node.js  | [#129](https://github.com/bounswe/bounswe2023group3/issues/129) | Backend Team | 17.10.2023 | 10 hr |
-| Research and get familiar with Flutter  | [#128](https://github.com/bounswe/bounswe2023group3/issues/128) | Mobil Team | 17.10.2023 | 10 hr |
+| Deploy the app | [#]() | Team | 23.10.2023 | 2hr |
+| Implement a user login page | [#]() | Frontend Team | 23.10.2023 | 2hr |
+| Implement some basic components | [#]() | Frontend Team | 23.10.2023 | 2 hr |
+| Create the database | [#]() | Backend Team | 23.10.2023 | 2 hr |
+|  | [#]() | Backend Team | 23.10.2023 | 2 hr |
+|  | [#]() | Mobile Team | 23.10.2023 | 2 hr |
+|  | [#]() | Mobile Team | 23.10.2023 | 2 hr |
 
 ## Risks
--
+- Some members might have a problem with the code base and its functions like push and pull. Also closing comments may not be good enough. So we will be getting used to and building some common agreements around this issue.
+- Since each team will have independent builds in the beginning of our implementation, each part might not go hand-in-hand, but we will be in contact with other sub-teams to be aware of how everyone is doing. 
 
 ## Participants
 - [Alp Tuna](https://github.com/bounswe/bounswe2023group3/wiki/About-Alp-Tuna) (Communicator)
