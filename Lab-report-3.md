@@ -27,7 +27,7 @@ In the lab hour we were given the information that image annotation is mandatory
 
 ## Implementation Strategies
 - **Main branch protection:**  We will use pull requests to ensure main branch protection, a request will need another member's approval in order to be merged with the main branch.
-- **Unit tests:** 
+- **Unit tests:** Before merging branches to main, unit tests must be done in branches. However, the new code can be pushed without testing to the branch. If the unit tests are done, the member who did the unit tests should specify that unit tests have been completed in pull request. Unit tests will be prepared and applied by the person who implemented the new features.
 - **Code styling:** The backend and the frontend teams decided to use the Prettier formatter. The mobile team decided to use the built-in command line tool of Dart for formatting (after the last argument of the widget, there will be comma even though not needed). 
 - **Branching:** We will create a new branch for every issue. Name of the issue will be the prefix_of_the_team + "-" + issue_number. Prefixes are be, fe, and app for backend, frontend and mobile teams respectively. We may add some optional description to base_issue_name(defined notation above) in this format base_issue_name  +  "/" + description.
 
