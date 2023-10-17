@@ -34,7 +34,6 @@ In the lab hour we were given the information that image annotation is mandatory
 ## Your plans for the next week
 | Description | Issue | Assignee | Due | Estimated Duration |
 | --- | --- | --- | --- | --- |
-| Deploy the app | [#]() | Team | 23.10.2023 | 2hr |
 | Implement a welcome page | [#146](https://github.com/bounswe/bounswe2023group3/issues/146) | Frontend Team | 23.10.2023 | 2hr |
 | Implement a login and sign-up page | [#148](https://github.com/bounswe/bounswe2023group3/issues/148) | Frontend Team | 23.10.2023 | 2hr |
 | Implement some basic components | [#149](https://github.com/bounswe/bounswe2023group3/issues/149) | Frontend Team | 23.10.2023 | 2 hr |
