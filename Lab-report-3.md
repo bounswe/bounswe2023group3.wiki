@@ -29,7 +29,7 @@ In the lab hour we were given the information that image annotation is mandatory
 - **Main branch protection:**  We will use pull requests to ensure main branch protection, a request will need another member's approval in order to be merged with the main branch.
 - **Unit tests:** 
 - **Code styling:** 
-- **Branching:** 
+- **Branching:** We will create a new branch for every issue. Name of the issue will be the prefix_of_the_team + "-" + issue_number. Prefixes are be, fe, and app for backend, frontend and mobile teams respectively. We may add some optional description in this format base_issue_name(defined notation above)  +  "/" + description.
 
 ## Your plans for the next week
 | Description | Issue | Assignee | Due | Estimated Duration |
