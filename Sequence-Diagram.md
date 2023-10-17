@@ -14,5 +14,7 @@ Welcome to our sequence diagram page! You can find our sequence diagrams below.
 ![sequence-Like Poll drawio](https://user-images.githubusercontent.com/77202451/230771449-2765ec58-87e4-4de8-9c6e-8ec2c0700511.png)
 ![sequence-Like Comment drawio](https://user-images.githubusercontent.com/77202451/230771453-e3546e71-cda7-4ec5-8391-16364a134fbf.png)
 ![sequence-Make Comment drawio](https://user-images.githubusercontent.com/77202451/230771458-8fb317dd-b216-48e6-8387-0c647a62d7c2.png)
+![sequence-Add Annottation](https://github.com/bounswe/bounswe2023group3/assets/120921965/da4a16ec-a9c2-4247-ad1f-7e07957d3256)
+![sequence-Show Annotation](https://github.com/bounswe/bounswe2023group3/assets/120921965/b964dd3b-e2e3-4aae-8afd-4debc82e8da5)
 
 
