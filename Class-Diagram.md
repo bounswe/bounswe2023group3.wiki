@@ -6,4 +6,5 @@ Welcome to our class diagram page! You can find our class diagram below.
 <br>
 
 
-![Cmpe352_ClassDiagram (2)-1](https://user-images.githubusercontent.com/56367500/230956520-71a0e663-a7f1-46ee-9b3d-1649c17b0a3d.png)
+
+![NewClassDiagram](https://github.com/bounswe/bounswe2023group3/assets/56367500/3ef592a6-ab7d-4691-b322-6f3550e26a0f)
