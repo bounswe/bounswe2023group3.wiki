@@ -8,7 +8,7 @@
 ## What was planned for the week? How did it go?
 | Description | Issue | Assignee | Due | PR | Estimated Duration | Actual Duration |
 | --- | --- | --- | --- | --- | --- | --- |
-| Complete the project plan| [#119](https://github.com/bounswe/bounswe2023group3/issues/119) | Team | 12.10.2023 | [Project Roadmap](https://github.com/bounswe/bounswe2023group3/wiki/Project-Roadmap) | 2hr | 3hr |
+| Complete the project plan| [#119](https://github.com/bounswe/bounswe2023group3/issues/119) | Team | 12.10.2023 | [Project Roadmap](https://github.com/bounswe/bounswe2023group3/wiki/Project-Roadmap) | 2hr | 5hr |
 | Complete the responsibility assignment matrix | [#118](https://github.com/bounswe/bounswe2023group3/issues/118) | Team | 12.10.2023 | [RAM](https://github.com/bounswe/bounswe2023group3/wiki/RAM-451) | 2hr | 1.5hr |
 | Research and get familiar with Node.js  | [#129](https://github.com/bounswe/bounswe2023group3/issues/129) | Backend Team | 17.10.2023 | --- |10 hr | 10hr |
 | Research and get familiar with Flutter  | [#128](https://github.com/bounswe/bounswe2023group3/issues/128) | Mobil Team | 17.10.2023 | --- | 10 hr | 10hr |
@@ -28,7 +28,7 @@ In the lab hour we were given the information that image annotation is mandatory
 ## Implementation Strategies
 - **Main branch protection:**  We will use pull requests to ensure main branch protection, a request will need another member's approval in order to be merged with the main branch.
 - **Unit tests:** 
-- **Code styling:** 
+- **Code styling:** The backend and the frontend teams decided to use the Prettier formatter. The mobile team decided to use the built-in command line tool of Dart for formatting (after the last argument of the widget, there will be comma even though not needed). 
 - **Branching:** We will create a new branch for every issue. Name of the issue will be the prefix_of_the_team + "-" + issue_number. Prefixes are be, fe, and app for backend, frontend and mobile teams respectively. We may add some optional description to base_issue_name(defined notation above) in this format base_issue_name  +  "/" + description.
 
 ## Your plans for the next week
