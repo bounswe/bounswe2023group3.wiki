@@ -10,10 +10,10 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | Complete the project plan| [#119](https://github.com/bounswe/bounswe2023group3/issues/119) | Team | 12.10.2023 | [Project Roadmap](https://github.com/bounswe/bounswe2023group3/wiki/Project-Roadmap) | 2hr | 5hr |
 | Complete the responsibility assignment matrix | [#118](https://github.com/bounswe/bounswe2023group3/issues/118) | Team | 12.10.2023 | [RAM](https://github.com/bounswe/bounswe2023group3/wiki/RAM-451) | 2hr | 1.5hr |
-| Research and get familiar with Node.js  | [#129](https://github.com/bounswe/bounswe2023group3/issues/129) | Backend Team | 17.10.2023 | --- |10 hr | 10hr |
-| Research and get familiar with Flutter  | [#128](https://github.com/bounswe/bounswe2023group3/issues/128) | Mobile Team | 17.10.2023 | [Issue](https://github.com/bounswe/bounswe2023group3/issues/128#issuecomment-1766540925) | 10 hr | 10hr |
-| Research and get familiar with Angular  | [#130](https://github.com/bounswe/bounswe2023group3/issues/130) | Frontend Team | 17.10.2023 | [Issue](https://github.com/bounswe/bounswe2023group3/issues/130#issuecomment-1766427841) | 10 hr | 10 hr |
-| Revision of the project design | [#131](https://github.com/bounswe/bounswe2023group3/issues/131) | Team | 17.10.2023 | [Class Diagram](https://github.com/bounswe/bounswe2023group3/wiki/Class-Diagram), [Sequence Diagram](https://github.com/bounswe/bounswe2023group3/wiki/Sequence-Diagram), [Use Case Diagram](https://github.com/bounswe/bounswe2023group3/wiki/Use-Case-Diagram) | 3 hr | 2hr |
+| Research and get familiar with Node.js  | [#129](https://github.com/bounswe/bounswe2023group3/issues/129) | Backend Team | 17.10.2023 | --- |10hr | 10hr |
+| Research and get familiar with Flutter  | [#128](https://github.com/bounswe/bounswe2023group3/issues/128) | Mobile Team | 17.10.2023 | [Issue](https://github.com/bounswe/bounswe2023group3/issues/128#issuecomment-1766540925) | 10hr | 10hr |
+| Research and get familiar with Angular  | [#130](https://github.com/bounswe/bounswe2023group3/issues/130) | Frontend Team | 17.10.2023 | [Issue](https://github.com/bounswe/bounswe2023group3/issues/130#issuecomment-1766427841) | 10hr | 10hr |
+| Revision of the project design | [#131](https://github.com/bounswe/bounswe2023group3/issues/131) | Team | 17.10.2023 | [Class Diagram](https://github.com/bounswe/bounswe2023group3/wiki/Class-Diagram), [Sequence Diagram](https://github.com/bounswe/bounswe2023group3/wiki/Sequence-Diagram), [Use Case Diagram](https://github.com/bounswe/bounswe2023group3/wiki/Use-Case-Diagram) | 3hr | 2hr |
 
 ## Planned vs. Actual
 This week, almost everything went according to the plan and most tasks were in line with their estimated duration. We were behind on completing the revision of our UML diagrams, but eventually necessary parts were edited.
@@ -22,7 +22,7 @@ In the lab hour we were given the information that image annotation is mandatory
 
 | Description | Issue | Assignee | Due | PR | Estimated Duration | Actual Duration |
 | --- | --- | --- | --- | --- | --- | --- |
-| Add requirements related to image & annotation | [#141](https://github.com/bounswe/bounswe2023group3/issues/141) | Berk | 17.10.2023 | [Requirements](https://github.com/bounswe/bounswe2023group3/wiki/Software-Requirements-Speci%EF%AC%81cation) 1.3.7 to 1.3.9 | 0.5h | 0.5h |
+| Add requirements related to image & annotation | [#141](https://github.com/bounswe/bounswe2023group3/issues/141) | Berk | 17.10.2023 | [Requirements](https://github.com/bounswe/bounswe2023group3/wiki/Software-Requirements-Speci%EF%AC%81cation) 1.3.7 to 1.3.9 | 0.5hr | 0.5hr |
 
 
 ## Implementation Strategies
@@ -36,13 +36,13 @@ In the lab hour we were given the information that image annotation is mandatory
 | --- | --- | --- | --- | --- |
 | Implement a welcome page | [#146](https://github.com/bounswe/bounswe2023group3/issues/146) | Frontend Team | 23.10.2023 | 2hr |
 | Implement a login and sign-up page | [#148](https://github.com/bounswe/bounswe2023group3/issues/148) | Frontend Team | 23.10.2023 | 2hr |
-| Implement some basic components | [#149](https://github.com/bounswe/bounswe2023group3/issues/149) | Frontend Team | 23.10.2023 | 2 hr |
-| Decide on a design palette | [#144](https://github.com/bounswe/bounswe2023group3/issues/144) | Frontend, Mobile Team | 23.10.2023 | 2 hr |
-| Draw ER diagram for the database | [#138](https://github.com/bounswe/bounswe2023group3/issues/138) | Backend Team | 23.10.2023 | 2 hr |
-| Decide on and create the database | [#145](https://github.com/bounswe/bounswe2023group3/issues/145) | Backend Team | 23.10.2023 | 2 hr |
-| Connect backend with the database | [#147](https://github.com/bounswe/bounswe2023group3/issues/147) | Backend Team | 23.10.2023 | 2 hr |
-| Designing and implementing a welcome page | [#142](https://github.com/bounswe/bounswe2023group3/issues/142) | Mobile Team | 23.10.2023 | 2 hr |
-| Implement a login and sign-up page | [#143](https://github.com/bounswe/bounswe2023group3/issues/143) | Mobile Team | 23.10.2023 | 2 hr |
+| Implement some basic components | [#149](https://github.com/bounswe/bounswe2023group3/issues/149) | Frontend Team | 23.10.2023 | 2hr |
+| Decide on a design palette | [#144](https://github.com/bounswe/bounswe2023group3/issues/144) | Frontend, Mobile Team | 23.10.2023 | 2hr |
+| Draw ER diagram for the database | [#138](https://github.com/bounswe/bounswe2023group3/issues/138) | Backend Team | 23.10.2023 | 2hr |
+| Decide on and create the database | [#145](https://github.com/bounswe/bounswe2023group3/issues/145) | Backend Team | 23.10.2023 | 2hr |
+| Connect backend with the database | [#147](https://github.com/bounswe/bounswe2023group3/issues/147) | Backend Team | 23.10.2023 | 2hr |
+| Designing and implementing a welcome page | [#142](https://github.com/bounswe/bounswe2023group3/issues/142) | Mobile Team | 23.10.2023 | 2hr |
+| Implement a login and sign-up page | [#143](https://github.com/bounswe/bounswe2023group3/issues/143) | Mobile Team | 23.10.2023 | 2hr |
 
 ## Risks
 - Some members might have a problem with the code base and its functions like push and pull. Also closing comments may not be good enough. So we will be getting used to and building some common agreements around this issue.
