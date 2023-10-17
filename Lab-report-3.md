@@ -8,8 +8,8 @@
 ## What was planned for the week? How did it go?
 | Description | Issue | Assignee | Due | PR | Estimated Duration | Actual Duration |
 | --- | --- | --- | --- | --- | --- | --- |
-| Complete the project plan| [#119](https://github.com/bounswe/bounswe2023group3/issues/119) | Team | 12.10.2023 | --- | 2hr | 3hr |
-| Complete the responsibility assignment matrix | [#118](https://github.com/bounswe/bounswe2023group3/issues/118) | Team | 12.10.2023 | --- | 2hr | 1.5hr |
+| Complete the project plan| [#119](https://github.com/bounswe/bounswe2023group3/issues/119) | Team | 12.10.2023 | [Project Roadmap](https://github.com/bounswe/bounswe2023group3/wiki/Project-Roadmap) | 2hr | 3hr |
+| Complete the responsibility assignment matrix | [#118](https://github.com/bounswe/bounswe2023group3/issues/118) | Team | 12.10.2023 | [RAM](https://github.com/bounswe/bounswe2023group3/wiki/RAM-451) | 2hr | 1.5hr |
 | Research and get familiar with Node.js  | [#129](https://github.com/bounswe/bounswe2023group3/issues/129) | Backend Team | 17.10.2023 | --- |10 hr | 10hr |
 | Research and get familiar with Flutter  | [#128](https://github.com/bounswe/bounswe2023group3/issues/128) | Mobil Team | 17.10.2023 | --- | 10 hr | 10hr |
 | Research and get familiar with Angular  | [#130](https://github.com/bounswe/bounswe2023group3/issues/130) | Frontend Team | 17.10.2023 | --- | 10 hr | 10 hr |
@@ -22,12 +22,15 @@ This week, almost everything went according to the plan and most tasks were in l
 | Description | Issue | Assignee | Due | Estimated Duration |
 | --- | --- | --- | --- | --- |
 | Deploy the app | [#]() | Team | 23.10.2023 | 2hr |
-| Implement a user login page | [#]() | Frontend Team | 23.10.2023 | 2hr |
+| Implement a welcome page | [#]() | Frontend Team | 23.10.2023 | 2hr |
+| Implement a login and sign-up page | [#]() | Frontend Team | 23.10.2023 | 2hr |
 | Implement some basic components | [#]() | Frontend Team | 23.10.2023 | 2 hr |
-| Create the database | [#]() | Backend Team | 23.10.2023 | 2 hr |
-|  | [#]() | Backend Team | 23.10.2023 | 2 hr |
-|  | [#]() | Mobile Team | 23.10.2023 | 2 hr |
-|  | [#]() | Mobile Team | 23.10.2023 | 2 hr |
+| Decide on a design palette | [#]() | Frontend, Mobile Team | 23.10.2023 | 2 hr |
+| Draw ER diagram for the database | [#]() | Backend Team | 23.10.2023 | 2 hr |
+| Decide on and create the database | [#]() | Backend Team | 23.10.2023 | 2 hr |
+| Connect backend with the database | [#]() | Backend Team | 23.10.2023 | 2 hr |
+| Designing and implementing a welcome page | [#]() | Mobile Team | 23.10.2023 | 2 hr |
+| Implement a login and sign-up page | [#]() | Mobile Team | 23.10.2023 | 2 hr |
 
 ## Risks
 - Some members might have a problem with the code base and its functions like push and pull. Also closing comments may not be good enough. So we will be getting used to and building some common agreements around this issue.
