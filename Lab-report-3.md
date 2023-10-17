@@ -18,6 +18,13 @@
 ## Planned vs. Actual
 This week, almost everything went according to the plan and most tasks were in line with their estimated duration. We were behind on completing the revision of our UML diagrams, but eventually necessary parts were edited.
 
+In the lab hour we were given the information that image annotation is mandatory. Therefore, we decided to and completed the following task 
+
+| Description | Issue | Assignee | Due | PR | Estimated Duration | Actual Duration |
+| --- | --- | --- | --- | --- | --- | --- |
+| Add requirements related to image & annotation | [#141](https://github.com/bounswe/bounswe2023group3/issues/141) | Berk | 17.10.2023 | [Requirements](https://github.com/bounswe/bounswe2023group3/wiki/Software-Requirements-Speci%EF%AC%81cation) 1.3.7 to 1.3.9 | 0.5h | 0.5h |
+
+
 ## Implementation Strategies
 - **Main branch protection:**  We will use pull requests to ensure main branch protection, a request will need another member's approval in order to be merged with the main branch.
 - **Unit tests:** 
