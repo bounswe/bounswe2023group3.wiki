@@ -3,7 +3,7 @@
 **Date:** 17.10.2023
 
 ## Progress Summary
-**This week**, frontend, backend and mobile teams have started getting familiar with the frameworks they decided to use. Furthermore, we revised our use case, sequence and class diagrams in accordance with the altered requirements. **Looking ahead to the next week**, each team will have completed some initial works in their respective part most of which is related to user login, authentication and basic design components, and more importantly, the app base will be deployed.
+**This week**, frontend, backend and mobile teams have started getting familiar with the frameworks they decided to use. Furthermore, we revised our use case, sequence and class diagrams in accordance with the altered requirements. **Looking ahead to the next week**, each team will have completed some initial works in their respective part most of which is related to user login, authentication and basic design components.
 
 ## What was planned for the week? How did it go?
 | Description | Issue | Assignee | Due | PR | Estimated Duration | Actual Duration |
