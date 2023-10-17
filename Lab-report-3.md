@@ -35,13 +35,13 @@ In the lab hour we were given the information that image annotation is mandatory
 | Description | Issue | Assignee | Due | Estimated Duration |
 | --- | --- | --- | --- | --- |
 | Deploy the app | [#]() | Team | 23.10.2023 | 2hr |
-| Implement a welcome page | [#]() | Frontend Team | 23.10.2023 | 2hr |
-| Implement a login and sign-up page | [#]() | Frontend Team | 23.10.2023 | 2hr |
-| Implement some basic components | [#]() | Frontend Team | 23.10.2023 | 2 hr |
-| Decide on a design palette | [#]() | Frontend, Mobile Team | 23.10.2023 | 2 hr |
-| Draw ER diagram for the database | [#]() | Backend Team | 23.10.2023 | 2 hr |
-| Decide on and create the database | [#]() | Backend Team | 23.10.2023 | 2 hr |
-| Connect backend with the database | [#]() | Backend Team | 23.10.2023 | 2 hr |
+| Implement a welcome page | [#146](https://github.com/bounswe/bounswe2023group3/issues/146) | Frontend Team | 23.10.2023 | 2hr |
+| Implement a login and sign-up page | [#148](https://github.com/bounswe/bounswe2023group3/issues/148) | Frontend Team | 23.10.2023 | 2hr |
+| Implement some basic components | [#149](https://github.com/bounswe/bounswe2023group3/issues/149) | Frontend Team | 23.10.2023 | 2 hr |
+| Decide on a design palette | [#144](https://github.com/bounswe/bounswe2023group3/issues/144) | Frontend, Mobile Team | 23.10.2023 | 2 hr |
+| Draw ER diagram for the database | [#138](https://github.com/bounswe/bounswe2023group3/issues/138) | Backend Team | 23.10.2023 | 2 hr |
+| Decide on and create the database | [#145](https://github.com/bounswe/bounswe2023group3/issues/145) | Backend Team | 23.10.2023 | 2 hr |
+| Connect backend with the database | [#147](https://github.com/bounswe/bounswe2023group3/issues/147) | Backend Team | 23.10.2023 | 2 hr |
 | Designing and implementing a welcome page | [#142](https://github.com/bounswe/bounswe2023group3/issues/142) | Mobile Team | 23.10.2023 | 2 hr |
 | Implement a login and sign-up page | [#143](https://github.com/bounswe/bounswe2023group3/issues/143) | Mobile Team | 23.10.2023 | 2 hr |
 
