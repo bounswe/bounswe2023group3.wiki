@@ -42,8 +42,8 @@ In the lab hour we were given the information that image annotation is mandatory
 | Draw ER diagram for the database | [#]() | Backend Team | 23.10.2023 | 2 hr |
 | Decide on and create the database | [#]() | Backend Team | 23.10.2023 | 2 hr |
 | Connect backend with the database | [#]() | Backend Team | 23.10.2023 | 2 hr |
-| Designing and implementing a welcome page | [#]() | Mobile Team | 23.10.2023 | 2 hr |
-| Implement a login and sign-up page | [#]() | Mobile Team | 23.10.2023 | 2 hr |
+| Designing and implementing a welcome page | [#142](https://github.com/bounswe/bounswe2023group3/issues/142) | Mobile Team | 23.10.2023 | 2 hr |
+| Implement a login and sign-up page | [#143](https://github.com/bounswe/bounswe2023group3/issues/143) | Mobile Team | 23.10.2023 | 2 hr |
 
 ## Risks
 - Some members might have a problem with the code base and its functions like push and pull. Also closing comments may not be good enough. So we will be getting used to and building some common agreements around this issue.
