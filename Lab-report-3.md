@@ -18,6 +18,12 @@
 ## Planned vs. Actual
 This week, almost everything went according to the plan and most tasks were in line with their estimated duration. We were behind on completing the revision of our UML diagrams, but eventually necessary parts were edited.
 
+## Implementation Strategies
+- **Main branch protection:**  We will use pull requests to ensure main branch protection, a request will need another member's approval in order to be merged with the main branch.
+- **Unit tests:** 
+- **Code styling:** 
+- **Branching:** 
+
 ## Your plans for the next week
 | Description | Issue | Assignee | Due | Estimated Duration |
 | --- | --- | --- | --- | --- |
