@@ -44,12 +44,14 @@
   <li>1.3.4: Users should be able to comment on a comment on a poll.</li>
   <li>1.3.5: Users should be able to like a comment on a poll.</li>
   <li>1.3.6: Users should be able to report a poll to the moderators if they find the content of the poll to be inappropriate or if they think there is an error with the reported event outcome.</li>
-  <li>1.3.7: Users shall be able to post a poll or vote in polls anonymously if they want.</li>
-  <li>1.3.8: Users should be able to follow other users.</li>
-  <li>1.3.9: Users shall be able to send prediction poll creation requests to moderator users. They shall provide a deadline for the prediction poll voting. They shall provide the prediction poll creation request with at least one tag.</li>
-  <li>1.3.10: Users shall be able to send the outcome verification request of a poll they created to the moderators. This outcome verification request should consist of the outcome and the reference of the outcome so that a moderator can check and verify the result of the poll.</li>
-  <li>1.3.11: Users shall be able to logout from the system.</li>
-  <li>1.3.12: Users shall be able to change their passwords.</li>
+  <li>1.3.7: Users shall be able to create a poll request or vote in polls either with their user attached or anonymously </li>
+  <li>1.3.8: Users shall be able to insert images when creating a poll request.</li>
+  <li>1.3.9: Users shall be able to create annotation for images and text body of the poll request.</li>
+  <li>1.3.10: Users should be able to follow other users.</li>
+  <li>1.3.11: Users shall be able to send prediction poll creation requests to moderator users. They shall provide a deadline for the prediction poll voting. They shall provide the prediction poll creation request with at least one tag.</li>
+  <li>1.3.12: Users shall be able to send the outcome verification request of a poll they created to the moderators. This outcome verification request should consist of the outcome and the reference of the outcome so that a moderator can check and verify the result of the poll.</li>
+  <li>1.3.13: Users shall be able to logout from the system.</li>
+  <li>1.3.14: Users shall be able to change their passwords.</li>
 </ul>
 </details>
 <details open> 
