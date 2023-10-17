@@ -3,14 +3,17 @@
 **Date:** 17.10.2023
 
 ## Progress Summary
-**This week**,  **Looking ahead to the next week**,
+**This week**, we completed our project plan and prepared the responsibility assignment matrix. Next, we continued with the revision of our project design and revised our class, use case and sequence diagrams. Throughout the week, each team learned and practiced on the technologies that they are going to use in the implementation of the project. **Looking ahead to the next week**, each team will have completed some initial works in their respective part most of which is related to user login, authentication and basic design components, moreover the app base will be deployed.
 
 ## What was planned for the week? How did it go?
-| Description | Issue | Assignee | Due | PR | Estimated Duration | Actual Duration | 
-| -------- | ----- | -------- | --- | --- | --- | --- |
-| Requirement revision | [#117](https://github.com/bounswe/bounswe2023group3/issues/120) | Team | 10.10.2023 | -- |  4hr | 2.5hr |
-| New members created their about me pages | [#120](https://github.com/bounswe/bounswe2023group3/issues/120) [#121](https://github.com/bounswe/bounswe2023group3/issues/121) [#126](https://github.com/bounswe/bounswe2023group3/issues/126) | Berk, Berke and Baturhan | 10.10.2023 | -- | 0.5hr | 0.5hr |
-| Decided on the technologies that we will use for the backend | [#125](https://github.com/bounswe/bounswe2023group3/issues/125) | Batuhan İlhan, Batuhan Çetin and Alp | 10.10.2023 | -- | 1.5hr | 1hr |
+| Description | Issue | Assignee | Due | PR | Estimated Duration | Actual Duration |
+| --- | --- | --- | --- | --- | --- | --- |
+| Complete the project plan| [#119](https://github.com/bounswe/bounswe2023group3/issues/119) | Team | 12.10.2023 | 2hr | 3hr |
+| Complete the responsibility assignment matrix | [#118](https://github.com/bounswe/bounswe2023group3/issues/118) | Team | 12.10.2023 | --- | 2hr | 1.5hr |
+| Research and get familiar with Node.js  | [#129](https://github.com/bounswe/bounswe2023group3/issues/129) | Backend Team | 17.10.2023 | --- |10 hr | 10hr |
+| Research and get familiar with Flutter  | [#128](https://github.com/bounswe/bounswe2023group3/issues/128) | Mobil Team | 17.10.2023 | --- | 10 hr | 10hr |
+| Research and get familiar with Angular  | [#130](https://github.com/bounswe/bounswe2023group3/issues/130) | Frontend Team | 17.10.2023 | --- | 10 hr | 10 hr |
+| Revision of the project design | [#131](https://github.com/bounswe/bounswe2023group3/issues/131) | Team | 17.10.2023 | --- | 3 hr | 2hr |
 
 ## Planned vs. Actual
 
