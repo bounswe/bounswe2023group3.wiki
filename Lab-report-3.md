@@ -11,8 +11,8 @@
 | Complete the project plan| [#119](https://github.com/bounswe/bounswe2023group3/issues/119) | Team | 12.10.2023 | [Project Roadmap](https://github.com/bounswe/bounswe2023group3/wiki/Project-Roadmap) | 2hr | 5hr |
 | Complete the responsibility assignment matrix | [#118](https://github.com/bounswe/bounswe2023group3/issues/118) | Team | 12.10.2023 | [RAM](https://github.com/bounswe/bounswe2023group3/wiki/RAM-451) | 2hr | 1.5hr |
 | Research and get familiar with Node.js  | [#129](https://github.com/bounswe/bounswe2023group3/issues/129) | Backend Team | 17.10.2023 | --- |10 hr | 10hr |
-| Research and get familiar with Flutter  | [#128](https://github.com/bounswe/bounswe2023group3/issues/128) | Mobil Team | 17.10.2023 | [Issue](https://github.com/bounswe/bounswe2023group3/issues/128#issuecomment-1766540925) | 10 hr | 10hr |
-| Research and get familiar with Angular  | [#130](https://github.com/bounswe/bounswe2023group3/issues/130) | Frontend Team | 17.10.2023 | --- | 10 hr | 10 hr |
+| Research and get familiar with Flutter  | [#128](https://github.com/bounswe/bounswe2023group3/issues/128) | Mobile Team | 17.10.2023 | [Issue](https://github.com/bounswe/bounswe2023group3/issues/128#issuecomment-1766540925) | 10 hr | 10hr |
+| Research and get familiar with Angular  | [#130](https://github.com/bounswe/bounswe2023group3/issues/130) | Frontend Team | 17.10.2023 | [Issue](https://github.com/bounswe/bounswe2023group3/issues/130#issuecomment-1766427841) | 10 hr | 10 hr |
 | Revision of the project design | [#131](https://github.com/bounswe/bounswe2023group3/issues/131) | Team | 17.10.2023 | [Class Diagram](https://github.com/bounswe/bounswe2023group3/wiki/Class-Diagram) [Sequence Diagram](https://github.com/bounswe/bounswe2023group3/wiki/Sequence-Diagram) | 3 hr | 2hr |
 
 ## Planned vs. Actual
