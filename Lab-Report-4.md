@@ -33,7 +33,7 @@
 | Complete Milestone 1 Report | [#188](https://github.com/bounswe/bounswe2023group3/issues/188) | Team | 31.10.2023 | 2hr |
 | Prepare for Milestone 1 Presentation | [#190](https://github.com/bounswe/bounswe2023group3/issues/190) | BE/Batuhan Çetin, FE/Berk, MT/Berke | 31.10.2023 | 2hr |
 | Dockerize the Demo App | | BE/Batuhan İlhan | 31.10.2023 | 0.5hr |
-| Deploy the Demo App |  | BE/Back-End Team | 31.10.2023 | 0.5hr |
+| Deploy the Demo App |  | BE/Batuhan İlhan | 31.10.2023 | 0.5hr |
 | Write READ.me for Front-End | [#189](https://github.com/bounswe/bounswe2023group3/issues/189) | FE/Serra, FE/Ali | 31.10.2023 | 2hr |
 
 
