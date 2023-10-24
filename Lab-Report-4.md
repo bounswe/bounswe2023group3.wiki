@@ -33,6 +33,8 @@ we have finalized our decision on our design palette
 | Implement poll request page | [#161](https://github.com/bounswe/bounswe2023group3/issues/161) | FE/Ali | 29.10.2023 | 2hr |
 | Complete Milestone 1 Report | [#188](https://github.com/bounswe/bounswe2023group3/issues/188) | Team | 31.10.2023 | 2hr |
 | Prepare for Milestone 1 Presentation |  | | 31.10.2023 | 2hr |
+| Dockerize the Demo App |  | Back-End Team | 31.10.2023 | 0.5hr |
+| Deploy the Demo App |  | Back-End Team | 31.10.2023 | 0.5hr |
 
 
 ## Risks
