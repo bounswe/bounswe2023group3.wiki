@@ -22,7 +22,7 @@
 
 
 ## Planned vs. Actual
-Mobile and backend teams completed some work related to user login, signup and authentication, and made initial implementations. Frontend team, had to reassign some tasks and switched to implementing home and profile page components first, but login related pages will be implemented this week before the milestone.
+Mobile and backend teams completed some work related to user login, signup and authentication, and made initial implementations. ER diagram hasn't been created by the backend team yet and frontend team had to reassign some tasks and switched to implementing home and profile page components first, but login related pages will be implemented this week before the milestone.
 
 ## Your plans for the next week
 | Description | Issue | Assignee | Due | Estimated Duration |
