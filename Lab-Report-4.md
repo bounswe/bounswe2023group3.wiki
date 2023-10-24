@@ -35,6 +35,8 @@ we have finalized our decision on our design palette
 | Prepare for Milestone 1 Presentation |  | | 31.10.2023 | 2hr |
 | Dockerize the Demo App |  | Back-End Team | 31.10.2023 | 0.5hr |
 | Deploy the Demo App |  | Back-End Team | 31.10.2023 | 0.5hr |
+| Write READ.me for Front-End | [#189](https://github.com/bounswe/bounswe2023group3/issues/189) | FE/Serra, FE/Ali | 31.10.2023 | 2hr |
+
 
 
 ## Risks
