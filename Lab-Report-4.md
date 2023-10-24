@@ -40,16 +40,16 @@
 | Implement CRUD operations for poll entities| | BE/Alp Tuna | 31.10.2023 | 2.5hr |
 | Create database entities| | BE/Alp Tuna| 31.10.2023 | 1.5hr |
 | Write READ.me for Front-End | [#189](https://github.com/bounswe/bounswe2023group3/issues/189) | FE/Serra, FE/Ali | 31.10.2023 | 2hr |
-| Create Home Page | [#191](https://github.com/bounswe/bounswe2023group3/issues/191) | Berke | 31.10.2023 | 2hr |
-| Create Main Sidebar Widget | [#198](https://github.com/bounswe/bounswe2023group3/issues/198) | Berke | 31.10.2023 | 1hr |
-| Create Poll Creation Page | [#194](https://github.com/bounswe/bounswe2023group3/issues/194) | Faruk | 31.10.2023 | 2hr |
-| Create Forget Password Page | [#192](https://github.com/bounswe/bounswe2023group3/issues/192) | Baturhan | 31.10.2023 | 0.5hr |
-| Create Forget Password User Verification Page | [#193](https://github.com/bounswe/bounswe2023group3/issues/193) | Baturhan | 31.10.2023 | 0.5hr |
-| Create New Password Page | [#196](https://github.com/bounswe/bounswe2023group3/issues/196) | Baturhan | 31.10.2023 | 0.5hr |
-| Create Verify Email Page | [#197](https://github.com/bounswe/bounswe2023group3/issues/197) | Baturhan | 31.10.2023 | 0.5hr |
-| Create Poll View Page | [#203](https://github.com/bounswe/bounswe2023group3/issues/203) | Simar | 31.10.2023 | 1hr |
-| Handle API Calls to backend | [#200](https://github.com/bounswe/bounswe2023group3/issues/200) | Simar | 31.10.2023 | 2hr |
-| Build the android apk | [#201](https://github.com/bounswe/bounswe2023group3/issues/201) | Simar | 31.10.2023 | 0.5hr |
+| Create Home Page | [#191](https://github.com/bounswe/bounswe2023group3/issues/191) | MT/Berke | 31.10.2023 | 2hr |
+| Create Main Sidebar Widget | [#198](https://github.com/bounswe/bounswe2023group3/issues/198) | MT/Berke | 31.10.2023 | 1hr |
+| Create Poll Creation Page | [#194](https://github.com/bounswe/bounswe2023group3/issues/194) | MT/Faruk | 31.10.2023 | 2hr |
+| Create Forget Password Page | [#192](https://github.com/bounswe/bounswe2023group3/issues/192) | MT/Baturhan | 31.10.2023 | 0.5hr |
+| Create Forget Password User Verification Page | [#193](https://github.com/bounswe/bounswe2023group3/issues/193) | MT/Baturhan | 31.10.2023 | 0.5hr |
+| Create New Password Page | [#196](https://github.com/bounswe/bounswe2023group3/issues/196) | MT/Baturhan | 31.10.2023 | 0.5hr |
+| Create Verify Email Page | [#197](https://github.com/bounswe/bounswe2023group3/issues/197) | MT/Baturhan | 31.10.2023 | 0.5hr |
+| Create Poll View Page | [#203](https://github.com/bounswe/bounswe2023group3/issues/203) | MT/Simar | 31.10.2023 | 1hr |
+| Handle API Calls to backend | [#200](https://github.com/bounswe/bounswe2023group3/issues/200) | MT/Simar | 31.10.2023 | 2hr |
+| Build the android apk | [#201](https://github.com/bounswe/bounswe2023group3/issues/201) | MT/Simar | 31.10.2023 | 0.5hr |
 
 
 ## Risks
