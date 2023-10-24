@@ -47,6 +47,7 @@
 | Create Forget Password User Verification Page | [#193](https://github.com/bounswe/bounswe2023group3/issues/193) | Baturhan | 31.10.2023 | 0.5hr |
 | Create New Password Page | [#196](https://github.com/bounswe/bounswe2023group3/issues/196) | Baturhan | 31.10.2023 | 0.5hr |
 | Create Verify Email Page | [#197](https://github.com/bounswe/bounswe2023group3/issues/197) | Baturhan | 31.10.2023 | 0.5hr |
+| Create Poll View Page | [#203](https://github.com/bounswe/bounswe2023group3/issues/203) | Simar | 31.10.2023 | 1hr |
 | Handle API Calls to backend | [#200](https://github.com/bounswe/bounswe2023group3/issues/200) | Simar | 31.10.2023 | 2hr |
 | Build the android apk | [#201](https://github.com/bounswe/bounswe2023group3/issues/201) | Simar | 31.10.2023 | 0.5hr |
 
