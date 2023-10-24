@@ -1,0 +1,46 @@
+# Project Development Weekly Progress Report 4
+**Team Name:** Group 3 - Prediction Poll  
+**Date:** 24.10.2023
+
+## Progress Summary
+**This week**, 
+we have finalized our decision on our design palette
+**Looking ahead to the next week**, 
+
+## What was planned for the week? How did it go?
+| Description | Issue | Assignee | Due | PR | Estimated Duration | Actual Duration |
+| --- | --- | --- | --- | --- | --- | --- |
+| Implement a welcome page | [#146](https://github.com/bounswe/bounswe2023group3/issues/146) | Frontend Team | 23.10.2023 | -- | 2hr | 1hr |
+| Implement a login and sign-up page | [#148](https://github.com/bounswe/bounswe2023group3/issues/148) | Frontend Team | 23.10.2023 | -- | 2hr | 1hr |
+| Implement home and profile page components | [#149](https://github.com/bounswe/bounswe2023group3/issues/149) | Frontend Team | 23.10.2023 | [#149](https://github.com/bounswe/bounswe2023group3/issues/149), [#160](https://github.com/bounswe/bounswe2023group3/pull/160), [#162](https://github.com/bounswe/bounswe2023group3/pull/162)| 2hr | 2,5hr |
+| Decide on a design palette | [#144](https://github.com/bounswe/bounswe2023group3/issues/144) | Frontend, Mobile Team | 23.10.2023 | | 2hr | 1hr |
+| Draw ER diagram for the database | [#138](https://github.com/bounswe/bounswe2023group3/issues/138) | Backend Team | 23.10.2023 | | 2hr | |
+| Decide on and create the database | [#145](https://github.com/bounswe/bounswe2023group3/issues/145) | Backend Team | 23.10.2023 | | 2hr | |
+| Connect backend with the database | [#147](https://github.com/bounswe/bounswe2023group3/issues/147) | Backend Team | 23.10.2023 | | 2hr | |
+| Designing and implementing a welcome page | [#142](https://github.com/bounswe/bounswe2023group3/issues/142) | Mobile Team | 23.10.2023 | | 2hr | |
+| Implement a login and sign-up page | [#143](https://github.com/bounswe/bounswe2023group3/issues/143) | Mobile Team | 23.10.2023 | | 2hr | |  
+
+
+## Planned vs. Actual
+
+## Your plans for the next week
+| Description | Issue | Assignee | Due | Estimated Duration |
+| --- | --- | --- | --- | --- |
+
+
+
+## Risks
+- One of our members in the front-end team had a health inconvenience, and since he had an important task in the initial phase of the project, it resulted in a minor delay. Our front-end team acted accordingly and gave the task to an available member to manage this risk and meet the requirements of the milestone. In addition, deadline of this tasks are changed accordingly.
+- Since we have only one week left for milestone 1, 
+
+## Participants
+- [Alp Tuna](https://github.com/bounswe/bounswe2023group3/wiki/About-Alp-Tuna) (Communicator)
+- [Batuhan Çetin](https://github.com/bounswe/bounswe2023group3/wiki/About-Batuhan-%C3%87etin)
+- [Beyza Akçınar](https://github.com/bounswe/bounswe2023group3/wiki/About-Beyza-Ak%C3%A7%C4%B1nar)
+- [Faruk Yıldırım](https://github.com/bounswe/bounswe2023group3/wiki/About-Faruk-Y%C4%B1ld%C4%B1r%C4%B1m)
+- [Hatice Serra Hakyemez](https://github.com/bounswe/bounswe2023group3/wiki/About-Hatice-Serra-Hakyemez)
+- [Muhammet Batuhan İlhan](https://github.com/bounswe/bounswe2023group3/wiki/About-Muhammet-Batuhan-%C4%B0lhan)
+- [Simar Achmet Kechagia](https://github.com/bounswe/bounswe2023group3/wiki/About-Simar-Achmet-Kechagia)
+- [M. Berk Turgut](https://github.com/bounswe/bounswe2023group3/wiki/About-Berk-Turgut)
+- [Taha Baturhan Akbulut]()
+- [Berke Çalışkan](https://github.com/bounswe/bounswe2023group3/wiki/About-Berke-%C3%87al%C4%B1%C5%9Fkan)
