@@ -18,7 +18,7 @@
 | Connect backend with the database | [#147](https://github.com/bounswe/bounswe2023group3/issues/147) | Backend Team | 23.10.2023 |[#171](https://github.com/bounswe/bounswe2023group3/pull/171) | 2hr | 2hr |
 | Designing and implementing a welcome page | [#142](https://github.com/bounswe/bounswe2023group3/issues/142) | Mobile Team | 23.10.2023 |  [#142](https://github.com/bounswe/bounswe2023group3/issues/142) | 2hr | 2hr |
 | Implement a login and sign-up page | [#143](https://github.com/bounswe/bounswe2023group3/issues/143) | Mobile Team | 23.10.2023 | [#155](https://github.com/bounswe/bounswe2023group3/issues/155), [#181](https://github.com/bounswe/bounswe2023group3/issues/181) | 2hr | 2hr | 
-| Initialize the frontend project | [#143](https://github.com/bounswe/bounswe2023group3/issues/143) | Berk | 23.10.2023 | [#182](https://github.com/bounswe/bounswe2023group3/issues/182), [#159](https://github.com/bounswe/bounswe2023group3/pull/159) | --- | 1.5h |  
+| Initialize the frontend project | [#182](https://github.com/bounswe/bounswe2023group3/issues/182) | Berk | 23.10.2023 | [#159](https://github.com/bounswe/bounswe2023group3/pull/159) | --- | 1.5h |  
 
 
 ## Planned vs. Actual
