@@ -17,8 +17,8 @@ we have finalized our decision on our design palette
 | Draw ER diagram for the database | [#138](https://github.com/bounswe/bounswe2023group3/issues/138) | Backend Team | 23.10.2023 | | 2hr |  |
 | Decide on and create the database | [#145](https://github.com/bounswe/bounswe2023group3/issues/145) | Backend Team | 23.10.2023 | | 2hr |  |
 | Connect backend with the database | [#147](https://github.com/bounswe/bounswe2023group3/issues/147) | Backend Team | 23.10.2023 | | 2hr | |
-| Designing and implementing a welcome page | [#142](https://github.com/bounswe/bounswe2023group3/issues/142) | Mobile Team | 23.10.2023 | | 2hr | 2hr |
-| Implement a login and sign-up page | [#143](https://github.com/bounswe/bounswe2023group3/issues/143) | Mobile Team | 23.10.2023 | | 2hr | 2hr |  
+| Designing and implementing a welcome page | [#142](https://github.com/bounswe/bounswe2023group3/issues/142) | Mobile Team | 23.10.2023 |  [#146](https://github.com/bounswe/bounswe2023group3/issues/146) | 2hr | 2hr |
+| Implement a login and sign-up page | [#143](https://github.com/bounswe/bounswe2023group3/issues/143) | Mobile Team | 23.10.2023 | [#155](https://github.com/bounswe/bounswe2023group3/issues/155), [#181](https://github.com/bounswe/bounswe2023group3/issues/181) | 2hr | 2hr |  
 
 
 ## Planned vs. Actual
