@@ -26,11 +26,12 @@ we have finalized our decision on our design palette
 ## Your plans for the next week
 | Description | Issue | Assignee | Due | Estimated Duration |
 | --- | --- | --- | --- | --- |
-| Implement a welcome page | [#146](https://github.com/bounswe/bounswe2023group3/issues/146) | FE/Beyza | 23.10.2023 | 1hr |
-| Implement a login and sign-up page | [#148](https://github.com/bounswe/bounswe2023group3/issues/148) | FE/Beyza | 23.10.2023 | 2hr |
-| Implement home page (demo) | [#133](https://github.com/bounswe/bounswe2023group3/issues/133) | FE/Berk | 23.10.2023 | 2hr |
-| Implement user profile page | [#149](https://github.com/bounswe/bounswe2023group3/issues/149) | FE/Serra | 23.10.2023 | 2hr |
-| Implement poll request page | [#161](https://github.com/bounswe/bounswe2023group3/issues/161) | FE/Ali | 23.10.2023 | 2hr |
+| Implement a welcome page | [#146](https://github.com/bounswe/bounswe2023group3/issues/146) | FE/Beyza | 27.10.2023 | 1hr |
+| Implement a login and sign-up page | [#148](https://github.com/bounswe/bounswe2023group3/issues/148) | FE/Beyza | 27.10.2023 | 2hr |
+| Implement home page (demo) | [#133](https://github.com/bounswe/bounswe2023group3/issues/133) | FE/Berk | 29.10.2023 | 2hr |
+| Implement user profile page | [#149](https://github.com/bounswe/bounswe2023group3/issues/149) | FE/Serra | 29.10.2023 | 2hr |
+| Implement poll request page | [#161](https://github.com/bounswe/bounswe2023group3/issues/161) | FE/Ali | 29.10.2023 | 2hr |
+| Complete Milestone 1 Report | [#188](https://github.com/bounswe/bounswe2023group3/issues/188) | Team | 31.10.2023 | 2hr |
 
 
 ## Risks
