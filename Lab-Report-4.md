@@ -37,8 +37,8 @@
 | Deploy the Demo App |  | BE/Batuhan İlhan | 31.10.2023 | 1hr |
 | Implement forget password and reset password endpoint| [#204](https://github.com/bounswe/bounswe2023group3/issues/204) | BE/Batuhan Çetin | 31.10.2023 | 1.5hr |
 | Implement authorization | [#205](https://github.com/bounswe/bounswe2023group3/issues/205) | BE/Batuhan Çetin | 31.10.2023 | 2hr |
-| Implement CRUD operations for poll entities| | BE/Alp Tuna | 31.10.2023 | 2.5hr |
-| Create database entities| | BE/Alp Tuna| 31.10.2023 | 1.5hr |
+| Implement CRUD operations for poll entities| [#202](https://github.com/bounswe/bounswe2023group3/issues/202) | BE/Alp Tuna | 31.10.2023 | 2.5hr |
+| Create database entities| [#199](https://github.com/bounswe/bounswe2023group3/issues/199) | BE/Alp Tuna| 31.10.2023 | 1.5hr |
 | Write READ.me for Front-End | [#189](https://github.com/bounswe/bounswe2023group3/issues/189) | FE/Serra, FE/Ali | 31.10.2023 | 2hr |
 | Create Home Page | [#191](https://github.com/bounswe/bounswe2023group3/issues/191) | MT/Berke | 31.10.2023 | 2hr |
 | Create Main Sidebar Widget | [#198](https://github.com/bounswe/bounswe2023group3/issues/198) | MT/Berke | 31.10.2023 | 1hr |
