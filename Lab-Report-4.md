@@ -13,7 +13,7 @@
 | Implement a login and sign-up page | [#148](https://github.com/bounswe/bounswe2023group3/issues/148) | Frontend Team | 23.10.2023 | -- | 2hr | 1hr |
 | Implement home and profile page components | [#149](https://github.com/bounswe/bounswe2023group3/issues/149) | Frontend Team | 23.10.2023 | [#149](https://github.com/bounswe/bounswe2023group3/issues/149), [#160](https://github.com/bounswe/bounswe2023group3/pull/160), [#162](https://github.com/bounswe/bounswe2023group3/pull/162)| 2hr | 2,5hr |
 | Decide on a design palette | [#144](https://github.com/bounswe/bounswe2023group3/issues/144) | Frontend, Mobile Team | 23.10.2023 | | 2hr | 1hr |
-| Draw ER diagram for the database | [#138](https://github.com/bounswe/bounswe2023group3/issues/138) | Backend Team | 23.10.2023 | -- | 2hr |  |
+| Draw ER diagram for the database | [#138](https://github.com/bounswe/bounswe2023group3/issues/138) | Backend Team | 23.10.2023 | -- | 2hr | 0.5hr  |
 | Decide on and create the database | [#145](https://github.com/bounswe/bounswe2023group3/issues/145) | Backend Team | 23.10.2023 |[#171](https://github.com/bounswe/bounswe2023group3/pull/171) | 2hr | 1hr |
 | Connect backend with the database | [#147](https://github.com/bounswe/bounswe2023group3/issues/147) | Backend Team | 23.10.2023 |[#171](https://github.com/bounswe/bounswe2023group3/pull/171) | 2hr | 2hr |
 | Designing and implementing a welcome page | [#142](https://github.com/bounswe/bounswe2023group3/issues/142) | Mobile Team | 23.10.2023 |  [#142](https://github.com/bounswe/bounswe2023group3/issues/142) | 2hr | 2hr |
