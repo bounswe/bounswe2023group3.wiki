@@ -3,9 +3,8 @@
 **Date:** 24.10.2023
 
 ## Progress Summary
-**This week**, 
-we have finalized our decision on our design palette
-**Looking ahead to the next week**, 
+**This week**, all teams started implementing their corresponding app sections and branching on our repository. Mobile team implemented login and signup pages, backend team completed login and verify mechanisms, and frontend team implemented side bar, rank and badge components, and a simple welcome page to be shown. Moreover, this week we finalized our decision on the design palette.
+**Looking ahead to the next week**, we will be getting ready for the milestone 1, completing login and signup mechanisms, implementing a simple home page view, presenting the base of our app and our works so far.
 
 ## What was planned for the week? How did it go?
 | Description | Issue | Assignee | Due | PR | Estimated Duration | Actual Duration |
