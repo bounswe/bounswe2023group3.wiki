@@ -86,5 +86,6 @@
   - [Lab Report 1](https://github.com/bounswe/bounswe2023group3/wiki/Lab-report-1)
   - [Lab Report 2](https://github.com/bounswe/bounswe2023group3/wiki/Lab-report-2)
   - [Lab Report 3](https://github.com/bounswe/bounswe2023group3/wiki/Lab-report-3)
+  - [Lab Report 4](https://github.com/bounswe/bounswe2023group3/wiki/Lab-report-4)
 
 </details>
