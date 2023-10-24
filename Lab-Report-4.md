@@ -22,6 +22,7 @@
 
 
 ## Planned vs. Actual
+Mobile and backend teams completed some work related to user login, signup and authentication, and made initial implementations. Frontend team, had to reassign some tasks and switched to implementing home and profile page components first, but login related pages will be implemented this week before the milestone.
 
 ## Your plans for the next week
 | Description | Issue | Assignee | Due | Estimated Duration |
@@ -56,7 +57,7 @@
 
 ## Risks
 - One of our members in the front-end team had a health inconvenience, and since he had an important task in the initial phase of the project, it resulted in a minor delay. Our front-end team acted accordingly and gave the task to an available member to manage this risk and meet the requirements of the milestone. In addition, deadline of this tasks are changed accordingly.
-- Since we have only one week left for milestone 1, 
+- Since we have only one week left for milestone 1, some work may need to be rushed, but we will try to make use of the time we have to produce a good mock app for our first milestone.
 
 ## Participants
 - [Alp Tuna](https://github.com/bounswe/bounswe2023group3/wiki/About-Alp-Tuna) (Communicator)
