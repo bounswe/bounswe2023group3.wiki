@@ -35,8 +35,8 @@
 | Prepare for Milestone 1 Presentation | [#190](https://github.com/bounswe/bounswe2023group3/issues/190) | BE/Batuhan Çetin, FE/Berk, MT/Berke | 31.10.2023 | 2hr |
 | Dockerize the Demo App | | BE/Batuhan İlhan | 31.10.2023 | 1hr |
 | Deploy the Demo App |  | BE/Batuhan İlhan | 31.10.2023 | 1hr |
-| Implement forget password and reset password endpoint| | BE/Batuhan Çetin | 31.10.2023 | 1.5hr |
-| Implement authorization | | BE/Batuhan Çetin | 31.10.2023 | 2hr |
+| Implement forget password and reset password endpoint| [#204](https://github.com/bounswe/bounswe2023group3/issues/204) | BE/Batuhan Çetin | 31.10.2023 | 1.5hr |
+| Implement authorization | [#205](https://github.com/bounswe/bounswe2023group3/issues/205) | BE/Batuhan Çetin | 31.10.2023 | 2hr |
 | Implement CRUD operations for poll entities| | BE/Alp Tuna | 31.10.2023 | 2.5hr |
 | Create database entities| | BE/Alp Tuna| 31.10.2023 | 1.5hr |
 | Write READ.me for Front-End | [#189](https://github.com/bounswe/bounswe2023group3/issues/189) | FE/Serra, FE/Ali | 31.10.2023 | 2hr |
