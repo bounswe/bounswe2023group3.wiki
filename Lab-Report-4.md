@@ -32,7 +32,7 @@ Mobile and backend teams completed some work related to user login, signup and a
 | Implement home page (demo) | [#133](https://github.com/bounswe/bounswe2023group3/issues/133) | FE/Berk | 29.10.2023 | 2hr |
 | Implement user profile page | [#149](https://github.com/bounswe/bounswe2023group3/issues/149) | FE/Serra | 29.10.2023 | 2hr |
 | Implement poll request page | [#161](https://github.com/bounswe/bounswe2023group3/issues/161) | FE/Ali | 29.10.2023 | 2hr |
-| Complete Milestone 1 Report | [#188](https://github.com/bounswe/bounswe2023group3/issues/188) | Team | 31.10.2023 | 2hr |
+| Complete Milestone 1 Report | [#188](https://github.com/bounswe/bounswe2023group3/issues/188) | Team | 03.11.2023 | 2hr |
 | Prepare for Milestone 1 Presentation | [#190](https://github.com/bounswe/bounswe2023group3/issues/190) | BE/Batuhan Çetin, FE/Berk, MT/Berke | 31.10.2023 | 2hr |
 | Dockerize the demo app |  [#206](https://github.com/bounswe/bounswe2023group3/issues/206) | BE/Batuhan İlhan | 31.10.2023 | 1hr |
 | Dockerize the database | [#208](https://github.com/bounswe/bounswe2023group3/issues/208) | BE/Batuhan İlhan | 31.10.2023 | 1hr |
