@@ -21,9 +21,13 @@
 1. [Executive Summary]()
 - 1.1 [Introduction]()
 - 1.2 [Project Status]()
+- 1.3 [Future Plans]()
 2. [Deliverables]()
+- 2.1 [List and Status of Deliverables]()
+- 2.2 [Evaluation of Deliverables]
+- 2.3 [Overall Reflection and Project Plan Review]()
 3. [Evaluation of Tools and Processes]()
-4. [Challenges Faced During the Process]()
+4. [Software Requirements Status]()
 5. [Individual Contribution Reports]()
 
 ## 1. Executive Summary
@@ -31,11 +35,17 @@
 
 Our project is about a platform where users open “polls” for the other users (and themselves) to make predictions about the properties of events that will be settled in the future. Predictions are evaluated for their accuracy once the property they guess is settled, which then counts towards the rating of its user. Events are to be tagged/categorized, and consequently, users’ scores will also be tagged/categorized. Users may or may not be able to control the public availability of the collective estimate of the properties before they are settled, which is one of the many design decisions the team should make. Profile badges, achievements, and other social features are some others to be considered alongside the scores to hook the users in.
 
+***
+
 ### 1.2. Project Status
 
 ***
 
 ## 2. Deliverables 
+
+***
+
+### 2.1 List and Status of Deliverables
 - [Software Requirements Specification](https://github.com/bounswe/bounswe2023group3/wiki/Software-Requirements-Speci%EF%AC%81cation)
 - [UML Diagrams](https://github.com/bounswe/bounswe2023group3/wiki#-uml-diagrams)
 - [Mockups](https://github.com/bounswe/bounswe2023group3/wiki/Mockups)
@@ -47,13 +57,21 @@ Our project is about a platform where users open “polls” for the other users
 - [Meeting Notes](https://github.com/bounswe/bounswe2023group3/wiki/Meeting-Notes)
 - [Software Pre-Release]()
 
+*** 
+
+### 2.2 Evaluation of Deliverables
+
+***
+
+### 2.3 Overall Reflection and Project Plan Review
+
 ***
 
 ## 3. Evaluation of Tools and Processes
 
 ***
 
-## 4. Challenges Faced During the Process
+## 4. Software Requirements Status
 
 ***
 
