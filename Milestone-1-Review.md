@@ -14,14 +14,14 @@
 - [Berke Çalışkan](https://github.com/bounswe/bounswe2023group3/wiki/About-Berke-Çalışkan)
 - [Taha Baturhan Akbulut](https://github.com/bounswe/bounswe2023group3/wiki/About-Taha-Baturhan-Akbulut)
 
-
 ***
 
 ## Table of Contents
 
 1. [Executive Summary]()
 - 1.1 [Introduction]()
-2. [Practice Application Deliverables]()
+- 1.2 [Project Status]()
+2. [Deliverables]()
 3. [Evaluation of Tools and Processes]()
 4. [Challenges Faced During the Process]()
 5. [Individual Contribution Reports]()
@@ -33,6 +33,30 @@ Our project is about a platform where users open “polls” for the other users
 
 ### 1.2. Project Status
 
+***
+
+## 2. Deliverables 
+- [Software Requirements Specification](https://github.com/bounswe/bounswe2023group3/wiki/Software-Requirements-Speci%EF%AC%81cation)
+- [UML Diagrams]
+  - [Class Diagram](https://github.com/bounswe/bounswe2023group3/wiki/Class-Diagram)
+  - [Use Case Diagram](https://github.com/bounswe/bounswe2023group3/wiki/Use-Case-Diagram)
+  - [Sequence Diagram](https://github.com/bounswe/bounswe2023group3/wiki/Sequence-Diagram)
+- [Mockups](https://github.com/bounswe/bounswe2023group3/wiki/Mockups)
+- [Scenarios](https://github.com/bounswe/bounswe2023group3/wiki/Scenarios)
+- [Project Plan](https://github.com/bounswe/bounswe2023group3/wiki/Project-Roadmap)
+- [Communication Plan](https://github.com/bounswe/bounswe2023group3/wiki/Communication-Plan)
+- [Responsibility Assignment Matrix](https://github.com/bounswe/bounswe2023group3/wiki/RAM-451)
+- [Weekly Reports](https://github.com/bounswe/bounswe2023group3/wiki#lab-reports)
+- [Meeting Notes](https://github.com/bounswe/bounswe2023group3/wiki/Meeting-Notes)
+- [Software Pre-Release]()
+
+***
+
+## 3. Evaluation of Tools and Processes
+
+***
+
+## 4. Challenges Faced During the Process
 
 ***
 
