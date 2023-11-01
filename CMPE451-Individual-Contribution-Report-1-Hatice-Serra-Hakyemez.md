@@ -29,9 +29,10 @@ Overall, I am responsible with helping on the artifacts that bring our project t
 - I created the template and wrote evaluation sections in our first milestone review.
 
 ### Code Related Significant Issues
-
+My most important contribution is implementing the user profile and home pages. I worked hard on improving our overall design and also deploying the frontend.
 
 ### Management Related Significant Issues
+I had a role in our project plan, and I helped create weekly issues in order to stay in line with the roadmap. I also contacted my team members to hold meetings and attended most of the group meetings, and all of the frontend meetings.
 
 ## Pull Requests and Issues
 ### Pull Requests
@@ -54,5 +55,3 @@ Overall, I am responsible with helping on the artifacts that bring our project t
 - [Design Palette](https://github.com/bounswe/bounswe2023group3/issues/144)
 - [User Profile](https://github.com/bounswe/bounswe2023group3/issues/149)
 - [Frontend Readme](https://github.com/bounswe/bounswe2023group3/issues/189)
-
-## Additional Information
