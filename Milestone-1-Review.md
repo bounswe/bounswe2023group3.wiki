@@ -44,15 +44,23 @@ Our project is about a platform where users open “polls” for the other users
 
 ### 2.1 Status and Evaluation of Deliverables
 - [Software Requirements Specification](https://github.com/bounswe/bounswe2023group3/wiki/Software-Requirements-Speci%EF%AC%81cation)
+We've been reviewing our requirements from the start of the semester and our software requirements are almost complete. We made sure to include and edit all necessary requirements in time so that they won't be changed and affect our implementation later. The requirements are still open to small additions that won't interfere with our work so far. 
+All members are familiar with the software requirements and we are building our project towards these spesifications.
 - [UML Diagrams](https://github.com/bounswe/bounswe2023group3/wiki#-uml-diagrams)
+We reviewed and edited our UML diagrams before starting the implementation. Class and Sequence diagrams are especially useful for our backend team for creating the database, entities and some functionalities of the app. The mobile and frontend teams frequently make use of the Use Case diagram.
 - [Mockups](https://github.com/bounswe/bounswe2023group3/wiki/Mockups)
+Our mockups served as a great example for us to imagine how the user interface would look like.
 - [Scenarios](https://github.com/bounswe/bounswe2023group3/wiki/Scenarios)
 - [Project Plan](https://github.com/bounswe/bounswe2023group3/wiki/Project-Roadmap)
 - [Communication Plan](https://github.com/bounswe/bounswe2023group3/wiki/Communication-Plan)
+This semester we are sticking with the communication plan we made last semester.
 - [Responsibility Assignment Matrix](https://github.com/bounswe/bounswe2023group3/wiki/RAM-451)
 - [Weekly Reports](https://github.com/bounswe/bounswe2023group3/wiki#lab-reports)
+So far we prepared four weekly reports. We meet weekly as a whole team to get on the same page on our implementation and to see how our project is going so far. These weekly reports helps us catch up with the roadmap, make important decisions as a group and to be aware of possible shortcomings and risks.
 - [Meeting Notes](https://github.com/bounswe/bounswe2023group3/wiki/Meeting-Notes)
+Most of our meeting notes are from the previous semester because we have been meeting weekly and preparing weekly reports this semester, but we have a couple of additional meeting notes from our sub team meetings.
 - [Software Pre-Release]()
+We dockerized and deployed the backend, mobile and frontend apps of our project. With this, other people can quickly review how our implementation is going so far. 
 
 ### 2.2 Overall Reflection and Project Plan Review
 
