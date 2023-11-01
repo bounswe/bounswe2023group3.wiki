@@ -18,16 +18,16 @@
 
 ## Table of Contents
 
-1. [Executive Summary](https://github.com/bounswe/bounswe2023group3/wiki/Milestone-1-Review#1-executive,summary)
-- 1.1 [Introduction](https://github.com/bounswe/bounswe2023group3/wiki/Milestone-2-Review#11-introduction)
-- 1.2 [Project Status](https://github.com/bounswe/bounswe2023group3/wiki/Milestone-2-Review#12-project-status)
-- 1.3 [Future Plans](https://github.com/bounswe/bounswe2023group3/wiki/Milestone-2-Review#13-future-plans)
-2. [Deliverables](https://github.com/bounswe/bounswe2023group3/wiki/Milestone-2-Review#2-deliverables)
-- 2.1 [Status and Evaluation of Deliverables](https://github.com/bounswe/bounswe2023group3/wiki/Milestone-2-Review#21-status-and-evaluation-of-deliverables)
-- 2.2 [Overall Reflection and Project Plan Review](https://github.com/bounswe/bounswe2023group3/wiki/Milestone-2-Review#22-overall-reflection-and-project-plan)
-3. [Evaluation of Tools and Processes](https://github.com/bounswe/bounswe2023group3/wiki/Milestone-2-Review#3-evaluation-of-tools-and-processes)
-4. [Software Requirements Status](https://github.com/bounswe/bounswe2023group3/wiki/Milestone-2-Review#4-software-requirements-status)
-5. [Individual Contribution Reports](https://github.com/bounswe/bounswe2023group3/wiki/Milestone-2-Review#5-individual-contribution-reports)
+1. [Executive Summary](https://github.com/bounswe/bounswe2023group3/wiki/Milestone-1-Review#1-executive-summary)
+- 1.1 [Introduction](https://github.com/bounswe/bounswe2023group3/wiki/Milestone-1-Review#11-introduction)
+- 1.2 [Project Status](https://github.com/bounswe/bounswe2023group3/wiki/Milestone-1-Review#12-project-status)
+- 1.3 [Future Plans](https://github.com/bounswe/bounswe2023group3/wiki/Milestone-1-Review#13-future-plans)
+2. [Deliverables](https://github.com/bounswe/bounswe2023group3/wiki/Milestone-1-Review#2-deliverables)
+- 2.1 [Status and Evaluation of Deliverables](https://github.com/bounswe/bounswe2023group3/wiki/Milestone-1-Review#21-status-and-evaluation-of-deliverables)
+- 2.2 [Overall Reflection and Project Plan Review](https://github.com/bounswe/bounswe2023group3/wiki/Milestone-1-Review#22-overall-reflection-and-project-plan)
+3. [Evaluation of Tools and Processes](https://github.com/bounswe/bounswe2023group3/wiki/Milestone-1-Review#3-evaluation-of-tools-and-processes)
+4. [Software Requirements Status](https://github.com/bounswe/bounswe2023group3/wiki/Milestone-1-Review#4-software-requirements-status)
+5. [Individual Contribution Reports](https://github.com/bounswe/bounswe2023group3/wiki/Milestone-1-Review#5-individual-contribution-reports)
 
 ## 1. Executive Summary
 ### 1.1. Introduction
