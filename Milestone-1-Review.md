@@ -49,12 +49,15 @@ All members are familiar with the software requirements and we are building our 
 - [UML Diagrams](https://github.com/bounswe/bounswe2023group3/wiki#-uml-diagrams)
 We reviewed and edited our UML diagrams before starting the implementation. Class and Sequence diagrams are especially useful for our backend team for creating the database, entities and some functionalities of the app. The mobile and frontend teams frequently make use of the Use Case diagram.
 - [Mockups](https://github.com/bounswe/bounswe2023group3/wiki/Mockups)
-Our mockups served as a great example for us to imagine how the user interface would look like.
+Our mockups served as a great example for us to imagine how the user interface would look like. We also used them to see which type of design and color palette would look good more presentable on our app.
 - [Scenarios](https://github.com/bounswe/bounswe2023group3/wiki/Scenarios)
+The scenarios are useful for us such that we manually test our application by relying on these example situations.
 - [Project Plan](https://github.com/bounswe/bounswe2023group3/wiki/Project-Roadmap)
+The project plan guides our project development. With this roadmap we can make adjustments on our ways so that we ensure to meet the deadlines and bring forth a well designed, well planned product.
 - [Communication Plan](https://github.com/bounswe/bounswe2023group3/wiki/Communication-Plan)
 This semester we are sticking with the communication plan we made last semester.
 - [Responsibility Assignment Matrix](https://github.com/bounswe/bounswe2023group3/wiki/RAM-451)
+The responsibility assignment matrix helps us create issues, and to let the members check their assigned responsibilities.
 - [Weekly Reports](https://github.com/bounswe/bounswe2023group3/wiki#lab-reports)
 So far we prepared four weekly reports. We meet weekly as a whole team to get on the same page on our implementation and to see how our project is going so far. These weekly reports helps us catch up with the roadmap, make important decisions as a group and to be aware of possible shortcomings and risks.
 - [Meeting Notes](https://github.com/bounswe/bounswe2023group3/wiki/Meeting-Notes)
