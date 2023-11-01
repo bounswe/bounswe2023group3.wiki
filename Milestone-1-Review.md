@@ -37,10 +37,7 @@ Our project is about a platform where users open “polls” for the other users
 
 ## 2. Deliverables 
 - [Software Requirements Specification](https://github.com/bounswe/bounswe2023group3/wiki/Software-Requirements-Speci%EF%AC%81cation)
-- [UML Diagrams]
-  - [Class Diagram](https://github.com/bounswe/bounswe2023group3/wiki/Class-Diagram)
-  - [Use Case Diagram](https://github.com/bounswe/bounswe2023group3/wiki/Use-Case-Diagram)
-  - [Sequence Diagram](https://github.com/bounswe/bounswe2023group3/wiki/Sequence-Diagram)
+- [UML Diagrams](https://github.com/bounswe/bounswe2023group3/wiki#-uml-diagrams)
 - [Mockups](https://github.com/bounswe/bounswe2023group3/wiki/Mockups)
 - [Scenarios](https://github.com/bounswe/bounswe2023group3/wiki/Scenarios)
 - [Project Plan](https://github.com/bounswe/bounswe2023group3/wiki/Project-Roadmap)
