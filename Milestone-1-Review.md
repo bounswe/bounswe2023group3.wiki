@@ -23,9 +23,8 @@
 - 1.2 [Project Status](https://github.com/bounswe/bounswe2023group3/wiki/Milestone-2-Review#12-project-status)
 - 1.3 [Future Plans](https://github.com/bounswe/bounswe2023group3/wiki/Milestone-2-Review#13-future-plans)
 2. [Deliverables](https://github.com/bounswe/bounswe2023group3/wiki/Milestone-2-Review#2-deliverables)
-- 2.1 [List and Status of Deliverables](https://github.com/bounswe/bounswe2023group3/wiki/Milestone-2-Review#21-list-and-status-of-deliverables)
-- 2.2 [Evaluation of Deliverables](https://github.com/bounswe/bounswe2023group3/wiki/Milestone-2-Review#22-evaluation-of-deliverables)
-- 2.3 [Overall Reflection and Project Plan Review](https://github.com/bounswe/bounswe2023group3/wiki/Milestone-2-Review#23-overall-reflection-and-project-plan)
+- 2.1 [Status and Evaluation of Deliverables](https://github.com/bounswe/bounswe2023group3/wiki/Milestone-2-Review#21-status-and-evaluation-of-deliverables)
+- 2.2 [Overall Reflection and Project Plan Review](https://github.com/bounswe/bounswe2023group3/wiki/Milestone-2-Review#22-overall-reflection-and-project-plan)
 3. [Evaluation of Tools and Processes](https://github.com/bounswe/bounswe2023group3/wiki/Milestone-2-Review#3-evaluation-of-tools-and-processes)
 4. [Software Requirements Status](https://github.com/bounswe/bounswe2023group3/wiki/Milestone-2-Review#4-software-requirements-status)
 5. [Individual Contribution Reports](https://github.com/bounswe/bounswe2023group3/wiki/Milestone-2-Review#5-individual-contribution-reports)
@@ -43,7 +42,7 @@ Our project is about a platform where users open “polls” for the other users
 
 ## 2. Deliverables 
 
-### 2.1 List and Status of Deliverables
+### 2.1 Status and Evaluation of Deliverables
 - [Software Requirements Specification](https://github.com/bounswe/bounswe2023group3/wiki/Software-Requirements-Speci%EF%AC%81cation)
 - [UML Diagrams](https://github.com/bounswe/bounswe2023group3/wiki#-uml-diagrams)
 - [Mockups](https://github.com/bounswe/bounswe2023group3/wiki/Mockups)
@@ -55,13 +54,33 @@ Our project is about a platform where users open “polls” for the other users
 - [Meeting Notes](https://github.com/bounswe/bounswe2023group3/wiki/Meeting-Notes)
 - [Software Pre-Release]()
 
-### 2.2 Evaluation of Deliverables
-
-### 2.3 Overall Reflection and Project Plan Review
+### 2.2 Overall Reflection and Project Plan Review
 
 ***
 
 ## 3. Evaluation of Tools and Processes
+### [Github](https://github.com/)
+
+
+### [Discord](https://discord.com/)
+
+### [Whatsapp](https://www.whatsapp.com/)
+
+### [Canva](https://www.canva.com/)
+
+### [Instagantt](https://instagantt.com/)
+
+### [Angular CLI](https://angular.io/cli)
+
+### [Flutter](https://flutter.dev/)
+
+### [NodeJS](https://nodejs.org/en)
+
+### [Swagger](https://swagger.io/)
+
+### [Docker](https://hub.docker.com/)
+
+### [Amazon Web Services](https://aws.amazon.com/tr/)
 
 ***
 
