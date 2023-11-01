@@ -60,27 +60,37 @@ Our project is about a platform where users open “polls” for the other users
 
 ## 3. Evaluation of Tools and Processes
 ### [Github](https://github.com/)
-
+We used Github especially for acting as our common code base, for reviewing, correcting and approving each other's work, for creating issues related to our short and long term goals, and for displaying our software artifacts for people to see.
 
 ### [Discord](https://discord.com/)
+We held some online meetings through here. We also communicated with our teacher, course assistants and other classmates from Discord. 
 
 ### [Whatsapp](https://www.whatsapp.com/)
+We contacted each other through Whatsapp for informing the group members about urgent issues, group meeting location and times, and small updates. 
 
 ### [Canva](https://www.canva.com/)
+We used Canva to help with our frontend and mobile app designs. We experimented with different color palettes and improved some visual aspects of our widgets by making use of Canva.
 
 ### [Instagantt](https://instagantt.com/)
+Instagantt helped us create our project roadmap, determine the assignees and due dates of our tasks, and easily turn this set of tasks to a gantt chart.
 
 ### [Angular CLI](https://angular.io/cli)
+The frontend team used Angular framework for building the web design. With Angular, we created common widgets, implemented user interfaces for different sections of our app, and constructed requests/services between frontend and backend.
 
 ### [Flutter](https://flutter.dev/)
+Flutter was used to implement our mobile application. Flutter helped us with efficiency in our implementation and was useful to us because of its widgets and compatibility. 
 
 ### [NodeJS](https://nodejs.org/en)
+We made use of NodeJS to create the backend of our app. NodeJS is commonly used in backend development, and performs well on the backend connection with the database.
 
 ### [Swagger](https://swagger.io/)
+Backend team utilized Swagger for reporting and sharing their database implementation with the rest of the group. Swagger was especially useful for satisfying the communication with the backend of our project.
 
 ### [Docker](https://hub.docker.com/)
+We stored our build files, requirements and dockerized our application with Docker.
 
 ### [Amazon Web Services](https://aws.amazon.com/tr/)
+We used AWS to create our remote host, deploy our app and to showcase it to others.
 
 ***
 
