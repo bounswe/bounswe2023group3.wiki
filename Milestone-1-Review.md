@@ -107,6 +107,9 @@ We made use of NodeJS to create the backend of our app. NodeJS is commonly used 
 ### [NestJS](https://nestjs.com/)
 We used NestJS as backend framework. NestJS is one of the most common backend frameworks of NodeJS after Express. It facilitates the development process and prevent developers from too much boilerplates.
 
+### [PostgreSQL](https://www.postgresql.org/)
+We decided to use PostgreSQL as database of the project. It is relational database unlike NoSQL databases like MongoDB. Main reason we decided on PostgreSQL is it is common, it has detailed documentation and open-source.
+
 ### [Swagger](https://swagger.io/)
 Backend team utilized Swagger for reporting and sharing their database implementation with the rest of the group. Swagger was especially useful for satisfying the communication with the backend of our project.
 
