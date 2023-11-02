@@ -104,6 +104,9 @@ Flutter was used to implement our mobile application. Flutter helped us with eff
 ### [NodeJS](https://nodejs.org/en)
 We made use of NodeJS to create the backend of our app. NodeJS is commonly used in backend development, and performs well on the backend connection with the database.
 
+### [NestJS](https://nestjs.com/)
+We used NestJS as backend framework. NestJS is one of the most common backend frameworks of NodeJS after Express. It facilitates the development process and prevent developers from too much boilerplates.
+
 ### [Swagger](https://swagger.io/)
 Backend team utilized Swagger for reporting and sharing their database implementation with the rest of the group. Swagger was especially useful for satisfying the communication with the backend of our project.
 
@@ -122,7 +125,7 @@ We used AWS to create our remote host, deploy our app and to showcase it to othe
 ## 5. Individual Contribution Reports
 - [Ali Üçer](https://github.com/bounswe/bounswe2023group3/wiki/About-Ali-%C3%9C%C3%A7er)
 - [Alp Tuna](https://github.com/bounswe/bounswe2023group3/wiki/About-Alp-Tuna)
-- [Batuhan Çetin](https://github.com/bounswe/bounswe2023group3/wiki/About-Batuhan-%C3%87etin)
+- [Batuhan Çetin](https://github.com/bounswe/bounswe2023group3/wiki/Individual-Contribution-Report-Batuhan-%C3%87etin)
 - [Beyza Akçınar](https://github.com/bounswe/bounswe2023group3/wiki/About-Beyza-Ak%C3%A7%C4%B1nar)
 - [Faruk Yıldırım](https://github.com/bounswe/bounswe2023group3/wiki/About-Faruk-Y%C4%B1ld%C4%B1r%C4%B1m)
 - [Hatice Serra Hakyemez](https://github.com/bounswe/bounswe2023group3/wiki/CMPE451-Individual-Contribution-Report-1-Hatice-Serra-Hakyemez)
