@@ -2,7 +2,7 @@
 Mustafa Berk Turgut
 
 My Responsibilities
-- I am responsible for reviewing the work done by other frontend members and merging their code with my own.
+- I am responsible for reviewing, giving feedback, and merging the code developed by my fellow frontend members.
 - I am responsible with maintaining and contributing to our projects wiki page.
 
 - I am responsible with attending group meetings.
