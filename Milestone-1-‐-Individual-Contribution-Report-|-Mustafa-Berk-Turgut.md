@@ -1,4 +1,7 @@
 ## Member: Mustafa Berk Turgut
+
+***
+
 ## My Responsibilities
 - Reviewing, giving feedback, and merging the code developed by my fellow frontend members.
 - Maintaining and contributing to our wiki page.
@@ -17,17 +20,29 @@
 - I wrote the frontend part of 1.2 and 1.3 of the first milestone review.
 
 ### Code Related Significant Issues
-#182, #225, #237
+[#182](https://github.com/bounswe/bounswe2023group3/issues/182), [#225](https://github.com/bounswe/bounswe2023group3/issues/225), [#237](https://github.com/bounswe/bounswe2023group3/issues/237)
 
 ### Management Related Significant Issues
-#117, #118, #121, #134, #141, #144
+[#117](https://github.com/bounswe/bounswe2023group3/issues/1117), [#118](https://github.com/bounswe/bounswe2023group3/issues/118), [#121](https://github.com/bounswe/bounswe2023group3/issues/121), [#134](https://github.com/bounswe/bounswe2023group3/issues/134), [#141](https://github.com/bounswe/bounswe2023group3/issues/141), [#144](https://github.com/bounswe/bounswe2023group3/issues/144)
 
 ## Pull Requests and Issues
 ### Pull Requests
-#### Created
-- [Initializing the Angular project](https://github.com/bounswe/bounswe2023group3/pull/159)
-- [Fixing errors in the frontend development](https://github.com/bounswe/bounswe2023group3/pull/238)
-- [Creating environments, services and routing within the project and with the backend](https://github.com/bounswe/bounswe2023group3/pull/246)
-Note: This development was made along with the rest of the frontend team and includes some minor alterations. 
+
+#### Opened
+|PR| Status | Description|
+|---|---|---|
+|[#159](https://github.com/bounswe/bounswe2023group3/pull/159)| Owner | Initializing the Angular project |
+|[#238](https://github.com/bounswe/bounswe2023group3/pull/238)| Owner | Fixing errors in the frontend development |
+|[#246](https://github.com/bounswe/bounswe2023group3/pull/246) | Owner | Creating environments, services and routing within the project and with the backend |
+|[#272](https://github.com/bounswe/bounswe2023group3/pull/272) | Owner | Fixing visual interface in poll creation request |
+
+####Reviewed
+|PR| Status | Description| Notes |
+|[#214](https://github.com/bounswe/bounswe2023group3/pull/214) | Reviewer| User profile improvements| - |
+|[#220](https://github.com/bounswe/bounswe2023group3/pull/214) | Reviewer| Welcome Page| Tested the branch and gave feedback on images not loading, which was fixed by Serra|
+
+
+## Additional Information
+Development regarding Pull request [#246](https://github.com/bounswe/bounswe2023group3/pull/246) was made along with the rest of the frontend team and includes some minor alterations. 
 
 
