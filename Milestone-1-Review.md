@@ -35,8 +35,21 @@
 Our project is about a platform where users open “polls” for the other users (and themselves) to make predictions about the properties of events that will be settled in the future. Predictions are evaluated for their accuracy once the property they guess is settled, which then counts towards the rating of its user. Events are to be tagged/categorized, and consequently, users’ scores will also be tagged/categorized. Users may or may not be able to control the public availability of the collective estimate of the properties before they are settled, which is one of the many design decisions the team should make. Profile badges, achievements, and other social features are some others to be considered alongside the scores to hook the users in.
 
 ### 1.2. Project Status
+Backend:
+- Initialization, boilerplates, utils and some tools implemented like Swagger, Helmet, Cors.
+- Database connection is created.
+- CRUD operations for user are created.
+- Authentication endpoints are created like login, register, verify, forgot and reset password.
+- Authorization for logged-in user and verified user is created with JWT Token.
+- CRUD operations for Poll are created.
+- Dockerized and deployed to AWS EC2 instance.
 
 ### 1.3 Future Plans
+Backend:
+- Creating polls with specific options and tags will be implemented.
+- Like and comment endpoints will be implemented.
+- Moderator entity and endpoints will be implemented.
+- Semantic search, rating and trending algorithms will be implemented.
 
 ***
 
