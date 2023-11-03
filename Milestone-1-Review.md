@@ -89,6 +89,11 @@ Most of our meeting notes are from the previous semester because we have been me
 We dockerized and deployed the backend, mobile and frontend apps of our project. With this, other people can quickly review how our implementation is going so far. 
 
 ### 2.2 Overall Reflection and Project Plan Review
+- We made some changes on UML diagrams after changes on requirements.
+- We created RAM.
+- We created weekly reports in every lab regularly.
+We created project plan to apply throughout the semester:
+- We mostly sticked to our project roadmap and made it to the milestone 1 deadline. Authentication and authorization were implemented on backend side. Necessary pages were implemented on both frontend and mobile. We encountered some problems before the deadline. We said we can create logger and exception layer implementations on backend but we decided to postpone these two. Also we encountered some problems on deployment of Angular frontend app but we solved the deployment problem.
 
 ***
 
@@ -135,6 +140,15 @@ We used AWS to create our remote host, deploy our app and to showcase it to othe
 ***
 
 ## 4. Software Requirements Status
+We made some changes on requirements:
+- 1.4.7 Moderators shall be able to logout requirement is added
+- 2.7 Poll types requirement is deleted.
+- 1.3.7: Users shall be able to create a poll request or vote in polls either with their user attached or anonymously requirement is added.
+- 1.3.8: Users shall be able to insert images when creating a poll request requirement is added.
+- 1.3.9: Users shall be able to create annotation for images and text body of the poll request requirement is added.
+- 1.1.3: Users must verify their e-mail after registration requirement is added.
+- 1.1.7: User shall be able to reset password by clicking forgot password button requirement is added.
+- 1.3.12: Users shall be able to change their passwords requirement is added.
 
 ***
 
