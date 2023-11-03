@@ -17,10 +17,10 @@
 - I wrote the frontend part of 1.2 and 1.3 of the first milestone review.
 
 ### Code Related Significant Issues
-#133, #182, #225, #237
+#182, #225, #237
 
 ### Management Related Significant Issues
-#117, #118, #134, #141, #144
+#117, #118, #121, #134, #141, #144
 
 ## Pull Requests and Issues
 ### Pull Requests
