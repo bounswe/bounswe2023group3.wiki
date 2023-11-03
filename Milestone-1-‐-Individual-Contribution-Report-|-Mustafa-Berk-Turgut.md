@@ -1,36 +1,26 @@
-## Member
-Mustafa Berk Turgut
-
-My Responsibilities
-- I am responsible for reviewing, giving feedback, and merging the code developed by my fellow frontend members.
-- I am responsible with maintaining and contributing to our projects wiki page.
-
-- I am responsible with attending group meetings.
-- I am responsible with contributing to weekly and milestone reports.
-- I am responsible ensuring the quality and functionality of the frontend part of our application.
-
-I am responsible with helping on the artifacts that bring our project to completion at the end of our final milestone.
+## Member: Mustafa Berk Turgut
+## My Responsibilities
+- Reviewing, giving feedback, and merging the code developed by my fellow frontend members.
+- Maintaining and contributing to our wiki page.
+- Attending group meetings.
+- Contributing to weekly and milestone reports.
+- Ensuring the quality and functionality of the frontend part of our application.
 
 ## My Main Contributions
-- I helped with requirement revision and integrating new members to our team.
-- We met as a team to prepare the RAM and project roadmap together. 
-.
-- I discussed with my team members, decided on using Angular for the frontend, and got familiar with the Angular framework before we started implementing.
-- So far, I've extensively helped on completing our weekly lab reports before their deadlines.
-
-- I helped choose a design palette for frontend and mobile teams.
+- As a fresh eye I helped with the revision and updating of the requirements
+- I helped prepare the RAM and project roadmap. 
+- I got familiar with the Angular framework.
+- I initialized, reviewed and helped maintain the frontend project (more on that in issues & pull requests).
+- I helped checking in with Utkan the about the alterations planned for the project - like requirement updates - go properly.
+- I helped choose a design palette.
 - I implemented user service that connects our frontend application with the backend.
-
-
-(https://github.com/bounswe/bounswe2023group3/tree/main/app/frontend#cmpe451-fall-group-3---prediction-poll-frontend) for the frontend (which will be improved as time goes on).
-
-- I created the template and wrote evaluation sections in our first milestone review.
+- I wrote the frontend part of 1.2 and 1.3 of the first milestone review.
 
 ### Code Related Significant Issues
-
+#133, #182, #225, #237
 
 ### Management Related Significant Issues
-I had a role in our project plan, and I helped create weekly issues in order to stay in line with the roadmap. I also contacted my team members to hold meetings and attended most of the group meetings, and all of the frontend meetings.
+#117, #118, #134, #141, #144
 
 ## Pull Requests and Issues
 ### Pull Requests
