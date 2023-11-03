@@ -8,7 +8,7 @@ Hello, I am Beyza from the Group #3 for the course CMPE 451. To find out more ab
 - I have been assigned to implement login, sign-up, forgot and reset password pages and the necessary components for these pages.
 - I am responsible for implementing the web user interface, reviewing the work done by the other frontend members and merging their work with my own.
 - I am responsible for improving our design and coming up with ideas that will improve the user experience of our project.
-- I am responsible for the deployment of the frontend application.
+- I am responsible for the dockerization and deployment of the frontend application.
 - I am responsible for maintaining and contributing to our project's wiki page.
 - I am responsible for attending to our group meetings.
 - I am responsible for contributing to weekly lab reports and milestone reports.
