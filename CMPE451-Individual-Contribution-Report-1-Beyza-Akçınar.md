@@ -21,16 +21,16 @@ Hello, I am Beyza from the Group #3 for the course CMPE 451. To find out more ab
 - I contributed to the decision on using Angular for the frontend development, and got familiar with the Angular framework before we started implementing.
 - I have contributed to completing our weekly lab reports before their deadlines.
 - I came up with design palette ideas and created a poll so that we can decide on one by using the majority vote approach. We decided on a design palette with other members. You can see the palette [here](https://coolors.co/202a40-232f44-89b1b6-9dc0c4-e57f84-ffffff).
-- I implemented login, sign-up, forgot and reset password pages and the necessary components for these pages. My implementation made use of the design palette chosen. Since time was limited, we could not implement some of the main functionalities of our app. Therefore, I decided to create and design our welcome page as a landing page. I provided content that explains our project well, used icons when necessary. I also included our software requirements in a FAQ section.
-hile creating the welcome page
+- I have contribute to choosing the name for our application, Poll'up.
+- I implemented login, sign-up, forgot and reset password pages and the necessary components for these pages. My implementation made use of the design palette chosen. Since time was limited, we could not implement some of the main functionalities of our app. Therefore, I decided to create and design our welcome page as a landing page. I provided content that explains our project well, and used icons when necessary. I also included our software requirements in a FAQ section.
  Some of the related issues or pull requests can be seen here:
   - [Implementing Welcome, Sign-Up, Login, Forget and Reset Password pages](https://github.com/bounswe/bounswe2023group3/pull/220)
   - [Ensure necessary connections for pages](https://github.com/bounswe/bounswe2023group3/pull/228)
 - I reviewed my team members' code, made improvements and merged them.
-  - [Profile page and its components](https://github.com/bounswe/bounswe2023group3/pull/162) (as reviewer)
-  - [Adding Side Bar Component](https://github.com/bounswe/bounswe2023group3/pull/160) (as reviewer)
-  - [Additional improvements before Milestone 1](https://github.com/bounswe/bounswe2023group3/pull/245) (as reviewer)
-  - [Connection between Frontend and Backend](https://github.com/bounswe/bounswe2023group3/pull/246) (as reviewer)
+  - [Profile page and its components](https://github.com/bounswe/bounswe2023group3/pull/162)
+  - [Adding Side Bar Component](https://github.com/bounswe/bounswe2023group3/pull/160)
+  - [Additional improvements before Milestone 1](https://github.com/bounswe/bounswe2023group3/pull/245)
+  - [Connection between Frontend and Backend](https://github.com/bounswe/bounswe2023group3/pull/246)
 - I worked with Batuhan and Serra to dockerize and deploy our frontend application. You can see the finished product from [here](http://51.20.83.225:3000/).
 
 ### Code-Related Significant Issues
