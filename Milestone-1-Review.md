@@ -71,6 +71,15 @@ Frontend:
 - Implement a poll view
 - Implement poll request view for admin users 
 
+Mobile:
+- Implement the home page final version, and also add bottom bar to the home page.
+- Implement like and comment to our app.
+- Implement the profile review page.
+- Implement the notifications page.
+- Implement the settings page.
+- Implement the pages(poll request review, report review, poll settle review, home) for moderators.
+
+
 ***
 
 ## 2. Deliverables 
