@@ -44,12 +44,25 @@ Backend:
 - CRUD operations for Poll are created.
 - Dockerized and deployed to AWS EC2 instance.
 
+Frontend:
+- Initialized, the project, created a READ.me.
+- Decided on color palette.
+- Implemented poll request, user profile, login, signup, forget password, welcome and home pages with relevant components.
+- Connected login, signup and forget password pages with backend.
+- Implemented page routing.
+- Dockerized and Deployed the frontend application.
+
 ### 1.3 Future Plans
 Backend:
 - Creating polls with specific options and tags will be implemented.
 - Like and comment endpoints will be implemented.
 - Moderator entity and endpoints will be implemented.
 - Semantic search, rating and trending algorithms will be implemented.
+
+Frontend:
+- Alter static user data with the data to be retrieved from backend
+- Implement a poll view
+- Implement poll request view for admin users 
 
 ***
 
