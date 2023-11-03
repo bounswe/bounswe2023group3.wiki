@@ -133,7 +133,7 @@ We used AWS to create our remote host, deploy our app and to showcase it to othe
 - [Faruk Yıldırım](https://github.com/bounswe/bounswe2023group3/wiki/About-Faruk-Y%C4%B1ld%C4%B1r%C4%B1m)
 - [Hatice Serra Hakyemez](https://github.com/bounswe/bounswe2023group3/wiki/CMPE451-Individual-Contribution-Report-1-Hatice-Serra-Hakyemez)
 - [Muhammet Batuhan İlhan](https://github.com/bounswe/bounswe2023group3/wiki/About-Muhammet-Batuhan-%C4%B0lhan)
-- [Simar Achmet Kechagia](https://github.com/bounswe/bounswe2023group3/wiki/About-Simar-Achmet-Kechagia)
+- [Simar Achmet Kechagia](https://github.com/bounswe/bounswe2023group3/wiki/Customer-Milestone-1-%E2%80%90-Individual-Contribution-Report-%E2%80%90-Simar-Achmet-Kechagia)
 - [Mustafa Berk Turgut](https://github.com/bounswe/bounswe2023group3/wiki/About-Berk-Turgut)
 - [Berke Çalışkan](https://github.com/bounswe/bounswe2023group3/wiki/Individual-Contribution-Report-Berke-Çalışkan#code-related-significant-issues)
 - [Taha Baturhan Akbulut](https://github.com/bounswe/bounswe2023group3/wiki/About-Taha-Baturhan-Akbulut)
