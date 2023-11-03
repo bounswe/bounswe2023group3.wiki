@@ -38,6 +38,7 @@
 
 ####Reviewed
 |PR| Status | Description| Notes |
+|---|---|---|---|
 |[#214](https://github.com/bounswe/bounswe2023group3/pull/214) | Reviewer| User profile improvements| - |
 |[#220](https://github.com/bounswe/bounswe2023group3/pull/214) | Reviewer| Welcome Page| Tested the branch and gave feedback on images not loading, which was fixed by Serra|
 
