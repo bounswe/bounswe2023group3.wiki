@@ -18,7 +18,7 @@ Overall, I am responsible with helping on the artifacts that bring our project t
 - We met as a team to prepare the RAM and project roadmap together. I listed most of the tasks in the responsibility assignment matrix, assigned roles to myself and assigned some roles to my frontend team members. I also contributed to the project plan gantt chart, especially for the frontend side by adding plans, assignees and due times.
 - I discussed with my team members, decided on using Angular for the frontend, and got familiar with the Angular framework before we started implementing.
 - So far, I've extensively helped on completing our weekly lab reports before their deadlines.
-- I decided on a design palette with other members from frontend and mobile teams.
+- I decided on a [design palette](https://coolors.co/202a40-232f44-89b1b6-9dc0c4-e57f84-ffffff) with other members from frontend and mobile teams.
 - I implemented user profile and home pages and their components. Some of the related issues or pull requests can be seen here:
   - [User profile](https://github.com/bounswe/bounswe2023group3/issues/149): Pull requests can be seen under the issue.
   - [Home page](https://github.com/bounswe/bounswe2023group3/pull/229)
@@ -55,3 +55,4 @@ I had a role in our project plan, and I helped create weekly issues in order to 
 - [Design Palette](https://github.com/bounswe/bounswe2023group3/issues/144)
 - [User Profile](https://github.com/bounswe/bounswe2023group3/issues/149)
 - [Frontend Readme](https://github.com/bounswe/bounswe2023group3/issues/189)
+- [Deploy](https://github.com/bounswe/bounswe2023group3/issues/270)
