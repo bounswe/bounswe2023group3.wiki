@@ -53,11 +53,11 @@ Frontend:
 - Dockerized and Deployed the frontend application.
 
 Mobile:
-- Implemented welcome, login, e-mail verification, sign up pages, forget password pages and connected them to endpoints.
-- Implemented mock home page with "homePagePollViews" and sidebar to navigate to other pages. Also standalone poll view page for viewing a single poll detailly. And poll request creation page. those are not connected to endpoints yet.
-- Actualize page routing.
-- Apply color palette. 
-- Build android apk.
+- Implemented welcome, login, e-mail verification for sign-up, sign-up page, forget password pages and connected them to endpoints.
+- Implemented mock home page with "homePagePollViews" and sidebar to navigate to the other pages. Also standalone poll view page for viewing a single poll in detail. Besides, implemented the poll request creation page. Those are not connected to the endpoints yet.
+- Actualized page routing.
+- Applied the decided color palette on our app. 
+- Built android apk.
 
 ### 1.3 Future Plans
 Backend:
