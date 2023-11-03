@@ -5,6 +5,7 @@ Hello, I am Beyza from the Group #3 for the course CMPE 451. To find out more ab
 ## My Responsibilities
 - I have been assigned to review our work in last semester including the requirements and design diagrams and contribute to necessary updates.
 - I have been assigned to come up with design palette ideas.
+- I have been assigned to implement login, sign-up, forgot and reset password pages and the necessary components for these pages.
 - I am responsible for implementing the web user interface, reviewing the work done by the other frontend members and merging their work with my own.
 - I am responsible for improving our design and coming up with ideas that will improve the user experience of our project.
 - I am responsible for the deployment of the frontend application.
@@ -13,14 +14,16 @@ Hello, I am Beyza from the Group #3 for the course CMPE 451. To find out more ab
 - I am responsible for contributing to weekly lab reports and milestone reports.
 
 ## My Main Contributions
+- I contributed to integrating new members to our team by answering their questions about the project.
 - I contributed to the revision of the Software Requirements Specification. 
-- I contributed to integrating new members to our team.
-- I contributed to the revision of our Use Case and Sequence Diagrams.
-- I contributed to preparing the RAM and project roadmap. I listed most of the tasks in the project roadmap, assigned roles to myself and to my frontend team members. I also contributed to the project plan gantt chart, especially for the frontend side by adding plans, assignees and due times. I also grouped the tasks under for a better 
+- I contributed to the revision of our project design, especially the Use Case and Sequence Diagrams. 
+- I contributed to preparing the RAM and project roadmap. I created the RAM template and assigned roles to myself and to my frontend team members. I also contributed to the decision for choosing a gantt chart platform which is the best fit for our project roadmap. I contributed to the project plan gantt chart by adding tasks, assignees and due times for the tasks. I also grouped all the tasks under specific sections for a better understanding. I also made sure that the times assigned for sequential tasks are making sense, especially among different teams.
 - I contributed to the decision on using Angular for the frontend development, and got familiar with the Angular framework before we started implementing.
-- So far, I've helped on completing our weekly lab reports before their deadlines.
-- I decided on a design palette with other members from frontend and mobile teams.
-- I implemented login, sign-up, forgot and reset password pages and their components. Some of the related issues or pull requests can be seen here:
+- I have contributed to completing our weekly lab reports before their deadlines.
+- I came up with design palette ideas and created a poll so that we can decide on one by using the majority vote approach. We decided on a design palette with other members. You can see the palette [here](https://coolors.co/202a40-232f44-89b1b6-9dc0c4-e57f84-ffffff).
+- I implemented login, sign-up, forgot and reset password pages and the necessary components for these pages. My implementation made use of the design palette chosen. Since time was limited, we could not implement some of the main functionalities of our app. Therefore, I decided to create and design our welcome page as a landing page. I provided content that explains our project well, used icons when necessary. I also included our software requirements in a FAQ section.
+hile creating the welcome page
+ Some of the related issues or pull requests can be seen here:
   - [Implementing Welcome, Sign-Up, Login, Forget and Reset Password pages](https://github.com/bounswe/bounswe2023group3/pull/220)
   - [Ensure necessary connections for pages](https://github.com/bounswe/bounswe2023group3/pull/228)
 - I reviewed my team members' code, made improvements and merged them.
