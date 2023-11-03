@@ -51,9 +51,9 @@ I had a role in our project plan, and I helped create weekly issues in order to 
 - [Deciding on the Frontend Tech](https://github.com/bounswe/bounswe2023group3/issues/124)
 - [Learning Angular](https://github.com/bounswe/bounswe2023group3/issues/130)
 - [Project Design Revision](https://github.com/bounswe/bounswe2023group3/issues/131)
-- [Reviewing Use Case Diagram](https://github.com/bounswe/bounswe2023group3/issues/137)
-- [Reviewing Sequence Diagram](https://github.com/bounswe/bounswe2023group3/issues/139)
-- [Reviewing Class Diagram](https://github.com/bounswe/bounswe2023group3/issues/140)
+  - [Reviewing Use Case Diagram](https://github.com/bounswe/bounswe2023group3/issues/137)
+  - [Reviewing Sequence Diagram](https://github.com/bounswe/bounswe2023group3/issues/139)
+  - [Reviewing Class Diagram](https://github.com/bounswe/bounswe2023group3/issues/140)
 - [Decision on the Design Palette](https://github.com/bounswe/bounswe2023group3/issues/144)
 - [Updating READ.ME by noting former members](https://github.com/bounswe/bounswe2023group3/issues/157)
 
