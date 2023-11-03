@@ -2,7 +2,7 @@
 I am Baturhan, member of the group 3 for CMPE451 course.
  
 ## Responsibilities:
-For our project, I am a member of our mobile application development team. We are using Flutter. I worked in both of the development and planning stages of the project. 
+For our project, I am a member of our mobile application development team. I worked in both of the development and planning stages of the project. 
 
 
 ### Code-related significant issues:
@@ -28,11 +28,11 @@ For our project, I am a member of our mobile application development team. We ar
 * I've actively participated in all lab group meetings except one, offering my ideas for our project. For the week that I missed, I was one of the biggest contributors that week. Additionally, we organized additional sessions with our mobile application team to collaborate and provide mutual assistance. 
 
 ## Pull requests: 
+* [#136](https://github.com/bounswe/bounswe2023group3/pull/136): In this pull request, updated README.md to add myself as a new member.
 * [#152](https://github.com/bounswe/bounswe2023group3/pull/152): In this pull request, I reviewed Simar's initialisation of the flutter project.
 * [#153](https://github.com/bounswe/bounswe2023group3/pull/153): In this pull request, I reviewed the deletion of /lib from .gitignore that is done by Simar.
 * [#154](https://github.com/bounswe/bounswe2023group3/pull/154): In this pull request, I reviewed the addition of lib folder that is completed by Simar.
 * [#178](https://github.com/bounswe/bounswe2023group3/pull/178): In this pull request, I reviewed Faruk's code for the welcome page.
-
 * [#211](https://github.com/bounswe/bounswe2023group3/pull/211): In this pull request, I implemented first version of forget password page and fixed it later due to forgetting adding the fixes I have done before.
 * [#226](https://github.com/bounswe/bounswe2023group3/pull/226): In this pull request, I implemented the first forget password page completely.
 * [#241](https://github.com/bounswe/bounswe2023group3/pull/241): In this pull request, I reviewed Simar's code for the logout implementation and the update on poll creation route.
@@ -40,22 +40,5 @@ For our project, I am a member of our mobile application development team. We ar
 * [#251](https://github.com/bounswe/bounswe2023group3/pull/251): In this pull request, I implemented the e-mail verification page for sign up.
 * [#253](https://github.com/bounswe/bounswe2023group3/pull/253): In this pull request, I added the title to our welcome page.
 * [#260](https://github.com/bounswe/bounswe2023group3/pull/260): In this pull request, I, Simar and Faruk adjusted the color palette of our app.
-
-
-
-
-
-
-
-* [#230](https://github.com/bounswe/bounswe2023group3/pull/230), [#235](https://github.com/bounswe/bounswe2023group3/pull/235): In these pull requests, I implemented the necessary class that handles the calls to the backend.
-* [#231](https://github.com/bounswe/bounswe2023group3/pull/152): In this pull request, I have created the poll view page which is the datailed view of a poll.
-* [#241](https://github.com/bounswe/bounswe2023group3/pull/241): In this pull request, I upgraded the sidebar of the application by adding necessary routes.
-* [#260](https://github.com/bounswe/bounswe2023group3/pull/152): In this pull request, I contributed to the adjustment of the color palette of our mobile application.
-* [#153](https://github.com/bounswe/bounswe2023group3/pull/230), [#154](https://github.com/bounswe/bounswe2023group3/pull/235), [#185](https://github.com/bounswe/bounswe2023group3/pull/185): In these pull request, made some minor adjustments such as modifying the gitignore file and reformatting the code with the necessary code format.
-* [#179](https://github.com/bounswe/bounswe2023group3/pull/179), [#236](https://github.com/bounswe/bounswe2023group3/pull/236): In these pull request, I reviewed Berke's code of the signup page. There were no conflicts. 
-* [#211](https://github.com/bounswe/bounswe2023group3/pull/211): In this pull request, I reviewed Baturhan's code for the forget password page. I requested some changes.
-* [#233](https://github.com/bounswe/bounswe2023group3/pull/233): In this pull request, I reviewed Berke's code for the poll view in the homepage. There were no conflicts.
-* [#242](https://github.com/bounswe/bounswe2023group3/pull/242): In this pull request, I reviewed Berke's code for an upgrade in the homepage. 
-* [#250](https://github.com/bounswe/bounswe2023group3/pull/250): In this pull request, I reviewed Baturhan's code for the password verification and new password pages.
-* [#251](https://github.com/bounswe/bounswe2023group3/pull/251): In this pull request, I reviewed Baturhan's code for the email verification page. 
-* [#213](https://github.com/bounswe/bounswe2023group3/pull/251): In this pull request, I reviewed Faruk's code for the poll creation page.
+* [#262](https://github.com/bounswe/bounswe2023group3/pull/262): In this pull request, I edited the AndroidManifest.xml file for fixing deployment issue.
+* [#268](https://github.com/bounswe/bounswe2023group3/pull/268): In this pull request, I connected the password reset code to the new backend API.
