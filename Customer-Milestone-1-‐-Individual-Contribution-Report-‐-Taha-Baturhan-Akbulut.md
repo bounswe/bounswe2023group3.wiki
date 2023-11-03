@@ -6,7 +6,7 @@ For our project, I am a member of our mobile application development team. I wor
 
 
 ### Code-related significant issues:
-* I have contributed to Faruk to implement the welcome page of our app. [#142](https://github.com/bounswe/bounswe2023group3/issues/142).
+* I helped Faruk to implement the welcome page of our app. [#142](https://github.com/bounswe/bounswe2023group3/issues/142).
 * I have designed and implemented the forget password page and implemented necessary API calls for sending OTP to the email. [#192](https://github.com/bounswe/bounswe2023group3/issues/192).
 * I have designed and implemented the create password page for forgetting password. It both contains user verification and new password fields. Besides, I implemented necessary API calls for sending new password and verifying the user. [#193](https://github.com/bounswe/bounswe2023group3/issues/193) and [#196](https://github.com/bounswe/bounswe2023group3/issues/196).
 * I designed and implemented the e-mail verification page.[#197](https://github.com/bounswe/bounswe2023group3/issues/197)
