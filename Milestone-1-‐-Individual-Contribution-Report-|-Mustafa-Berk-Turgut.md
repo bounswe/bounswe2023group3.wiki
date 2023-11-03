@@ -23,7 +23,7 @@
 [#182](https://github.com/bounswe/bounswe2023group3/issues/182), [#225](https://github.com/bounswe/bounswe2023group3/issues/225), [#237](https://github.com/bounswe/bounswe2023group3/issues/237)
 
 ### Management Related Significant Issues
-[#117](https://github.com/bounswe/bounswe2023group3/issues/1117), [#118](https://github.com/bounswe/bounswe2023group3/issues/118), [#121](https://github.com/bounswe/bounswe2023group3/issues/121), [#134](https://github.com/bounswe/bounswe2023group3/issues/134), [#141](https://github.com/bounswe/bounswe2023group3/issues/141), [#144](https://github.com/bounswe/bounswe2023group3/issues/144)
+[#117](https://github.com/bounswe/bounswe2023group3/issues/1117), [#118](https://github.com/bounswe/bounswe2023group3/issues/118), [#121](https://github.com/bounswe/bounswe2023group3/issues/121), [#134](https://github.com/bounswe/bounswe2023group3/issues/134), [#141](https://github.com/bounswe/bounswe2023group3/issues/141), [#144](https://github.com/bounswe/bounswe2023group3/issues/144), [#190](https://github.com/bounswe/bounswe2023group3/issues/190)
 
 ## Pull Requests and Issues
 ### Pull Requests
@@ -36,12 +36,13 @@
 |[#246](https://github.com/bounswe/bounswe2023group3/pull/246) | Owner | Creating environments, services and routing within the project and with the backend |
 |[#272](https://github.com/bounswe/bounswe2023group3/pull/272) | Owner | Fixing visual interface in poll creation request |
 
-####Reviewed
+#### Reviewed
 |PR| Status | Description| Notes |
 |---|---|---|---|
 |[#214](https://github.com/bounswe/bounswe2023group3/pull/214) | Reviewer| User profile improvements| - |
 |[#220](https://github.com/bounswe/bounswe2023group3/pull/214) | Reviewer| Welcome Page| Tested the branch and gave feedback on images not loading, which was fixed by Serra|
-
+|[#228](https://github.com/bounswe/bounswe2023group3/pull/228) | Reviewer| Login/Signup/Reset Password| Indented the code causing error  and approved PR after the development |
+|[#229](https://github.com/bounswe/bounswe2023group3/pull/229) | Reviewer| Welcome Page| - |
 
 ## Additional Information
 Development regarding Pull request [#246](https://github.com/bounswe/bounswe2023group3/pull/246) was made along with the rest of the frontend team and includes some minor alterations. 
