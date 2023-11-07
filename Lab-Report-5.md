@@ -38,6 +38,7 @@
 | Description | Issue | Assignee | Due | PR | Duration |
 | --- | --- | --- | --- | --- | --- |
 | Dockerization and Deployment of the Frontend | [#270](https://github.com/bounswe/bounswe2023group3/issues/270)| FE/Beyza, FE/Serra, BE/Batuhan İlhan | 31.10.2023 | [App](http://51.20.83.225:3000/) | 3hr |
+| Changing Color Palette for the Mobile App | [#255](https://github.com/bounswe/bounswe2023group3/issues/255)| MT/Baturhan, MT/Simar, MT/Faruk | 31.10.2023 | [#260](https://github.com/bounswe/bounswe2023group3/pull/260) | 2hr |
 
 ## Planned vs. Actual
 
