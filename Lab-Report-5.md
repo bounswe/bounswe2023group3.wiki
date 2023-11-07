@@ -68,8 +68,6 @@
 | Create Profile Pages for Mobile App| [#283](https://github.com/bounswe/bounswe2023group3/issues/283) | MT/Faruk | 14.11.2023 | 2hr |
 
 
-## Risks
-
 
 ## Participants
 - [Ali Üçer](https://github.com/bounswe/bounswe2023group3/wiki/About-Ali-%C3%9C%C3%A7er)
