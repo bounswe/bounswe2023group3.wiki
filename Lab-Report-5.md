@@ -49,6 +49,8 @@
 | Description | Issue | Assignee | Due | Estimated Duration |
 | --- | --- | --- | --- | --- |
 | Implement Poll View | []() | FE/ |  | 1hr |
+| Implement CI/CD| [#275](https://github.com/bounswe/bounswe2023group3/issues/275) | BE/Alp Tuna | 1hr | 1hr |
+
 
 
 ## Risks
