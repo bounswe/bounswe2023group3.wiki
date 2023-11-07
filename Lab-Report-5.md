@@ -48,8 +48,14 @@
 ## Your plans for the next week
 | Description | Issue | Assignee | Due | Estimated Duration |
 | --- | --- | --- | --- | --- |
-| Implement Poll View | []() | FE/ |  | 1hr |
-| Implement CI/CD| [#275](https://github.com/bounswe/bounswe2023group3/issues/275) | BE/Alp Tuna | 1hr | 1hr |
+| Implement Poll Component | [#276](https://github.com/bounswe/bounswe2023group3/issues/276) | FE/Serra | 11.11.2023 | 2hr |
+| Implement Poll View | [#277](https://github.com/bounswe/bounswe2023group3/issues/277) | FE/Beyza | 14.11.2023 | 2.5hr |
+| Implement Other's Profile View  | [#278](https://github.com/bounswe/bounswe2023group3/issues/278) | FE/Serra, FE/Ali | 14.11.2023 | 1hr |
+| Implement Detailed Tag Page | [#279](https://github.com/bounswe/bounswe2023group3/issues/279) | FE/Ali | 14.11.2023 | 2hr |
+| Reviewing our work according to Milestone 1 feedback | [#280](https://github.com/bounswe/bounswe2023group3/issues/280) | Frontend Team | 14.11.2023 | 1hr |
+| Modify our code according to Prettier Format  | [#281](https://github.com/bounswe/bounswe2023group3/issues/281) | FE/Berk | 14.11.2023 | 2hr |
+| Modify CSS and HTML files to prevent redundancy | [#282](https://github.com/bounswe/bounswe2023group3/issues/282) | Frontend Team | 14.11.2023 | 1hr |
+| Implement CI/CD| [#275](https://github.com/bounswe/bounswe2023group3/issues/275) | BE/Alp Tuna |  | 1hr |
 
 
 
