@@ -21,13 +21,6 @@
 
 </details>
 
-<details>
-  <summary><a href="https://github.com/bounswe/bounswe2023group3/wiki#milestone-deliverables">reports</a></summary>
-
-  - [m1_group3](https://github.com/bounswe/bounswe2023group3/wiki/Milestone-1-Review)
-
-</details>
-
 [Research](https://github.com/bounswe/bounswe2023group3/wiki/Research)
 
 <details>
