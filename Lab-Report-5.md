@@ -36,7 +36,9 @@
 | Handle API Calls to backend | [#200](https://github.com/bounswe/bounswe2023group3/issues/200) | MT/Simar | 31.10.2023 | --- | 2hr | --- |
 | Build the android apk | [#201](https://github.com/bounswe/bounswe2023group3/issues/201) | MT/Simar | 31.10.2023 | --- | 0.5hr | --- |
 
-
+## Completed tasks that were not planned for the week
+| Description | Issue | Assignee | Due | PR | Duration |
+| --- | --- | --- | --- | --- | --- |
 
 ## Planned vs. Actual
 
