@@ -20,8 +20,8 @@
 | Dockerize the database | [#208](https://github.com/bounswe/bounswe2023group3/issues/208) | BE/Batuhan İlhan | 31.10.2023 | --- | 1hr | --- |
 | Deploy the demo app | [#207](https://github.com/bounswe/bounswe2023group3/issues/207) | BE/Batuhan İlhan | 31.10.2023 | --- | 1hr | --- |
 | Deploy the database | [#209](https://github.com/bounswe/bounswe2023group3/issues/209) | BE/Batuhan İlhan | 31.10.2023 | --- | 1hr | --- |
-| Implement forget password and reset password endpoint| [#204](https://github.com/bounswe/bounswe2023group3/issues/204) | BE/Batuhan Çetin | 31.10.2023 | --- | 1.5hr | --- |
-| Implement authorization | [#205](https://github.com/bounswe/bounswe2023group3/issues/205) | BE/Batuhan Çetin | 31.10.2023 | --- | 2hr | --- |
+| Implement forget password and reset password endpoint| [#204](https://github.com/bounswe/bounswe2023group3/issues/204) | BE/Batuhan Çetin | 31.10.2023 | --- | 1.5hr | 2hr |
+| Implement authorization | [#205](https://github.com/bounswe/bounswe2023group3/issues/205) | BE/Batuhan Çetin | 31.10.2023 | --- | 2hr | 2hr |
 | Implement CRUD operations for poll entities| [#202](https://github.com/bounswe/bounswe2023group3/issues/202) | BE/Alp Tuna | 31.10.2023 | --- | 2.5hr | --- |
 | Create database entities| [#199](https://github.com/bounswe/bounswe2023group3/issues/199) | BE/Alp Tuna| 31.10.2023 | --- | 1.5hr | --- |
 | Write READ.me for Front-End | [#189](https://github.com/bounswe/bounswe2023group3/issues/189) | FE/Serra, FE/Ali | 31.10.2023 | [ReadMe](https://github.com/bounswe/bounswe2023group3/tree/main/app/frontend#cmpe451-fall-group-3---prediction-poll-frontend) | 2hr | 0.5 hr |
