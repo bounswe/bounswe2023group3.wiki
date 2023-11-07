@@ -3,7 +3,7 @@
 **Date:** 07.11.2023
 
 ## Progress Summary
-**Last two weeks**, we reached our first milestone and along the way, we completed the welcome, login, signup pages for the frontend and mobile apps, authentication and database initializations for the backend.  
+**Last two weeks**, we reached our first milestone and along the way, we completed the welcome, login, signup pages for the frontend and mobile apps, authentication, authorization, and database initializations for the backend.  
 **Looking ahead to the next week**, 
 
 ## What was planned for the week? How did it go?
