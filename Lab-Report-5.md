@@ -16,14 +16,14 @@
 | Implement poll request page | [#161](https://github.com/bounswe/bounswe2023group3/issues/161) | FE/Ali | 29.10.2023 | [#247](https://github.com/bounswe/bounswe2023group3/pull/247) | 2hr | 2 hr |
 | Complete Milestone 1 Report | [#188](https://github.com/bounswe/bounswe2023group3/issues/188) | Team | 03.11.2023 | [Report](https://github.com/bounswe/bounswe2023group3/blob/main/reports/m1_group3.md) | 2hr | 2 hr |
 | Prepare for Milestone 1 Presentation | [#190](https://github.com/bounswe/bounswe2023group3/issues/190) | BE/Batuhan Çetin, FE/Berk, MT/Berke | 31.10.2023 | --- | 2hr | 1.5 hr |
-| Dockerize the demo app |  [#206](https://github.com/bounswe/bounswe2023group3/issues/206) | BE/Batuhan İlhan | 31.10.2023 | --- | 1hr | --- |
-| Dockerize the database | [#208](https://github.com/bounswe/bounswe2023group3/issues/208) | BE/Batuhan İlhan | 31.10.2023 | --- | 1hr | --- |
-| Deploy the demo app | [#207](https://github.com/bounswe/bounswe2023group3/issues/207) | BE/Batuhan İlhan | 31.10.2023 | --- | 1hr | --- |
-| Deploy the database | [#209](https://github.com/bounswe/bounswe2023group3/issues/209) | BE/Batuhan İlhan | 31.10.2023 | --- | 1hr | --- |
-| Implement forget password and reset password endpoint| [#204](https://github.com/bounswe/bounswe2023group3/issues/204) | BE/Batuhan Çetin | 31.10.2023 | --- | 1.5hr | --- |
-| Implement authorization | [#205](https://github.com/bounswe/bounswe2023group3/issues/205) | BE/Batuhan Çetin | 31.10.2023 | --- | 2hr | --- |
-| Implement CRUD operations for poll entities| [#202](https://github.com/bounswe/bounswe2023group3/issues/202) | BE/Alp Tuna | 31.10.2023 | --- | 2.5hr | --- |
-| Create database entities| [#199](https://github.com/bounswe/bounswe2023group3/issues/199) | BE/Alp Tuna| 31.10.2023 | --- | 1.5hr | --- |
+| Dockerize the demo app |  [#206](https://github.com/bounswe/bounswe2023group3/issues/206) | BE/Batuhan İlhan | 31.10.2023 | [#249](https://github.com/bounswe/bounswe2023group3/pull/249) | 1hr | 1hr |
+| Dockerize the database | [#208](https://github.com/bounswe/bounswe2023group3/issues/208) | BE/Batuhan İlhan | 31.10.2023 | --- | 1hr | 1hr |
+| Deploy the demo app | [#207](https://github.com/bounswe/bounswe2023group3/issues/207) | BE/Batuhan İlhan | 31.10.2023 | --- | 1hr | 1hr |
+| Deploy the database | [#209](https://github.com/bounswe/bounswe2023group3/issues/209) | BE/Batuhan İlhan | 31.10.2023 | --- | 1hr | 1hr |
+| Implement forget password and reset password endpoint| [#204](https://github.com/bounswe/bounswe2023group3/issues/204) | BE/Batuhan Çetin | 31.10.2023 | [#215](https://github.com/bounswe/bounswe2023group3/pull/215), [#257](https://github.com/bounswe/bounswe2023group3/pull/257) | 1.5hr | 2hr |
+| Implement authorization | [#205](https://github.com/bounswe/bounswe2023group3/issues/205) | BE/Batuhan Çetin | 31.10.2023 | [#216](https://github.com/bounswe/bounswe2023group3/pull/216) | 2hr | 2hr |
+| Implement CRUD operations for poll entities| [#202](https://github.com/bounswe/bounswe2023group3/issues/202) | BE/Alp Tuna | 31.10.2023 | [#221](https://github.com/bounswe/bounswe2023group3/pull/221) | 2.5hr | 2.5hr |
+| Create database entities| [#199](https://github.com/bounswe/bounswe2023group3/issues/199) | BE/Alp Tuna| 31.10.2023 | [#221](https://github.com/bounswe/bounswe2023group3/pull/221) | 1.5hr | 1.5hr |
 | Write READ.me for Front-End | [#189](https://github.com/bounswe/bounswe2023group3/issues/189) | FE/Serra, FE/Ali | 31.10.2023 | [ReadMe](https://github.com/bounswe/bounswe2023group3/tree/main/app/frontend#cmpe451-fall-group-3---prediction-poll-frontend) | 2hr | 0.5 hr |
 | Create Home Page | [#191](https://github.com/bounswe/bounswe2023group3/issues/191) | MT/Berke | 31.10.2023 | --- | 2hr | --- |
 | Create Main Sidebar Widget | [#198](https://github.com/bounswe/bounswe2023group3/issues/198) | MT/Berke | 31.10.2023 | --- | 1hr | --- |
