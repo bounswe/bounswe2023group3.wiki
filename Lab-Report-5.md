@@ -3,19 +3,19 @@
 **Date:** 07.11.2023
 
 ## Progress Summary
-**This week**,
+**Last two weeks**, we reached our first milestone and along the way, we completed the welcome, login, signup pages for the frontend and mobile apps, authentication and database initializations for the backend.  
 **Looking ahead to the next week**, 
 
 ## What was planned for the week? How did it go?
 | Description | Issue | Assignee | Due | PR | Estimated Duration | Actual Duration |
 | --- | --- | --- | --- | --- | --- | --- |
-| Implement a welcome page | [#146](https://github.com/bounswe/bounswe2023group3/issues/146) | FE/Beyza | 27.10.2023 | --- | 1hr | --- |
-| Implement a login and sign-up page | [#148](https://github.com/bounswe/bounswe2023group3/issues/148) | FE/Beyza | 27.10.2023 | --- | 2hr | --- |
-| Implement home page (demo) | [#133](https://github.com/bounswe/bounswe2023group3/issues/133) | FE/Berk | 29.10.2023 | --- | 2hr | --- |
-| Implement user profile page | [#149](https://github.com/bounswe/bounswe2023group3/issues/149) | FE/Serra | 29.10.2023 | --- | 2hr | --- |
-| Implement poll request page | [#161](https://github.com/bounswe/bounswe2023group3/issues/161) | FE/Ali | 29.10.2023 | --- | 2hr | --- |
-| Complete Milestone 1 Report | [#188](https://github.com/bounswe/bounswe2023group3/issues/188) | Team | 03.11.2023 | --- | 2hr | --- |
-| Prepare for Milestone 1 Presentation | [#190](https://github.com/bounswe/bounswe2023group3/issues/190) | BE/Batuhan Çetin, FE/Berk, MT/Berke | 31.10.2023 | --- | 2hr | --- |
+| Implement a welcome page | [#146](https://github.com/bounswe/bounswe2023group3/issues/146) | FE/Beyza | 27.10.2023 | [#220](https://github.com/bounswe/bounswe2023group3/pull/220) | 1hr | 2.5 hr |
+| Implement a login and sign-up page | [#148](https://github.com/bounswe/bounswe2023group3/issues/148) | FE/Beyza | 27.10.2023 | [#220](https://github.com/bounswe/bounswe2023group3/pull/220) | 2hr | 1.5 hr |
+| Implement home page (demo) | [#133](https://github.com/bounswe/bounswe2023group3/issues/133) | FE/Berk | 29.10.2023 | [#229](https://github.com/bounswe/bounswe2023group3/pull/229) | 2hr | 1 hr |
+| Implement user profile page | [#149](https://github.com/bounswe/bounswe2023group3/issues/149) | FE/Serra | 29.10.2023 | [#162](https://github.com/bounswe/bounswe2023group3/pull/162) | 2hr | 3 hr |
+| Implement poll request page | [#161](https://github.com/bounswe/bounswe2023group3/issues/161) | FE/Ali | 29.10.2023 | [#247](https://github.com/bounswe/bounswe2023group3/pull/247) | 2hr | 2 hr |
+| Complete Milestone 1 Report | [#188](https://github.com/bounswe/bounswe2023group3/issues/188) | Team | 03.11.2023 | [Report](https://github.com/bounswe/bounswe2023group3/blob/main/reports/m1_group3.md) | 2hr | 2 hr |
+| Prepare for Milestone 1 Presentation | [#190](https://github.com/bounswe/bounswe2023group3/issues/190) | BE/Batuhan Çetin, FE/Berk, MT/Berke | 31.10.2023 | --- | 2hr | 1.5 hr |
 | Dockerize the demo app |  [#206](https://github.com/bounswe/bounswe2023group3/issues/206) | BE/Batuhan İlhan | 31.10.2023 | --- | 1hr | --- |
 | Dockerize the database | [#208](https://github.com/bounswe/bounswe2023group3/issues/208) | BE/Batuhan İlhan | 31.10.2023 | --- | 1hr | --- |
 | Deploy the demo app | [#207](https://github.com/bounswe/bounswe2023group3/issues/207) | BE/Batuhan İlhan | 31.10.2023 | --- | 1hr | --- |
@@ -24,7 +24,7 @@
 | Implement authorization | [#205](https://github.com/bounswe/bounswe2023group3/issues/205) | BE/Batuhan Çetin | 31.10.2023 | --- | 2hr | --- |
 | Implement CRUD operations for poll entities| [#202](https://github.com/bounswe/bounswe2023group3/issues/202) | BE/Alp Tuna | 31.10.2023 | --- | 2.5hr | --- |
 | Create database entities| [#199](https://github.com/bounswe/bounswe2023group3/issues/199) | BE/Alp Tuna| 31.10.2023 | --- | 1.5hr | --- |
-| Write READ.me for Front-End | [#189](https://github.com/bounswe/bounswe2023group3/issues/189) | FE/Serra, FE/Ali | 31.10.2023 | --- | 2hr | --- |
+| Write READ.me for Front-End | [#189](https://github.com/bounswe/bounswe2023group3/issues/189) | FE/Serra, FE/Ali | 31.10.2023 | [ReadMe](https://github.com/bounswe/bounswe2023group3/tree/main/app/frontend#cmpe451-fall-group-3---prediction-poll-frontend) | 2hr | 0.5 hr |
 | Create Home Page | [#191](https://github.com/bounswe/bounswe2023group3/issues/191) | MT/Berke | 31.10.2023 | --- | 2hr | --- |
 | Create Main Sidebar Widget | [#198](https://github.com/bounswe/bounswe2023group3/issues/198) | MT/Berke | 31.10.2023 | --- | 1hr | --- |
 | Create Poll Creation Page | [#194](https://github.com/bounswe/bounswe2023group3/issues/194) | MT/Faruk | 31.10.2023 | --- | 2hr | --- |
@@ -57,10 +57,8 @@
 - [Alp Tuna](https://github.com/bounswe/bounswe2023group3/wiki/About-Alp-Tuna) (Communicator)
 - [Batuhan Çetin](https://github.com/bounswe/bounswe2023group3/wiki/About-Batuhan-%C3%87etin)
 - [Beyza Akçınar](https://github.com/bounswe/bounswe2023group3/wiki/About-Beyza-Ak%C3%A7%C4%B1nar)
-- [Faruk Yıldırım](https://github.com/bounswe/bounswe2023group3/wiki/About-Faruk-Y%C4%B1ld%C4%B1r%C4%B1m)
 - [Hatice Serra Hakyemez](https://github.com/bounswe/bounswe2023group3/wiki/About-Hatice-Serra-Hakyemez)
 - [Muhammet Batuhan İlhan](https://github.com/bounswe/bounswe2023group3/wiki/About-Muhammet-Batuhan-%C4%B0lhan)
 - [Simar Achmet Kechagia](https://github.com/bounswe/bounswe2023group3/wiki/About-Simar-Achmet-Kechagia)
-- [Mustafa Berk Turgut](https://github.com/bounswe/bounswe2023group3/wiki/About-Berk-Turgut)
 - [Berke Çalışkan](https://github.com/bounswe/bounswe2023group3/wiki/About-Berke-Çalışkan)
 - [Taha Baturhan Akbulut](https://github.com/bounswe/bounswe2023group3/wiki/About-Taha-Baturhan-Akbulut)
