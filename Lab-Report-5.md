@@ -47,6 +47,9 @@
 | Description | Issue | Assignee | Due | Estimated Duration |
 | --- | --- | --- | --- | --- |
 | Implement a welcome page | [#146](https://github.com/bounswe/bounswe2023group3/issues/146) | FE/Beyza | 27.10.2023 | 1hr |
+| Implement CI/CD for backend | [#275](https://github.com/bounswe/bounswe2023group3/issues/275) | BE/Alp Tuna | 27.10.2023 | 2hr |
+
+
 
 
 ## Risks
