@@ -20,8 +20,8 @@
 | Dockerize the database | [#208](https://github.com/bounswe/bounswe2023group3/issues/208) | BE/Batuhan İlhan | 31.10.2023 | --- | 1hr | --- |
 | Deploy the demo app | [#207](https://github.com/bounswe/bounswe2023group3/issues/207) | BE/Batuhan İlhan | 31.10.2023 | --- | 1hr | --- |
 | Deploy the database | [#209](https://github.com/bounswe/bounswe2023group3/issues/209) | BE/Batuhan İlhan | 31.10.2023 | --- | 1hr | --- |
-| Implement forget password and reset password endpoint| [#204](https://github.com/bounswe/bounswe2023group3/issues/204) | BE/Batuhan Çetin | 31.10.2023 | --- | 1.5hr | 2hr |
-| Implement authorization | [#205](https://github.com/bounswe/bounswe2023group3/issues/205) | BE/Batuhan Çetin | 31.10.2023 | --- | 2hr | 2hr |
+| Implement forget password and reset password endpoint| [#204](https://github.com/bounswe/bounswe2023group3/issues/204) | BE/Batuhan Çetin | 31.10.2023 | --- | 1.5hr | --- |
+| Implement authorization | [#205](https://github.com/bounswe/bounswe2023group3/issues/205) | BE/Batuhan Çetin | 31.10.2023 | --- | 2hr | --- |
 | Implement CRUD operations for poll entities| [#202](https://github.com/bounswe/bounswe2023group3/issues/202) | BE/Alp Tuna | 31.10.2023 | --- | 2.5hr | --- |
 | Create database entities| [#199](https://github.com/bounswe/bounswe2023group3/issues/199) | BE/Alp Tuna| 31.10.2023 | --- | 1.5hr | --- |
 | Write READ.me for Front-End | [#189](https://github.com/bounswe/bounswe2023group3/issues/189) | FE/Serra, FE/Ali | 31.10.2023 | [ReadMe](https://github.com/bounswe/bounswe2023group3/tree/main/app/frontend#cmpe451-fall-group-3---prediction-poll-frontend) | 2hr | 0.5 hr |
@@ -39,17 +39,16 @@
 ## Completed tasks that were not planned for the week
 | Description | Issue | Assignee | Due | PR | Duration |
 | --- | --- | --- | --- | --- | --- |
+| Dockerization and Deployment of the Frontend | [#270](https://github.com/bounswe/bounswe2023group3/issues/270)| FE/Beyza, FE/Serra, BE/Batuhan İlhan | 31.10.2023 | [App](http://51.20.83.225:3000/) | 3hr |
 
 ## Planned vs. Actual
 
+- [Home page implementation](https://github.com/bounswe/bounswe2023group3/issues/133) for the front end was initially assigned to the member Berk, in order to meet the deadline for the Milestone 1, our other member Serra was assigned for this task and Berk handled the login and register connections to the backend.
 
 ## Your plans for the next week
 | Description | Issue | Assignee | Due | Estimated Duration |
 | --- | --- | --- | --- | --- |
-| Implement a welcome page | [#146](https://github.com/bounswe/bounswe2023group3/issues/146) | FE/Beyza | 27.10.2023 | 1hr |
-| Implement CI/CD for backend | [#275](https://github.com/bounswe/bounswe2023group3/issues/275) | BE/Alp Tuna | 27.10.2023 | 2hr |
-
-
+| Implement Poll View | []() | FE/ |  | 1hr |
 
 
 ## Risks
