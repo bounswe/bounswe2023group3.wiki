@@ -24,17 +24,16 @@
 | Implement CRUD operations for poll entities| [#202](https://github.com/bounswe/bounswe2023group3/issues/202) | BE/Alp Tuna | 31.10.2023 | [#221](https://github.com/bounswe/bounswe2023group3/pull/221) | 2.5hr | 2.5hr |
 | Create database entities| [#199](https://github.com/bounswe/bounswe2023group3/issues/199) | BE/Alp Tuna| 31.10.2023 | [#221](https://github.com/bounswe/bounswe2023group3/pull/221) | 1.5hr | 1.5hr |
 | Write READ.me for Front-End | [#189](https://github.com/bounswe/bounswe2023group3/issues/189) | FE/Serra, FE/Ali | 31.10.2023 | [ReadMe](https://github.com/bounswe/bounswe2023group3/tree/main/app/frontend#cmpe451-fall-group-3---prediction-poll-frontend) | 2hr | 0.5 hr |
-| Create Home Page | [#191](https://github.com/bounswe/bounswe2023group3/issues/191) | MT/Berke | 31.10.2023 | --- | 2hr | --- |
-| Create Main Sidebar Widget | [#198](https://github.com/bounswe/bounswe2023group3/issues/198) | MT/Berke | 31.10.2023 | --- | 1hr | --- |
-| Create Poll Creation Page | [#194](https://github.com/bounswe/bounswe2023group3/issues/194) | MT/Faruk | 31.10.2023 | --- | 2hr | --- |
-| Create Forget Password Page | [#192](https://github.com/bounswe/bounswe2023group3/issues/192) | MT/Baturhan | 31.10.2023 | --- | 0.5hr | --- |
-| Create Forget Password User Verification Page | [#193](https://github.com/bounswe/bounswe2023group3/issues/193) | MT/Baturhan | 31.10.2023 | --- | 0.5hr | --- |
-| Create New Password Page | [#196](https://github.com/bounswe/bounswe2023group3/issues/196) | MT/Baturhan | 31.10.2023 | --- | 0.5hr | --- |
-| Create Verify Email Page | [#197](https://github.com/bounswe/bounswe2023group3/issues/197) | MT/Baturhan | 31.10.2023 | --- | 0.5hr | --- |
-| Create Poll View Page | [#203](https://github.com/bounswe/bounswe2023group3/issues/203) | MT/Simar | 31.10.2023 | --- | 1hr | --- |
-| Handle API Calls to backend | [#200](https://github.com/bounswe/bounswe2023group3/issues/200) | MT/Simar | 31.10.2023 | --- | 2hr | --- |
-| Build the android apk | [#201](https://github.com/bounswe/bounswe2023group3/issues/201) | MT/Simar | 31.10.2023 | --- | 0.5hr | --- |
-
+| Create Home Page | [#191](https://github.com/bounswe/bounswe2023group3/issues/191) | MT/Berke | 31.10.2023 | [#242](https://github.com/bounswe/bounswe2023group3/pull/242) | 2hr | 2hr |
+| Create Main Sidebar Widget | [#198](https://github.com/bounswe/bounswe2023group3/issues/198) | MT/Berke | 31.10.2023 | [#219](https://github.com/bounswe/bounswe2023group3/pull/219) | 1hr | 1hr |
+| Create Poll Creation Page | [#194](https://github.com/bounswe/bounswe2023group3/issues/194) | MT/Faruk | 31.10.2023 | [#213](https://github.com/bounswe/bounswe2023group3/pull/213) | 2hr | 2hr |
+| Create Forget Password Page | [#192](https://github.com/bounswe/bounswe2023group3/issues/192) | MT/Baturhan | 31.10.2023 | [#226](https://github.com/bounswe/bounswe2023group3/pull/226) | 0.5hr | 0.5hr |
+| Create Forget Password User Verification Page | [#193](https://github.com/bounswe/bounswe2023group3/issues/193) | MT/Baturhan | 31.10.2023 | [#268](https://github.com/bounswe/bounswe2023group3/pull/268) | 0.5hr | 0.5hr |
+| Create New Password Page | [#196](https://github.com/bounswe/bounswe2023group3/issues/196) | MT/Baturhan | 31.10.2023 | [#250](https://github.com/bounswe/bounswe2023group3/pull/250) | 0.5hr | 0.5hr |
+| Create Verify Email Page | [#197](https://github.com/bounswe/bounswe2023group3/issues/197) | MT/Baturhan | 31.10.2023 | [#251](https://github.com/bounswe/bounswe2023group3/pull/251) | 0.5hr | 0.5hr |
+| Create Poll View Page | [#203](https://github.com/bounswe/bounswe2023group3/issues/203) | MT/Simar | 31.10.2023 | [#231](https://github.com/bounswe/bounswe2023group3/pull/231) | 1hr | 1hr |
+| Handle API Calls to backend | [#200](https://github.com/bounswe/bounswe2023group3/issues/200) | MT/Simar | 31.10.2023 | [#230](https://github.com/bounswe/bounswe2023group3/pull/230), [#235](https://github.com/bounswe/bounswe2023group3/pull/235) | 2hr | 1.5hr |
+| Build the android apk | [#201](https://github.com/bounswe/bounswe2023group3/issues/201) | MT/Simar | 31.10.2023 | [#201](https://github.com/bounswe/bounswe2023group3/issues/201) | 0.5hr | 0.5hr |
 ## Completed tasks that were not planned for the week
 | Description | Issue | Assignee | Due | PR | Duration |
 | --- | --- | --- | --- | --- | --- |
