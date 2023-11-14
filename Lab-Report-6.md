@@ -3,7 +3,7 @@
 **Date:** 14.11.2023
 
 ## Progress Summary
-**Last two weeks**,  **Looking ahead to the next week**, 
+**This week**, we created poll entities, implemented poll views and reviewed our work according to milestone 1 feedbacks. **Looking ahead to the next week**, we will strengthen our poll implementations and add the moderator to our app to make it feel more alive.
 
 ## What was planned for the week? How did it go?
 | Description | Issue | Assignee | Due | PR | Estimated Duration | Actual Duration |
@@ -36,6 +36,7 @@
 | --- | --- | --- | --- | --- |
 | Implement Moderator Poll Review Page | --- | Frontend Team | 21.11.2023 | 2hr |
 
+## Risks
 
 ## Participants
 - [Ali Üçer](https://github.com/bounswe/bounswe2023group3/wiki/About-Ali-%C3%9C%C3%A7er)
