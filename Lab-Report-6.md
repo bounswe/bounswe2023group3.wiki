@@ -1,0 +1,51 @@
+# Project Development Weekly Progress Report 6
+**Team Name:** Group 3 - Prediction Poll  
+**Date:** 14.11.2023
+
+## Progress Summary
+**Last two weeks**,  **Looking ahead to the next week**, 
+
+## What was planned for the week? How did it go?
+| Description | Issue | Assignee | Due | PR | Estimated Duration | Actual Duration |
+| --- | --- | --- | --- | --- | --- | --- |
+| Implement Poll Component | [#276](https://github.com/bounswe/bounswe2023group3/issues/276) | FE/Serra | 11.11.2023 | [#297](https://github.com/bounswe/bounswe2023group3/pull/297) | 2hr | 2.5hr |
+| Implement Poll View | [#277](https://github.com/bounswe/bounswe2023group3/issues/277) | FE/Beyza | 14.11.2023 | --- | 2.5hr | --- |
+| Implement Other's Profile View  | [#278](https://github.com/bounswe/bounswe2023group3/issues/278) | FE/Serra, FE/Ali | 14.11.2023 | --- | 1hr | --- |
+| Implement Detailed Tag Page | [#279](https://github.com/bounswe/bounswe2023group3/issues/279) | FE/Ali | 14.11.2023 | --- | 2hr | --- |
+| Reviewing our work according to Milestone 1 feedback | [#280](https://github.com/bounswe/bounswe2023group3/issues/280) | Frontend Team | 14.11.2023 | --- | 1hr | --- |
+| Modify our code according to Prettier Format  | [#281](https://github.com/bounswe/bounswe2023group3/issues/281) | FE/Berk | 14.11.2023 | [#304](https://github.com/bounswe/bounswe2023group3/pull/304) | 2hr | 1hr |
+| Modify CSS and HTML files to prevent redundancy | [#282](https://github.com/bounswe/bounswe2023group3/issues/282) | Frontend Team | 14.11.2023 | --- | 1hr | --- |
+| Implement CI/CD | [#275](https://github.com/bounswe/bounswe2023group3/issues/275) | BE/Alp Tuna | 07.11.2023 | --- | 1hr | --- |
+| Complete create poll endpoint | [#293](https://github.com/bounswe/bounswe2023group3/issues/293) | BE/Alp Tuna | 13.11.2023 | --- | 2hr | --- |
+| Add many-to-many relations between users | [#284](https://github.com/bounswe/bounswe2023group3/issues/284) | BE/Batuhan İlhan | 12.11.2023 | --- | 2hr | --- |
+| Implement follow functionality | [#291](https://github.com/bounswe/bounswe2023group3/issues/291) | BE/Batuhan İlhan | 14.11.2023 | --- | 2hr | --- |
+| Add one-to-many relations between user and polls | [#287](https://github.com/bounswe/bounswe2023group3/issues/287) | BE/Batuhan Çetin | 12.11.2023 | --- | 2hr | --- |
+| Refactoring and fixing of poll entities | [#292](https://github.com/bounswe/bounswe2023group3/issues/292) | BE/Batuhan Çetin | 14.11.2023 | --- | 1.5hr | --- |
+| Improve Homepage| [#290](https://github.com/bounswe/bounswe2023group3/issues/290) | MT/Berke | 14.11.2023 | --- | 1.5hr | --- |
+| Create Search bar| [#289](https://github.com/bounswe/bounswe2023group3/issues/289) | MT/Berke | 14.11.2023 | --- | 1hr | --- |
+| Create Moderator Approvement Screen| [#288](https://github.com/bounswe/bounswe2023group3/issues/288) | MT/Baturhan | 14.11.2023 | --- | 1.5hr | --- |
+| Create Sidebar for Moderator| [#286](https://github.com/bounswe/bounswe2023group3/issues/286) | MT/Simar | 14.11.2023 | --- | 1.5hr | --- |
+| Create Moderator Homepage| [#285](https://github.com/bounswe/bounswe2023group3/issues/285) | MT/Simar | 14.11.2023 | --- | 1hr | --- |
+| Create Profile Pages for Mobile App| [#283](https://github.com/bounswe/bounswe2023group3/issues/283) | MT/Faruk | 14.11.2023 | --- | 2hr | --- |
+
+## Planned vs. Actual
+
+
+## Your plans for the next week
+| Description | Issue | Assignee | Due | Estimated Duration |
+| --- | --- | --- | --- | --- |
+| Implement Moderator Poll Review Page | --- | Frontend Team | 21.11.2023 | 2hr |
+
+
+## Participants
+- [Ali Üçer](https://github.com/bounswe/bounswe2023group3/wiki/About-Ali-%C3%9C%C3%A7er)
+- [Alp Tuna](https://github.com/bounswe/bounswe2023group3/wiki/About-Alp-Tuna) (Communicator)
+- [Batuhan Çetin](https://github.com/bounswe/bounswe2023group3/wiki/About-Batuhan-%C3%87etin)
+- [Beyza Akçınar](https://github.com/bounswe/bounswe2023group3/wiki/About-Beyza-Ak%C3%A7%C4%B1nar)
+- [Faruk Yıldırım](https://github.com/bounswe/bounswe2023group3/wiki/About-Faruk-Y%C4%B1ld%C4%B1r%C4%B1m)
+- [Hatice Serra Hakyemez](https://github.com/bounswe/bounswe2023group3/wiki/About-Hatice-Serra-Hakyemez)
+- [Muhammet Batuhan İlhan](https://github.com/bounswe/bounswe2023group3/wiki/About-Muhammet-Batuhan-%C4%B0lhan)
+- [Simar Achmet Kechagia](https://github.com/bounswe/bounswe2023group3/wiki/About-Simar-Achmet-Kechagia)
+- [Mustafa Berk Turgut](https://github.com/bounswe/bounswe2023group3/wiki/About-Berk-Turgut)
+- [Berke Çalışkan](https://github.com/bounswe/bounswe2023group3/wiki/About-Berke-Çalışkan)
+- [Taha Baturhan Akbulut](https://github.com/bounswe/bounswe2023group3/wiki/About-Taha-Baturhan-Akbulut)
