@@ -59,7 +59,7 @@ My adding many to many relationship task([#284](https://github.com/bounswe/bouns
 We have consistently maintained / are planning to implement these 3 UI/UX best practices
 - Using the same design palette with pastel colors across mobile & web
 - Using tags to navigate through polls
-- Hovering a tag to check its description
+- Hovering a badge to check its description
 
 We wish to have in our app these features but can't
 - Using an LLM as a moderator: it would shorten the approval of the poll requests but it is expensive
