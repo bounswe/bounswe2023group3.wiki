@@ -54,9 +54,16 @@ My adding many to many relationship task([#284](https://github.com/bounswe/bouns
 | Connecting Moderator approvement page to backend to approve polls | [#330](https://github.com/bounswe/bounswe2023group3/issues/330) | MT/Baturhan | 20.11.2023 | 1.5hr |
 | Connecting Moderator Home page to backend to fetch requests | [#331](https://github.com/bounswe/bounswe2023group3/issues/331) | MT/Simar | 20.11.2023 | 1.5hr |
 
+## UI/UX Decisions
 
+We have consistently maintained / are planning to implement these 3 UI/UX best practices
+- Using the same design palette with pastel colors across mobile & web
+- Using tags to navigate through polls
+- Hovering a tag to check its description
 
-
+We wish to have in our app these features but can't
+- Using an LLM as a moderator: it would shorten the approval of the poll requests but it is expensive
+- Smart poll suggestions: it would be nice for the users to auto-create polls based on popular upcoming events, but it requires continuous integration
 
 ## Risks
 
