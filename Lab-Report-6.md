@@ -15,12 +15,12 @@
 | Reviewing our work according to Milestone 1 feedback | [#280](https://github.com/bounswe/bounswe2023group3/issues/280) | Frontend Team | 14.11.2023 | --- | 1hr | --- |
 | Modify our code according to Prettier Format  | [#281](https://github.com/bounswe/bounswe2023group3/issues/281) | FE/Berk | 14.11.2023 | [#304](https://github.com/bounswe/bounswe2023group3/pull/304) | 2hr | 1hr |
 | Modify CSS and HTML files to prevent redundancy | [#282](https://github.com/bounswe/bounswe2023group3/issues/282) | Frontend Team | 14.11.2023 | --- | 1hr | --- |
-| Implement CI/CD | [#275](https://github.com/bounswe/bounswe2023group3/issues/275) | BE/Alp Tuna | 07.11.2023 | --- | 1hr | --- |
-| Complete create poll endpoint | [#293](https://github.com/bounswe/bounswe2023group3/issues/293) | BE/Alp Tuna | 13.11.2023 | --- | 2hr | --- |
-| Add many-to-many relations between users | [#284](https://github.com/bounswe/bounswe2023group3/issues/284) | BE/Batuhan İlhan | 12.11.2023 | --- | 2hr | --- |
-| Implement follow functionality | [#291](https://github.com/bounswe/bounswe2023group3/issues/291) | BE/Batuhan İlhan | 14.11.2023 | --- | 2hr | --- |
-| Add one-to-many relations between user and polls | [#287](https://github.com/bounswe/bounswe2023group3/issues/287) | BE/Batuhan Çetin | 12.11.2023 | --- | 2hr | --- |
-| Refactoring and fixing of poll entities | [#292](https://github.com/bounswe/bounswe2023group3/issues/292) | BE/Batuhan Çetin | 14.11.2023 | --- | 1.5hr | --- |
+| Implement CI/CD | [#275](https://github.com/bounswe/bounswe2023group3/issues/275) | BE/Alp Tuna | 07.11.2023 | [#295](https://github.com/bounswe/bounswe2023group3/pull/295) | 1hr | 2hr |
+| Complete create poll endpoint | [#293](https://github.com/bounswe/bounswe2023group3/issues/293) | BE/Alp Tuna | 13.11.2023 | [#301](https://github.com/bounswe/bounswe2023group3/pull/301) | 2hr | 2hr |
+| Add many-to-many relations between users | [#284](https://github.com/bounswe/bounswe2023group3/issues/284) | BE/Batuhan İlhan | 12.11.2023 | [#306](https://github.com/bounswe/bounswe2023group3/pull/306) | 2hr | 2hr |
+| Implement follow functionality | [#291](https://github.com/bounswe/bounswe2023group3/issues/291) | BE/Batuhan İlhan | 14.11.2023 | [#307](https://github.com/bounswe/bounswe2023group3/pull/307) | 2hr | 2hr |
+| Add one-to-many relations between user and polls | [#287](https://github.com/bounswe/bounswe2023group3/issues/287) | BE/Batuhan Çetin | 12.11.2023 | [#299](https://github.com/bounswe/bounswe2023group3/pull/299) | 2hr | 2hr |
+| Refactoring and fixing of poll entities | [#292](https://github.com/bounswe/bounswe2023group3/issues/292) | BE/Batuhan Çetin | 14.11.2023 | [#300](https://github.com/bounswe/bounswe2023group3/pull/300) | 1.5hr | 1.5hr |
 | Improve Homepage| [#290](https://github.com/bounswe/bounswe2023group3/issues/290) | MT/Berke | 14.11.2023 | --- | 1.5hr | --- |
 | Create Search bar| [#289](https://github.com/bounswe/bounswe2023group3/issues/289) | MT/Berke | 14.11.2023 | --- | 1hr | --- |
 | Create Moderator Approvement Screen| [#288](https://github.com/bounswe/bounswe2023group3/issues/288) | MT/Baturhan | 14.11.2023 | --- | 1.5hr | --- |
