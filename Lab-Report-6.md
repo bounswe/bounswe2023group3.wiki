@@ -36,14 +36,14 @@
 | --- | --- | --- | --- | --- |
 | Implement Moderator Poll Review Page | --- | Frontend Team | 21.11.2023 | 2hr |
 | Github Actions CI/CD bugfix | [#308](https://github.com/bounswe/bounswe2023group3/issues/308) | BE/Alp Tuna | 17.11.2023 | 2hr |
+| Swagger Classification and Response Schemas | [#317](https://github.com/bounswe/bounswe2023group3/issues/317) | BE/Alp Tuna | 20.11.2023 | 1.5hr |
+| Fetch Poll with Specific Query Endpoint | [#318](https://github.com/bounswe/bounswe2023group3/issues/318) | BE/Alp Tuna | 20.11.2023 | 2hr |
 | Moderator Entity Creation | [#310](https://github.com/bounswe/bounswe2023group3/issues/310) | BE/Batuhan İlhan | 17.11.2023 | 2hr |
-| Moderator Guard | [#311](https://github.com/bounswe/bounswe2023group3/issues/311) | BE/Batuhan Çetin | 20.11.2023 | 2hr |
-| Moderator Fetch Polls Endpoint | [#312](https://github.com/bounswe/bounswe2023group3/issues/312) | BE/Batuhan Çetin | 20.11.2023 | 1hr |
 | Moderator Approve and Decline Poll Endpoint | [#313](https://github.com/bounswe/bounswe2023group3/issues/313) | BE/Batuhan İlhan | 21.11.2023 | 2hr |
 | Follow Endpoint Authorization | [#315](https://github.com/bounswe/bounswe2023group3/issues/315) | BE/Batuhan İlhan | 21.11.2023 | 1hr |
 | Create Poll Endpoint Authorization | [#316](https://github.com/bounswe/bounswe2023group3/issues/316) | BE/Batuhan Çetin | 19.11.2023 | 1hr |
-| Swagger Classification and Response Schemas | [#317](https://github.com/bounswe/bounswe2023group3/issues/317) | BE/Alp Tuna | 20.11.2023 | 1.5hr |
-| Fetch Poll with Specific Query Endpoint | [#318](https://github.com/bounswe/bounswe2023group3/issues/318) | BE/Alp Tuna | 20.11.2023 | 2hr |
+| Moderator Guard | [#311](https://github.com/bounswe/bounswe2023group3/issues/311) | BE/Batuhan Çetin | 20.11.2023 | 2hr |
+| Moderator Fetch Polls Endpoint | [#312](https://github.com/bounswe/bounswe2023group3/issues/312) | BE/Batuhan Çetin | 20.11.2023 | 1hr |
 
 
 
