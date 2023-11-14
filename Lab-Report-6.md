@@ -35,6 +35,19 @@
 | Description | Issue | Assignee | Due | Estimated Duration |
 | --- | --- | --- | --- | --- |
 | Implement Moderator Poll Review Page | --- | Frontend Team | 21.11.2023 | 2hr |
+| Github Actions CI/CD bugfix | [#308](https://github.com/bounswe/bounswe2023group3/issues/308) | Backend Team | 17.11.2023 | 2hr |
+| Moderator Entity Creation | [#308](https://github.com/bounswe/bounswe2023group3/issues/308) | Backend Team | 17.11.2023 | 2hr |
+| Moderator Guard | [#308](https://github.com/bounswe/bounswe2023group3/issues/308) | Backend Team | 17.11.2023 | 2hr |
+| Moderator Fetch Polls Endpoint | [#308](https://github.com/bounswe/bounswe2023group3/issues/308) | Backend Team | 17.11.2023 | 2hr |
+| Moderator Approve and Decline Poll Endpoint | [#308](https://github.com/bounswe/bounswe2023group3/issues/308) | Backend Team | 17.11.2023 | 2hr |
+| Follow Endpoint Authorization | [#308](https://github.com/bounswe/bounswe2023group3/issues/308) | Backend Team | 17.11.2023 | 2hr |
+| Create Poll Endpoint Authorization | [#308](https://github.com/bounswe/bounswe2023group3/issues/308) | Backend Team | 17.11.2023 | 2hr |
+| Swagger Classification and Response Schemas | [#308](https://github.com/bounswe/bounswe2023group3/issues/308) | Backend Team | 17.11.2023 | 2hr |
+
+
+
+
+
 
 ## Risks
 
