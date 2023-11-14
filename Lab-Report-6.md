@@ -66,7 +66,7 @@ We wish to have in our app these features but can't
 - Smart poll suggestions: it would be nice for the users to auto-create polls based on popular upcoming events, but it requires continuous integration
 
 ## Risks
--For this week, there are different task focuses for different sub teams. This may lead to different development levels later on. But we will try to integrate our works next week and get on the same page before the next milestone.
+- For this week, there are different task focuses for different sub teams. This may lead to different development levels later on. But we will try to integrate our works next week and get on the same page before the next milestone.
 
 ## Participants
 - [Ali Üçer](https://github.com/bounswe/bounswe2023group3/wiki/About-Ali-%C3%9C%C3%A7er)
