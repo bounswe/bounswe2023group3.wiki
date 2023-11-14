@@ -21,12 +21,12 @@
 | Implement follow functionality | [#291](https://github.com/bounswe/bounswe2023group3/issues/291) | BE/Batuhan İlhan | 14.11.2023 | [#307](https://github.com/bounswe/bounswe2023group3/pull/307) | 2hr | 2hr |
 | Add one-to-many relations between user and polls | [#287](https://github.com/bounswe/bounswe2023group3/issues/287) | BE/Batuhan Çetin | 12.11.2023 | [#299](https://github.com/bounswe/bounswe2023group3/pull/299) | 2hr | 2hr |
 | Refactoring and fixing of poll entities | [#292](https://github.com/bounswe/bounswe2023group3/issues/292) | BE/Batuhan Çetin | 14.11.2023 | [#300](https://github.com/bounswe/bounswe2023group3/pull/300) | 1.5hr | 1.5hr |
-| Improve Homepage| [#290](https://github.com/bounswe/bounswe2023group3/issues/290) | MT/Berke | 14.11.2023 | --- | 1.5hr | 1.5hr |
-| Create Search bar| [#289](https://github.com/bounswe/bounswe2023group3/issues/289) | MT/Berke | 14.11.2023 | --- | 1hr | 1hr|
-| Create Moderator Approvement Screen| [#288](https://github.com/bounswe/bounswe2023group3/issues/288) | MT/Baturhan | 14.11.2023 | --- | 1.5hr | 2hr |
-| Create Sidebar for Moderator| [#286](https://github.com/bounswe/bounswe2023group3/issues/286) | MT/Simar | 14.11.2023 | --- | 1.5hr | 1.5hr |
-| Create Moderator Homepage| [#285](https://github.com/bounswe/bounswe2023group3/issues/285) | MT/Simar | 14.11.2023 | --- | 1hr | 1hr |
-| Create Profile Pages for Mobile App| [#283](https://github.com/bounswe/bounswe2023group3/issues/283) | MT/Faruk | 14.11.2023 | --- | 2hr | 2hr |
+| Improve Homepage| [#290](https://github.com/bounswe/bounswe2023group3/issues/290) | MT/Berke | 14.11.2023 | [#305](https://github.com/bounswe/bounswe2023group3/pull/305) | 1.5hr | 1.5hr |
+| Create Search bar| [#289](https://github.com/bounswe/bounswe2023group3/issues/289) | MT/Berke | 14.11.2023 | [#303](https://github.com/bounswe/bounswe2023group3/pull/303) | 1hr | 1hr|
+| Create Moderator Approvement Screen| [#288](https://github.com/bounswe/bounswe2023group3/issues/288) | MT/Baturhan | 14.11.2023 | [#314](https://github.com/bounswe/bounswe2023group3/pull/314) | 1.5hr | 2hr |
+| Create Sidebar for Moderator| [#286](https://github.com/bounswe/bounswe2023group3/issues/286) | MT/Simar | 14.11.2023 | [#320](https://github.com/bounswe/bounswe2023group3/pull/320) | 1.5hr | 1.5hr |
+| Create Moderator Homepage| [#285](https://github.com/bounswe/bounswe2023group3/issues/285) | MT/Simar | 14.11.2023 | [#309](https://github.com/bounswe/bounswe2023group3/pull/309) | 1hr | 1hr |
+| Create Profile Pages for Mobile App| [#283](https://github.com/bounswe/bounswe2023group3/issues/283) | MT/Faruk | 14.11.2023 | --- | 2hr | --- |
 
 ## Planned vs. Actual
 My adding many to many relationship task([#284](https://github.com/bounswe/bounswe2023group3/issues/284)) is done later than planned time but it is done before the lab.(Batuhan İlhan)
