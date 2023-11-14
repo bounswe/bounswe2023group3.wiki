@@ -9,7 +9,7 @@
 | Description | Issue | Assignee | Due | PR | Estimated Duration | Actual Duration |
 | --- | --- | --- | --- | --- | --- | --- |
 | Implement Poll Component | [#276](https://github.com/bounswe/bounswe2023group3/issues/276) | FE/Serra | 11.11.2023 | [#297](https://github.com/bounswe/bounswe2023group3/pull/297) | 2hr | 2.5hr |
-| Implement Poll View | [#277](https://github.com/bounswe/bounswe2023group3/issues/277) | FE/Beyza | 14.11.2023 | [#277](https://github.com/bounswe/bounswe2023group3/issues/277)  | 2.5hr | 2hr |
+| Implement Poll View | [#277](https://github.com/bounswe/bounswe2023group3/issues/277) | FE/Beyza | 14.11.2023 | [#277](https://github.com/bounswe/bounswe2023group3/issues/277), [#332](https://github.com/bounswe/bounswe2023group3/pull/332)  | 2.5hr | 2hr |
 | Implement Other's Profile View  | [#278](https://github.com/bounswe/bounswe2023group3/issues/278) | FE/Serra, FE/Ali | 14.11.2023 | [#278](https://github.com/bounswe/bounswe2023group3/issues/278) | 1hr | 1hr |
 | Implement Detailed Tag Page | [#279](https://github.com/bounswe/bounswe2023group3/issues/279) | FE/Ali | 14.11.2023 | [#279](https://github.com/bounswe/bounswe2023group3/issues/279) | 2hr | 2hr |
 | Reviewing our work according to Milestone 1 feedback | [#280](https://github.com/bounswe/bounswe2023group3/issues/280) | Frontend Team | 14.11.2023 | [#280](https://github.com/bounswe/bounswe2023group3/issues/280) | 1hr | 2hr |
