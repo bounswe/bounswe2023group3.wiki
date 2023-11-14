@@ -34,10 +34,11 @@ My adding many to many relationship task([#284](https://github.com/bounswe/bouns
 ## Your plans for the next week
 | Description | Issue | Assignee | Due | Estimated Duration |
 | --- | --- | --- | --- | --- |
-| Implement Moderator Pending Poll Requests Page | --- | FE/Beyza | 21.11.2023 | 2hr |
-| Implement Moderator Poll Review Page | --- | FE/Berk | 21.11.2023 | 2hr |
-| Implement Poll Lists According to Filter | --- | FE/Ali | 21.11.2023 | 2hr |
-| Implement Data Connections | --- | FE/Serra | 21.11.2023 | 2hr |
+| Implement Moderator Pending Poll Requests Page | [#321](https://github.com/bounswe/bounswe2023group3/issues/321) | FE/Beyza | 21.11.2023 | 2hr |
+| Implement Moderator Poll Review Page | [#322](https://github.com/bounswe/bounswe2023group3/issues/322) | FE/Ali | 21.11.2023 | 2hr |
+| Implement Poll Lists View | [#324](https://github.com/bounswe/bounswe2023group3/issues/324) | FE/Serra | 21.11.2023 | 2hr |
+| Implement Data Connections | [#325](https://github.com/bounswe/bounswe2023group3/issues/325) | FE/Berk | 21.11.2023 | 2hr |
+| Ensure Reset Password and Logout Mechanism | [#327](https://github.com/bounswe/bounswe2023group3/issues/327) | FE/Berk, FE/Beyza | 21.11.2023 | 2hr |
 | Github Actions CI/CD bugfix | [#308](https://github.com/bounswe/bounswe2023group3/issues/308) | BE/Alp Tuna | 17.11.2023 | 2hr |
 | Swagger Classification and Response Schemas | [#317](https://github.com/bounswe/bounswe2023group3/issues/317) | BE/Alp Tuna | 20.11.2023 | 1.5hr |
 | Fetch Poll with Specific Query Endpoint | [#318](https://github.com/bounswe/bounswe2023group3/issues/318) | BE/Alp Tuna | 20.11.2023 | 2hr |
