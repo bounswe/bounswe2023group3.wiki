@@ -48,7 +48,11 @@ My adding many to many relationship task([#284](https://github.com/bounswe/bouns
 | Create Poll Endpoint Authorization | [#316](https://github.com/bounswe/bounswe2023group3/issues/316) | BE/Batuhan Çetin | 19.11.2023 | 1hr |
 | Moderator Guard | [#311](https://github.com/bounswe/bounswe2023group3/issues/311) | BE/Batuhan Çetin | 20.11.2023 | 2hr |
 | Moderator Fetch Polls Endpoint | [#312](https://github.com/bounswe/bounswe2023group3/issues/312) | BE/Batuhan Çetin | 20.11.2023 | 1hr |
-
+| Connecting Home page to backend to fetch polls | [#326](https://github.com/bounswe/bounswe2023group3/issues/326) | MT/Berke | 20.11.2023 | 1.5hr |
+| Connecting Profile page to backend to fetch polls | [#328](https://github.com/bounswe/bounswe2023group3/issues/328) | MT/Faruk | 20.11.2023 | 1.5hr |
+| Connecting Poll Creation page to backend to fetch polls | [#329](https://github.com/bounswe/bounswe2023group3/issues/329) | MT/Faruk | 20.11.2023 | 1.5hr |
+| Connecting Moderator approvement page to backend to approve polls | [#330](https://github.com/bounswe/bounswe2023group3/issues/330) | MT/Baturhan | 20.11.2023 | 1.5hr |
+| Connecting Moderator Home page to backend to fetch requests | [#331](https://github.com/bounswe/bounswe2023group3/issues/331) | MT/Simar | 20.11.2023 | 1.5hr |
 
 
 
