@@ -9,12 +9,12 @@
 | Description | Issue | Assignee | Due | PR | Estimated Duration | Actual Duration |
 | --- | --- | --- | --- | --- | --- | --- |
 | Implement Poll Component | [#276](https://github.com/bounswe/bounswe2023group3/issues/276) | FE/Serra | 11.11.2023 | [#297](https://github.com/bounswe/bounswe2023group3/pull/297) | 2hr | 2.5hr |
-| Implement Poll View | [#277](https://github.com/bounswe/bounswe2023group3/issues/277) | FE/Beyza | 14.11.2023 | --- | 2.5hr | --- |
-| Implement Other's Profile View  | [#278](https://github.com/bounswe/bounswe2023group3/issues/278) | FE/Serra, FE/Ali | 14.11.2023 | --- | 1hr | --- |
-| Implement Detailed Tag Page | [#279](https://github.com/bounswe/bounswe2023group3/issues/279) | FE/Ali | 14.11.2023 | --- | 2hr | --- |
-| Reviewing our work according to Milestone 1 feedback | [#280](https://github.com/bounswe/bounswe2023group3/issues/280) | Frontend Team | 14.11.2023 | --- | 1hr | --- |
+| Implement Poll View | [#277](https://github.com/bounswe/bounswe2023group3/issues/277) | FE/Beyza | 14.11.2023 | [#277](https://github.com/bounswe/bounswe2023group3/issues/277)  | 2.5hr | 2hr |
+| Implement Other's Profile View  | [#278](https://github.com/bounswe/bounswe2023group3/issues/278) | FE/Serra, FE/Ali | 14.11.2023 | [#278](https://github.com/bounswe/bounswe2023group3/issues/278) | 1hr | 1hr |
+| Implement Detailed Tag Page | [#279](https://github.com/bounswe/bounswe2023group3/issues/279) | FE/Ali | 14.11.2023 | [#279](https://github.com/bounswe/bounswe2023group3/issues/279) | 2hr | 2hr |
+| Reviewing our work according to Milestone 1 feedback | [#280](https://github.com/bounswe/bounswe2023group3/issues/280) | Frontend Team | 14.11.2023 | [#280](https://github.com/bounswe/bounswe2023group3/issues/280) | 1hr | 2hr |
 | Modify our code according to Prettier Format  | [#281](https://github.com/bounswe/bounswe2023group3/issues/281) | FE/Berk | 14.11.2023 | [#304](https://github.com/bounswe/bounswe2023group3/pull/304) | 2hr | 1hr |
-| Modify CSS and HTML files to prevent redundancy | [#282](https://github.com/bounswe/bounswe2023group3/issues/282) | Frontend Team | 14.11.2023 | --- | 1hr | --- |
+| Modify CSS and HTML files to prevent redundancy | [#282](https://github.com/bounswe/bounswe2023group3/issues/282) | Frontend Team | 14.11.2023 | [#282](https://github.com/bounswe/bounswe2023group3/issues/282) | 1hr | 1hr |
 | Implement CI/CD | [#275](https://github.com/bounswe/bounswe2023group3/issues/275) | BE/Alp Tuna | 07.11.2023 | [#295](https://github.com/bounswe/bounswe2023group3/pull/295) | 1hr | 2hr |
 | Complete create poll endpoint | [#293](https://github.com/bounswe/bounswe2023group3/issues/293) | BE/Alp Tuna | 13.11.2023 | [#301](https://github.com/bounswe/bounswe2023group3/pull/301) | 2hr | 2hr |
 | Add many-to-many relations between users | [#284](https://github.com/bounswe/bounswe2023group3/issues/284) | BE/Batuhan İlhan | 12.11.2023 | [#306](https://github.com/bounswe/bounswe2023group3/pull/306) | 2hr | 1.5hr |
@@ -34,7 +34,10 @@ My adding many to many relationship task([#284](https://github.com/bounswe/bouns
 ## Your plans for the next week
 | Description | Issue | Assignee | Due | Estimated Duration |
 | --- | --- | --- | --- | --- |
-| Implement Moderator Poll Review Page | --- | Frontend Team | 21.11.2023 | 2hr |
+| Implement Moderator Pending Poll Requests Page | --- | FE/Beyza | 21.11.2023 | 2hr |
+| Implement Moderator Poll Review Page | --- | FE/Berk | 21.11.2023 | 2hr |
+| Implement Poll Lists According to Filter | --- | FE/Ali | 21.11.2023 | 2hr |
+| Implement Data Connections | --- | FE/Serra | 21.11.2023 | 2hr |
 | Github Actions CI/CD bugfix | [#308](https://github.com/bounswe/bounswe2023group3/issues/308) | BE/Alp Tuna | 17.11.2023 | 2hr |
 | Swagger Classification and Response Schemas | [#317](https://github.com/bounswe/bounswe2023group3/issues/317) | BE/Alp Tuna | 20.11.2023 | 1.5hr |
 | Fetch Poll with Specific Query Endpoint | [#318](https://github.com/bounswe/bounswe2023group3/issues/318) | BE/Alp Tuna | 20.11.2023 | 2hr |
