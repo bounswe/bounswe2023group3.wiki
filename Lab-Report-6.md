@@ -3,7 +3,7 @@
 **Date:** 14.11.2023
 
 ## Progress Summary
-**This week**, we created poll entities, implemented poll views and reviewed our work according to milestone 1 feedbacks. **Looking ahead to the next week**, we will strengthen our poll implementations and add the moderator to our app to make it feel more alive.
+**This week**, we created poll entities, implemented poll views and reviewed our work according to milestone 1 feedbacks. Frontend team focused on poll implementation and improved their UI, backend team implemented user and poll relations, and mobile team started moderator components. Overall, the whole team is preparing for the next milestone while integrating the work done by different sub teams. **Looking ahead to the next week**, we will strengthen our poll implementations and add the moderator to our app to make it feel more alive.
 
 ## What was planned for the week? How did it go?
 | Description | Issue | Assignee | Due | PR | Estimated Duration | Actual Duration |
@@ -66,6 +66,7 @@ We wish to have in our app these features but can't
 - Smart poll suggestions: it would be nice for the users to auto-create polls based on popular upcoming events, but it requires continuous integration
 
 ## Risks
+-For this week, there are different task focuses for different sub teams. This may lead to different development levels later on. But we will try to integrate our works next week and get on the same page before the next milestone.
 
 ## Participants
 - [Ali Üçer](https://github.com/bounswe/bounswe2023group3/wiki/About-Ali-%C3%9C%C3%A7er)
