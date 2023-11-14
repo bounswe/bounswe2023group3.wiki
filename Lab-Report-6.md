@@ -29,7 +29,7 @@
 | Create Profile Pages for Mobile App| [#283](https://github.com/bounswe/bounswe2023group3/issues/283) | MT/Faruk | 14.11.2023 | --- | 2hr | 2hr |
 
 ## Planned vs. Actual
-
+My adding many to many relationship task([#284](https://github.com/bounswe/bounswe2023group3/issues/284)) is done later than planned time but it is done before the lab.(Batuhan İlhan)
 
 ## Your plans for the next week
 | Description | Issue | Assignee | Due | Estimated Duration |
