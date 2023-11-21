@@ -36,6 +36,9 @@
 | Description | Issue | Assignee | Due | Estimated Duration |
 | --- | --- | --- | --- | --- |
 | Implement Poll Lists According to Filter | --- | FE/Serra | 26.11.2023 | 1.5hr |
+| Implement Poll Lists According to Filter | --- | FE/Serra | 26.11.2023 | 1.5hr |
+| Implement Poll Lists According to Filter | --- | FE/Serra | 26.11.2023 | 1.5hr |
+| Implement Poll Lists According to Filter | --- | FE/Serra | 26.11.2023 | 1.5hr |
 
 ## Risks
 
