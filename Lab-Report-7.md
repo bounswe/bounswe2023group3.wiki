@@ -1,0 +1,53 @@
+# Project Development Weekly Progress Report 7
+**Team Name:** Group 3 - Prediction Poll  
+**Date:** 21.11.2023
+
+## Progress Summary
+**This week**,  **Looking ahead to the next week**, 
+
+## What was planned for the week? How did it go?
+| Description | Issue | Assignee | Due | PR | Estimated Duration | Actual Duration |
+| --- | --- | --- | --- | --- | --- | --- |
+| Implement Moderator Pending Poll Requests Page | [#321](https://github.com/bounswe/bounswe2023group3/issues/321) | FE/Beyza | 21.11.2023 | --- | 2hr | --- |
+| Implement Moderator Poll Review Page | [#322](https://github.com/bounswe/bounswe2023group3/issues/322) | FE/Ali | 21.11.2023 | --- | 2hr | --- |
+| Implement Poll Lists View | [#324](https://github.com/bounswe/bounswe2023group3/issues/324) | FE/Serra | 21.11.2023 | --- | 2hr | --- |
+| Implement Data Connections | [#325](https://github.com/bounswe/bounswe2023group3/issues/325) | FE/Berk | 21.11.2023 | --- | 2hr | --- |
+| Ensure Reset Password and Logout Mechanism | [#327](https://github.com/bounswe/bounswe2023group3/issues/327) | FE/Berk, FE/Beyza | 21.11.2023 | --- | 2hr | --- |
+| Github Actions CI/CD bugfix | [#308](https://github.com/bounswe/bounswe2023group3/issues/308) | BE/Alp Tuna | 17.11.2023 | --- | 2hr | --- |
+| Swagger Classification and Response Schemas | [#317](https://github.com/bounswe/bounswe2023group3/issues/317) | BE/Alp Tuna | 20.11.2023 | --- | 1.5hr | --- |
+| Fetch Poll with Specific Query Endpoint | [#318](https://github.com/bounswe/bounswe2023group3/issues/318) | BE/Alp Tuna | 20.11.2023 | --- | 2hr | --- |
+| Moderator Entity Creation | [#310](https://github.com/bounswe/bounswe2023group3/issues/310) | BE/Batuhan İlhan | 17.11.2023 | --- | 2hr | --- |
+| Moderator Approve and Decline Poll Endpoint | [#313](https://github.com/bounswe/bounswe2023group3/issues/313) | BE/Batuhan İlhan | 21.11.2023 | --- | 2hr | --- |
+| Follow Endpoint Authorization | [#315](https://github.com/bounswe/bounswe2023group3/issues/315) | BE/Batuhan İlhan | 21.11.2023 | --- | 1hr | --- |
+| Create Poll Endpoint Authorization | [#316](https://github.com/bounswe/bounswe2023group3/issues/316) | BE/Batuhan Çetin | 19.11.2023 | --- | 1hr | --- |
+| Moderator Guard | [#311](https://github.com/bounswe/bounswe2023group3/issues/311) | BE/Batuhan Çetin | 20.11.2023 | --- | 2hr | --- |
+| Moderator Fetch Polls Endpoint | [#312](https://github.com/bounswe/bounswe2023group3/issues/312) | BE/Batuhan Çetin | 20.11.2023 | --- | 1hr | --- |
+| Connecting Home page to backend to fetch polls | [#326](https://github.com/bounswe/bounswe2023group3/issues/326) | MT/Berke | 20.11.2023 | --- | 1.5hr | --- |
+| Connecting Profile page to backend to fetch polls | [#328](https://github.com/bounswe/bounswe2023group3/issues/328) | MT/Faruk | 20.11.2023 | --- | 1.5hr | --- |
+| Connecting Poll Creation page to backend to fetch polls | [#329](https://github.com/bounswe/bounswe2023group3/issues/329) | MT/Faruk | 20.11.2023 | --- | 1.5hr | --- |
+| Connecting Moderator approvement page to backend to approve polls | [#330](https://github.com/bounswe/bounswe2023group3/issues/330) | MT/Baturhan | 20.11.2023 | --- | 1.5hr | --- |
+| Connecting Moderator Home page to backend to fetch requests | [#331](https://github.com/bounswe/bounswe2023group3/issues/331) | MT/Simar | 20.11.2023 | --- | 1.5hr | --- |
+
+
+## Planned vs. Actual
+
+
+## Your plans for the next week
+| Description | Issue | Assignee | Due | Estimated Duration |
+| --- | --- | --- | --- | --- |
+
+## Risks
+
+
+## Participants
+- [Ali Üçer](https://github.com/bounswe/bounswe2023group3/wiki/About-Ali-%C3%9C%C3%A7er)
+- [Alp Tuna](https://github.com/bounswe/bounswe2023group3/wiki/About-Alp-Tuna) (Communicator)
+- [Batuhan Çetin](https://github.com/bounswe/bounswe2023group3/wiki/About-Batuhan-%C3%87etin)
+- [Beyza Akçınar](https://github.com/bounswe/bounswe2023group3/wiki/About-Beyza-Ak%C3%A7%C4%B1nar)
+- [Faruk Yıldırım](https://github.com/bounswe/bounswe2023group3/wiki/About-Faruk-Y%C4%B1ld%C4%B1r%C4%B1m)
+- [Hatice Serra Hakyemez](https://github.com/bounswe/bounswe2023group3/wiki/About-Hatice-Serra-Hakyemez)
+- [Muhammet Batuhan İlhan](https://github.com/bounswe/bounswe2023group3/wiki/About-Muhammet-Batuhan-%C4%B0lhan)
+- [Simar Achmet Kechagia](https://github.com/bounswe/bounswe2023group3/wiki/About-Simar-Achmet-Kechagia)
+- [Mustafa Berk Turgut](https://github.com/bounswe/bounswe2023group3/wiki/About-Berk-Turgut)
+- [Berke Çalışkan](https://github.com/bounswe/bounswe2023group3/wiki/About-Berke-Çalışkan)
+- [Taha Baturhan Akbulut](https://github.com/bounswe/bounswe2023group3/wiki/About-Taha-Baturhan-Akbulut)
