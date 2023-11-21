@@ -36,9 +36,11 @@
 | Description | Issue | Assignee | Due | Estimated Duration |
 | --- | --- | --- | --- | --- |
 | Implement Poll Lists According to Filter | --- | FE/Serra | 26.11.2023 | 1.5hr |
-| Implement Poll Lists According to Filter | --- | FE/Serra | 26.11.2023 | 1.5hr |
-| Implement Poll Lists According to Filter | --- | FE/Serra | 26.11.2023 | 1.5hr |
-| Implement Poll Lists According to Filter | --- | FE/Serra | 26.11.2023 | 1.5hr |
+| Implement Detailed Tag Page | --- | FE/Serra | 26.11.2023 | 1.5hr |
+| Deploy Frontend | --- | FE/Serra, FE/Beyza, BE/Batuhan | 26.11.2023 | 1.5hr |
+| Add Logo | --- | FE/Beyza | 26.11.2023 | 1.5hr |
+| Implement Interact with Poll and Follow Mechanisms | --- | FE/Berk | 26.11.2023 | 1.5hr |
+| Implement Moderator Data Connections | --- | FE/Beyza | 26.11.2023 | 1.5hr |
 
 ## Risks
 
