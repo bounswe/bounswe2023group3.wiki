@@ -49,7 +49,6 @@
 | Moderator Login | [#364](https://github.com/bounswe/bounswe2023group3/issues/364) | BE/Batuhan Çetin | 24.11.2023 | 1hr |
 | Settle Poll | [#366](https://github.com/bounswe/bounswe2023group3/issues/366) | BE/Batuhan Çetin | 27.11.2023 | 2.5hr |
 | Refactor codebase and fix all bugs on endpoints | [#367](https://github.com/bounswe/bounswe2023group3/issues/367) | BE/Batuhan Çetin | 27.11.2023 | 2.5hr |
-| Add poll id to get option | [#368](https://github.com/bounswe/bounswe2023group3/issues/368) | BE/Batuhan Çetin | 24.11.2023 | 1hr |
 | Poll Unit Tests | --- | BE/Alp Tuna | 27.11.2023 | 3hr |
 | User Unit Tests | --- | BE/Alp Tuna | 27.11.2023 | 1.5hr |
 | Moderator Unit Tests | --- | BE/Alp Tuna | 27.11.2023 | 1.5hr |
