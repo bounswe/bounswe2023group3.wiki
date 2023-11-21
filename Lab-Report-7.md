@@ -49,6 +49,8 @@ Faruk Yıldırım: I wasn't able to complete my [task](https://github.com/bounsw
 | Moderator Login | [#364](https://github.com/bounswe/bounswe2023group3/issues/364) | BE/Batuhan Çetin | 24.11.2023 | 1hr |
 | Settle Poll | [#366](https://github.com/bounswe/bounswe2023group3/issues/366) | BE/Batuhan Çetin | 27.11.2023 | 2.5hr |
 | Refactor codebase and fix all bugs on endpoints | [#367](https://github.com/bounswe/bounswe2023group3/issues/367) | BE/Batuhan Çetin | 27.11.2023 | 2.5hr |
+| Get User by Username Endpoint | [#380](https://github.com/bounswe/bounswe2023group3/issues/380) | BE/Batuhan Çetin | 24.11.2023 | 0.5hr |
+
 | Poll Unit Tests | --- | BE/Alp Tuna | 27.11.2023 | 3hr |
 | User Unit Tests | --- | BE/Alp Tuna | 27.11.2023 | 1.5hr |
 | Moderator Unit Tests | --- | BE/Alp Tuna | 27.11.2023 | 1.5hr |
