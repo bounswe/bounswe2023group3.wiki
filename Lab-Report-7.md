@@ -41,6 +41,18 @@
 | Add Logo | --- | FE/Beyza | 26.11.2023 | 1.5hr |
 | Implement Interact with Poll and Follow Mechanisms | --- | FE/Berk | 26.11.2023 | 1.5hr |
 | Implement Moderator Data Connections | --- | FE/Beyza | 26.11.2023 | 1.5hr |
+| Like Functionality | --- | BE/Batuhan İlhan | 27.11.2023 | 2hr |
+| Comment Functionality | --- | BE/Batuhan İlhan | 27.11.2023 | 2hr |
+| Add env file | --- | BE/Batuhan İlhan | 26.11.2023 | 1hr |
+| Fixing of approve status | --- | BE/Batuhan İlhan | 26.11.2023 | 1hr |
+| Badge Entity | --- | BE/Batuhan Çetin | 25.11.2023 | 1hr |
+| Moderator Login | --- | BE/Batuhan Çetin | 24.11.2023 | 1hr |
+| Settle Poll | --- | BE/Batuhan Çetin | 27.11.2023 | 1.5hr |
+| Refactor codebase and fix all bugs on endpoints | --- | BE/Batuhan Çetin | 27.11.2023 | 2.5hr |
+| Poll Unit Tests | --- | BE/Alp Tuna | 27.11.2023 | 3hr |
+| User Unit Tests | --- | BE/Alp Tuna | 27.11.2023 | 1.5hr |
+| Moderator Unit Tests | --- | BE/Alp Tuna | 27.11.2023 | 1.5hr |
+| Extending Filtering of Poll | --- | BE/Alp Tuna | 26.11.2023 | 2hr |
 
 ## Risks
 
