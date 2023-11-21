@@ -3,14 +3,14 @@
 **Date:** 21.11.2023
 
 ## Progress Summary
-**This week**,  **Looking ahead to the next week**, 
+**This week**, we solidified our poll endpoints and implemented moderator related endpoints. We created moderator pages and components, improved our data connections to the backend and made poll lists. **Looking ahead to the next week**, we will be getting ready for the milestone and our second presentation. We will complete some modifications to our app to present a good product on this milestone.
 
 ## What was planned for the week? How did it go?
 | Description | Issue | Assignee | Due | PR | Estimated Duration | Actual Duration |
 | --- | --- | --- | --- | --- | --- | --- |
-| Implement Moderator Pending Poll Requests Page | [#321](https://github.com/bounswe/bounswe2023group3/issues/321) | FE/Beyza | 21.11.2023 | --- | 2hr | --- |
+| Implement Moderator Pending Poll Requests Page | [#321](https://github.com/bounswe/bounswe2023group3/issues/321) | FE/Beyza | 21.11.2023 | --- | 2hr | 1.5hr |
 | Implement Moderator Poll Review Page | [#322](https://github.com/bounswe/bounswe2023group3/issues/322) | FE/Ali | 21.11.2023 | --- | 2hr | --- |
-| Implement Poll Lists View | [#324](https://github.com/bounswe/bounswe2023group3/issues/324) | FE/Serra | 21.11.2023 | --- | 2hr | --- |
+| Implement Poll Lists View | [#324](https://github.com/bounswe/bounswe2023group3/issues/324) | FE/Serra | 21.11.2023 | [#342](https://github.com/bounswe/bounswe2023group3/pull/342) | 2hr | 2.5hr |
 | Implement Data Connections | [#325](https://github.com/bounswe/bounswe2023group3/issues/325) | FE/Berk | 21.11.2023 | --- | 2hr | --- |
 | Ensure Reset Password and Logout Mechanism | [#327](https://github.com/bounswe/bounswe2023group3/issues/327) | FE/Berk, FE/Beyza | 21.11.2023 | --- | 2hr | --- |
 | Github Actions CI/CD bugfix | [#308](https://github.com/bounswe/bounswe2023group3/issues/308) | BE/Alp Tuna | 17.11.2023 | --- | 2hr | --- |
@@ -34,7 +34,8 @@
 
 ## Your plans for the next week
 | Description | Issue | Assignee | Due | Estimated Duration |
-| --- | --- | --- | --- | --- |
+| --- | --- | --- | --- | --- |i
+| Implement Poll Lists According to Filter | --- | FE/Serra | 26.11.2023 | 1.5hr |
 
 ## Risks
 
