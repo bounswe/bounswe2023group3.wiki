@@ -24,13 +24,13 @@
 | Moderator Fetch Polls Endpoint | [#312](https://github.com/bounswe/bounswe2023group3/issues/312) | BE/Batuhan Çetin | 20.11.2023 | [#348](https://github.com/bounswe/bounswe2023group3/pull/348) | 1hr | 1hr |
 | Connecting Home page to backend to fetch polls | [#326](https://github.com/bounswe/bounswe2023group3/issues/326) | MT/Berke | 20.11.2023 | --- | 1.5hr | --- |
 | Connecting Profile page to backend to fetch polls | [#328](https://github.com/bounswe/bounswe2023group3/issues/328) | MT/Faruk | 20.11.2023 | --- | 1.5hr | --- |
-| Connecting Poll Creation page to backend to fetch polls | [#329](https://github.com/bounswe/bounswe2023group3/issues/329) | MT/Faruk | 20.11.2023 | --- | 1.5hr | --- |
+| Connecting Poll Creation page to backend to fetch polls | [#329](https://github.com/bounswe/bounswe2023group3/issues/329) | MT/Faruk | 20.11.2023 | [#365](https://github.com/bounswe/bounswe2023group3/pull/365) | 1.5hr | 1.5hr |
 | Connecting Moderator approvement page to backend to approve polls | [#330](https://github.com/bounswe/bounswe2023group3/issues/330) | MT/Baturhan | 20.11.2023 | [#358](https://github.com/bounswe/bounswe2023group3/pull/358) | 1.5hr | 1.5hr |
 | Connecting Moderator Home page to backend to fetch requests | [#331](https://github.com/bounswe/bounswe2023group3/issues/331) | MT/Simar | 20.11.2023 | [#361](https://github.com/bounswe/bounswe2023group3/pull/361) | 1.5hr | 1.5hr |
 
 
 ## Planned vs. Actual
-
+Faruk Yıldırım: I wasn't able to complete my [task](https://github.com/bounswe/bounswe2023group3/issues/283) last week. I [completed](https://github.com/bounswe/bounswe2023group3/pull/359) it this week. ~Faruk Yıldırım.
 
 ## Your plans for the next week
 | Description | Issue | Assignee | Due | Estimated Duration |
