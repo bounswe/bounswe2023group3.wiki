@@ -25,8 +25,8 @@
 | Connecting Home page to backend to fetch polls | [#326](https://github.com/bounswe/bounswe2023group3/issues/326) | MT/Berke | 20.11.2023 | --- | 1.5hr | --- |
 | Connecting Profile page to backend to fetch polls | [#328](https://github.com/bounswe/bounswe2023group3/issues/328) | MT/Faruk | 20.11.2023 | --- | 1.5hr | --- |
 | Connecting Poll Creation page to backend to fetch polls | [#329](https://github.com/bounswe/bounswe2023group3/issues/329) | MT/Faruk | 20.11.2023 | --- | 1.5hr | --- |
-| Connecting Moderator approvement page to backend to approve polls | [#330](https://github.com/bounswe/bounswe2023group3/issues/330) | MT/Baturhan | 20.11.2023 | --- | 1.5hr | --- |
-| Connecting Moderator Home page to backend to fetch requests | [#331](https://github.com/bounswe/bounswe2023group3/issues/331) | MT/Simar | 20.11.2023 | --- | 1.5hr | --- |
+| Connecting Moderator approvement page to backend to approve polls | [#330](https://github.com/bounswe/bounswe2023group3/issues/330) | MT/Baturhan | 20.11.2023 | [#358](https://github.com/bounswe/bounswe2023group3/pull/358) | 1.5hr | 1.5hr |
+| Connecting Moderator Home page to backend to fetch requests | [#331](https://github.com/bounswe/bounswe2023group3/issues/331) | MT/Simar | 20.11.2023 | [#361](https://github.com/bounswe/bounswe2023group3/pull/361) | 1.5hr | 1.5hr |
 
 
 ## Planned vs. Actual
@@ -53,6 +53,11 @@
 | User Unit Tests | --- | BE/Alp Tuna | 27.11.2023 | 1.5hr |
 | Moderator Unit Tests | --- | BE/Alp Tuna | 27.11.2023 | 1.5hr |
 | Extending Filtering of Poll | --- | BE/Alp Tuna | 26.11.2023 | 2hr |
+| Create Request Page for Settling Polls | [#373](https://github.com/bounswe/bounswe2023group3/issues/373) | MT/Baturhan | 27.11.2023 | 3hr |
+| Moderator Login Page | [#372](https://github.com/bounswe/bounswe2023group3/issues/372) | MT/Baturhan | 27.11.2023 | 2hr |
+| Connecting Necessary Endpoints of the Profile Page | [#371](https://github.com/bounswe/bounswe2023group3/issues/371) | MT/Faruk | 27.11.2023 | 2hr |
+| Connecting Necessary Endpoints of the Moderator Home Screen | [#370](https://github.com/bounswe/bounswe2023group3/issues/370) | MT/Simar | 27.11.2023 | 2hr |
+| Connecting Necessary Endpoints of the Home Screen | [#369](https://github.com/bounswe/bounswe2023group3/issues/369) | MT/Berke | 27.11.2023 | 2hr |
 
 ## Risks
 
