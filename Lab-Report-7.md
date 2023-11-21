@@ -34,7 +34,7 @@
 
 ## Your plans for the next week
 | Description | Issue | Assignee | Due | Estimated Duration |
-| --- | --- | --- | --- | --- |i
+| --- | --- | --- | --- | --- |
 | Implement Poll Lists According to Filter | --- | FE/Serra | 26.11.2023 | 1.5hr |
 
 ## Risks
