@@ -30,17 +30,17 @@
 
 
 ## Planned vs. Actual
-Faruk Yıldırım: I wasn't able to complete my [task](https://github.com/bounswe/bounswe2023group3/issues/283) last week. I [completed](https://github.com/bounswe/bounswe2023group3/pull/359) it this week. ~Faruk Yıldırım.
+Faruk Yıldırım: I wasn't able to complete my [task](https://github.com/bounswe/bounswe2023group3/issues/283) last week. I [completed](https://github.com/bounswe/bounswe2023group3/pull/359) it this week.
 
 ## Your plans for the next week
 | Description | Issue | Assignee | Due | Estimated Duration |
 | --- | --- | --- | --- | --- |
-| Implement Poll Lists According to Filter | --- | FE/Serra | 26.11.2023 | 1.5hr |
-| Implement Detailed Tag Page | --- | FE/Serra | 26.11.2023 | 1.5hr |
-| Deploy Frontend | --- | FE/Serra, FE/Beyza, BE/Batuhan | 26.11.2023 | 1.5hr |
-| Add Logo | --- | FE/Beyza | 26.11.2023 | 1.5hr |
+| Implement Poll Lists According to Filter | [#375](https://github.com/bounswe/bounswe2023group3/issues/375) | FE/Serra | 26.11.2023 | 1.5hr |
+| Implement Detailed Tag Page | [#279](https://github.com/bounswe/bounswe2023group3/issues/279) | FE/Serra | 26.11.2023 | 1.5hr |
+| Deploy Frontend | [#376](https://github.com/bounswe/bounswe2023group3/issues/376) | FE/Serra, FE/Beyza, BE/Batuhan | 26.11.2023 | 1.5hr |
+| Add Logo | [#374](https://github.com/bounswe/bounswe2023group3/issues/374)| FE/Beyza | 26.11.2023 | 1.5hr |
 | Implement Interact with Poll and Follow Mechanisms | --- | FE/Berk | 26.11.2023 | 1.5hr |
-| Implement Moderator Data Connections | --- | FE/Beyza | 26.11.2023 | 1.5hr |
+| Implement Moderator Data Connections | [#377](https://github.com/bounswe/bounswe2023group3/issues/377) | FE/Beyza | 26.11.2023 | 1.5hr |
 | Like Functionality | --- | BE/Batuhan İlhan | 27.11.2023 | 2hr |
 | Comment Functionality | --- | BE/Batuhan İlhan | 27.11.2023 | 2hr |
 | Add .env file | --- | BE/Batuhan İlhan | 26.11.2023 | 1hr |
