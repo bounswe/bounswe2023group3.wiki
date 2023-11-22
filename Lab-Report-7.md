@@ -39,7 +39,7 @@ Faruk Yıldırım: I wasn't able to complete my [task](https://github.com/bounsw
 | Implement Detailed Tag Page | [#279](https://github.com/bounswe/bounswe2023group3/issues/279) | FE/Serra | 26.11.2023 | 1.5hr |
 | Deploy Frontend | [#376](https://github.com/bounswe/bounswe2023group3/issues/376) | FE/Serra, FE/Beyza, BE/Batuhan | 26.11.2023 | 1.5hr |
 | Add Logo | [#374](https://github.com/bounswe/bounswe2023group3/issues/374)| FE/Beyza | 26.11.2023 | 1.5hr |
-| Implement Interact with Poll and Follow Mechanisms | --- | FE/Berk | 26.11.2023 | 1.5hr |
+| Implement Interact with Poll and Follow Mechanisms | [#387](https://github.com/bounswe/bounswe2023group3/issues/387) | FE/Berk | 26.11.2023 | 1.5hr |
 | Implement Moderator Data Connections | [#377](https://github.com/bounswe/bounswe2023group3/issues/377) | FE/Beyza | 26.11.2023 | 1.5hr |
 | Like Functionality | --- | BE/Batuhan İlhan | 27.11.2023 | 2hr |
 | Comment Functionality | --- | BE/Batuhan İlhan | 27.11.2023 | 2hr |
@@ -50,7 +50,6 @@ Faruk Yıldırım: I wasn't able to complete my [task](https://github.com/bounsw
 | Settle Poll | [#366](https://github.com/bounswe/bounswe2023group3/issues/366) | BE/Batuhan Çetin | 27.11.2023 | 2.5hr |
 | Refactor codebase and fix all bugs on endpoints | [#367](https://github.com/bounswe/bounswe2023group3/issues/367) | BE/Batuhan Çetin | 27.11.2023 | 2.5hr |
 | Get User by Username Endpoint | [#380](https://github.com/bounswe/bounswe2023group3/issues/380) | BE/Batuhan Çetin | 24.11.2023 | 0.5hr |
-
 | Poll Unit Tests | --- | BE/Alp Tuna | 27.11.2023 | 3hr |
 | User Unit Tests | --- | BE/Alp Tuna | 27.11.2023 | 1.5hr |
 | Moderator Unit Tests | --- | BE/Alp Tuna | 27.11.2023 | 1.5hr |
