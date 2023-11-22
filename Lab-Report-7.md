@@ -51,10 +51,10 @@ Faruk Yıldırım: I wasn't able to complete my [task](https://github.com/bounsw
 | Settle Poll | [#366](https://github.com/bounswe/bounswe2023group3/issues/366) | BE/Batuhan Çetin | 27.11.2023 | 2.5hr |
 | Refactor codebase and fix all bugs on endpoints | [#367](https://github.com/bounswe/bounswe2023group3/issues/367) | BE/Batuhan Çetin | 27.11.2023 | 2.5hr |
 | Get User by Username Endpoint | [#380](https://github.com/bounswe/bounswe2023group3/issues/380) | BE/Batuhan Çetin | 24.11.2023 | 0.5hr |
-| Poll Unit Tests | --- | BE/Alp Tuna | 27.11.2023 | 3hr |
-| User Unit Tests | --- | BE/Alp Tuna | 27.11.2023 | 1.5hr |
-| Moderator Unit Tests | --- | BE/Alp Tuna | 27.11.2023 | 1.5hr |
-| Extending Filtering of Poll | --- | BE/Alp Tuna | 26.11.2023 | 2hr |
+| Poll Unit Tests | [#393](https://github.com/bounswe/bounswe2023group3/issues/393) | BE/Alp Tuna | 27.11.2023 | 3hr |
+| User Unit Tests | [#394](https://github.com/bounswe/bounswe2023group3/issues/394) | BE/Alp Tuna | 27.11.2023 | 1.5hr |
+| Moderator Unit Tests | [#395](https://github.com/bounswe/bounswe2023group3/issues/395) | BE/Alp Tuna | 27.11.2023 | 1.5hr |
+| Extending Filtering of Poll | [#397](https://github.com/bounswe/bounswe2023group3/issues/397) | BE/Alp Tuna | 26.11.2023 | 2hr |
 | Create Request Page for Settling Polls | [#373](https://github.com/bounswe/bounswe2023group3/issues/373) | MT/Baturhan | 27.11.2023 | 3hr |
 | Moderator Login Page | [#372](https://github.com/bounswe/bounswe2023group3/issues/372) | MT/Baturhan | 27.11.2023 | 2hr |
 | Connecting Necessary Endpoints of the Profile Page | [#371](https://github.com/bounswe/bounswe2023group3/issues/371) | MT/Faruk | 27.11.2023 | 2hr |
