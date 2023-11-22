@@ -11,7 +11,7 @@
 | Implement Moderator Pending Poll Requests Page | [#321](https://github.com/bounswe/bounswe2023group3/issues/321) | FE/Beyza | 21.11.2023 | [#396](https://github.com/bounswe/bounswe2023group3/pull/396) | 2hr | 1.5hr |
 | Implement Moderator Poll Review Page | [#322](https://github.com/bounswe/bounswe2023group3/issues/322) | FE/Ali | 21.11.2023 | --- | 2hr | --- |
 | Implement Poll Lists View | [#324](https://github.com/bounswe/bounswe2023group3/issues/324) | FE/Serra | 21.11.2023 | [#342](https://github.com/bounswe/bounswe2023group3/pull/342) | 2hr | 2.5hr |
-| Implement Data Connections | [#325](https://github.com/bounswe/bounswe2023group3/issues/325) | FE/Berk | 21.11.2023 | [#399] | 2hr | 2.5h |
+| Implement Data Connections | [#325](https://github.com/bounswe/bounswe2023group3/issues/325) | FE/Berk | 21.11.2023 | [#399](https://github.com/bounswe/bounswe2023group3/pull/399) | 2hr | 2.5h |
 | Ensure Reset Password and Logout Mechanism | [#327](https://github.com/bounswe/bounswe2023group3/issues/327) | FE/Berk, FE/Beyza | 21.11.2023 | [#396](https://github.com/bounswe/bounswe2023group3/pull/396) | 2hr | 2.5hr |
 | Github Actions CI/CD bugfix | [#308](https://github.com/bounswe/bounswe2023group3/issues/308) | BE/Alp Tuna | 17.11.2023 | [#319](https://github.com/bounswe/bounswe2023group3/pull/319) | 2hr | 2hr |
 | Swagger Classification and Response Schemas | [#317](https://github.com/bounswe/bounswe2023group3/issues/317) | BE/Alp Tuna | 20.11.2023 | [#346](https://github.com/bounswe/bounswe2023group3/pull/346) | 1.5hr | 1.5hr |
