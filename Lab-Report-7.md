@@ -63,7 +63,7 @@ Faruk Yıldırım: I wasn't able to complete my [task](https://github.com/bounsw
 
 ## Scenarios for The Milestone
 
-We have an example scenario that would also be used as a reference for our milestone 2 presentation:
+We have an example scenario that would also be used as a reference for our milestone 2 presentation (the related requirement is noted in a paranthesis next to the step):
 
 - Register with your email:
      email: `your_email`
@@ -76,7 +76,7 @@ We have an example scenario that would also be used as a reference for our miles
     password: 1234567890
 
 - You need to fill in your verification code in the page and you will be redirected to home page. (One time only)
-- Click on a random poll in the home page
+- Click on a random poll in the home page _(1.1.1)_
 - Make a vote to the poll.
 - Then change your idea and make an another vote.
 - Like the post.
