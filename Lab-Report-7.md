@@ -62,11 +62,54 @@ Faruk Yıldırım: I wasn't able to complete my [task](https://github.com/bounsw
 
 ## Scenarios for The Milestone
 
+We have an example scenario that would also be used as a reference for our milestone 2 presentation:
 
-## User Testing
+- Register with your email:
+     email: `your_email`
+     password: 1234567890
+     username: poll_striker
 
+- Go to your email and look at your verification code
+- Go to login page enter your credentials:
+    email: `your_email`
+    password: 1234567890
+
+- You need to fill in your verification code in the page and you will be redirected to home page. (One time only)
+- Click on a random poll in the home page
+- Make a vote to the poll.
+- Then change your idea and make an another vote.
+- Like the post.
+- Read the comments and add a comment that you would like to write.
+- Click on the user photo and go to user's profile.
+- Follow user.
+- Look at the users' polls.
+- Click on create a poll request button on the lefts side of the screen.
+- Enter a random poll question.
+- Enter tags as you like.
+- Add options as you like.
+- Choose a deadline. 
+- Click send for approval.
+- User logs out.
+- Login as moderator with the given credentials:
+    username: xscdscd
+    password: xsdjncsdc
+- Click on 'see details' button on the corresponding poll request that has been sent for approval in step 18
+- Click approval.
+- Log out from moderator account
+- Log in as user by doing step 3.
+- Click 'my profile' button on the sidebar. Click 'created' section.
+- See your poll newly created poll and enjoy your poll.
+
+As you can see the implementation features cover most of the user and poll interactions such as liking, voting and commenting on a poll, and also moderator and poll interactions such as approval or rejection.
+
+## User Testing Scenario
+
+Can't create poll without tag.
+Can't create a poll with inappropriate question like "How many ears does a cat have?" or "What is your favourite color?".
+Can't reset password with invalid token.
 
 ## Risks
+- We have many tasks to cover, and the milestone overlapped with a busy period for all of us so we might face some problems with completing all our plans before the milestone.
 
 
 ## Participants
