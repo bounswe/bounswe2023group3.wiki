@@ -11,7 +11,7 @@
 | Implement Moderator Pending Poll Requests Page | [#321](https://github.com/bounswe/bounswe2023group3/issues/321) | FE/Beyza | 21.11.2023 | [#396](https://github.com/bounswe/bounswe2023group3/pull/396) | 2hr | 1.5hr |
 | Implement Moderator Poll Review Page | [#322](https://github.com/bounswe/bounswe2023group3/issues/322) | FE/Ali | 21.11.2023 | --- | 2hr | --- |
 | Implement Poll Lists View | [#324](https://github.com/bounswe/bounswe2023group3/issues/324) | FE/Serra | 21.11.2023 | [#342](https://github.com/bounswe/bounswe2023group3/pull/342) | 2hr | 2.5hr |
-| Implement Data Connections | [#325](https://github.com/bounswe/bounswe2023group3/issues/325) | FE/Berk | 21.11.2023 | --- | 2hr | --- |
+| Implement Data Connections | [#325](https://github.com/bounswe/bounswe2023group3/issues/325) | FE/Berk | 21.11.2023 | [#399] | 2hr | 2.5h |
 | Ensure Reset Password and Logout Mechanism | [#327](https://github.com/bounswe/bounswe2023group3/issues/327) | FE/Berk, FE/Beyza | 21.11.2023 | [#396](https://github.com/bounswe/bounswe2023group3/pull/396) | 2hr | 2.5hr |
 | Github Actions CI/CD bugfix | [#308](https://github.com/bounswe/bounswe2023group3/issues/308) | BE/Alp Tuna | 17.11.2023 | [#319](https://github.com/bounswe/bounswe2023group3/pull/319) | 2hr | 2hr |
 | Swagger Classification and Response Schemas | [#317](https://github.com/bounswe/bounswe2023group3/issues/317) | BE/Alp Tuna | 20.11.2023 | [#346](https://github.com/bounswe/bounswe2023group3/pull/346) | 1.5hr | 1.5hr |
@@ -40,9 +40,10 @@ Faruk Yıldırım: I wasn't able to complete my [task](https://github.com/bounsw
 | Deploy Frontend | [#376](https://github.com/bounswe/bounswe2023group3/issues/376) | FE/Serra, FE/Beyza, BE/Batuhan | 26.11.2023 | 1.5hr |
 | Add Logo | [#374](https://github.com/bounswe/bounswe2023group3/issues/374)| FE/Beyza | 26.11.2023 | 1.5hr |
 | Implement Interact with Poll and Follow Mechanisms | [#387](https://github.com/bounswe/bounswe2023group3/issues/387) | FE/Berk | 26.11.2023 | 1.5hr |
+| Implement User Connections | [#399](https://github.com/bounswe/bounswe2023group3/issues/387) | FE/Berk | 26.11.2023 | 2hr |
 | Implement Moderator Data Connections | [#377](https://github.com/bounswe/bounswe2023group3/issues/377) | FE/Beyza | 26.11.2023 | 1.5hr |
 | Implement Verification Page | [#392](https://github.com/bounswe/bounswe2023group3/issues/392) | FE/Ali | 26.11.2023 | 1.5hr |
-| Implement Unit Tests | [#398](https://github.com/bounswe/bounswe2023group3/issues/398) | FE/Ali, FE/Berk | 26.11.2023 | 1.5hr |
+| Implement Unit Tests | [#398](https://github.com/bounswe/bounswe2023group3/issues/398) | FE Team | 26.11.2023 | 1.5hr |
 | Like Functionality | [#388](https://github.com/bounswe/bounswe2023group3/issues/388) | BE/Batuhan İlhan | 27.11.2023 | 2hr |
 | Comment Functionality | [#389](https://github.com/bounswe/bounswe2023group3/issues/389)| BE/Batuhan İlhan | 27.11.2023 | 2hr |
 | Add .env file | [#390](https://github.com/bounswe/bounswe2023group3/issues/390) | BE/Batuhan İlhan | 26.11.2023 | 1hr |
