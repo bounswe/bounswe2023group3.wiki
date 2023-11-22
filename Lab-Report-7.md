@@ -105,11 +105,11 @@ As you can see the implementation features cover most of the user and poll inter
 
 ## User Testing Scenario
 
-Can't create poll without tag.
+The scenario given above will hold for the user testing scenario also, but in addition we will have some steps that will test the logic of our app, such as:
 
-Can't create a poll with inappropriate question like "How many ears does a cat have?" or "What is your favourite color?".
-
-Can't reset password with invalid token.
+- User tries to create a poll without tag.
+- User tries to create a poll with an invalid question like "How many ears does a cat have?" or "What is your favourite color?".
+- User tries to reset their password with invalid token.
 
 ## Risks
 - We have many tasks to cover, and the milestone overlapped with a busy period for all of us so we might face some problems with completing all our plans before the milestone.
