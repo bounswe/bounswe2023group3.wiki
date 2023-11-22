@@ -16,9 +16,9 @@
 | Github Actions CI/CD bugfix | [#308](https://github.com/bounswe/bounswe2023group3/issues/308) | BE/Alp Tuna | 17.11.2023 | [#319](https://github.com/bounswe/bounswe2023group3/pull/319) | 2hr | 2hr |
 | Swagger Classification and Response Schemas | [#317](https://github.com/bounswe/bounswe2023group3/issues/317) | BE/Alp Tuna | 20.11.2023 | [#346](https://github.com/bounswe/bounswe2023group3/pull/346) | 1.5hr | 1.5hr |
 | Fetch Poll with Specific Query Endpoint | [#318](https://github.com/bounswe/bounswe2023group3/issues/318) | BE/Alp Tuna | 20.11.2023 | [#349](https://github.com/bounswe/bounswe2023group3/pull/349) | 2hr | 2hr |
-| Moderator Entity Creation | [#310](https://github.com/bounswe/bounswe2023group3/issues/310) | BE/Batuhan İlhan | 17.11.2023 | [#340](https://github.com/bounswe/bounswe2023group3/pull/340) | 2hr | 2hr |
-| Moderator Approve and Decline Poll Endpoint | [#313](https://github.com/bounswe/bounswe2023group3/issues/313) | BE/Batuhan İlhan | 21.11.2023 | [#360](https://github.com/bounswe/bounswe2023group3/pull/360) | 2hr | 2hr |
-| Follow Endpoint Authorization | [#315](https://github.com/bounswe/bounswe2023group3/issues/315) | BE/Batuhan İlhan | 21.11.2023 | [#362](https://github.com/bounswe/bounswe2023group3/pull/362) | 1hr | 1hr |
+| Moderator Entity Creation | [#310](https://github.com/bounswe/bounswe2023group3/issues/310) | BE/Batuhan İlhan | 17.11.2023 | [#340](https://github.com/bounswe/bounswe2023group3/pull/340) | 2hr | 0.5hr |
+| Moderator Approve and Decline Poll Endpoint | [#313](https://github.com/bounswe/bounswe2023group3/issues/313) | BE/Batuhan İlhan | 21.11.2023 | [#360](https://github.com/bounswe/bounswe2023group3/pull/360) | 2hr | 3.5hr |
+| Follow Endpoint Authorization | [#315](https://github.com/bounswe/bounswe2023group3/issues/315) | BE/Batuhan İlhan | 21.11.2023 | [#362](https://github.com/bounswe/bounswe2023group3/pull/362) | 1hr | 0.5hr |
 | Create Poll Endpoint Authorization | [#316](https://github.com/bounswe/bounswe2023group3/issues/316) | BE/Batuhan Çetin | 19.11.2023 | [#323](https://github.com/bounswe/bounswe2023group3/pull/323) | 1hr | 1hr |
 | Moderator Guard | [#311](https://github.com/bounswe/bounswe2023group3/issues/311) | BE/Batuhan Çetin | 20.11.2023 | [#347](https://github.com/bounswe/bounswe2023group3/pull/347) | 2hr | 2hr |
 | Moderator Fetch Polls Endpoint | [#312](https://github.com/bounswe/bounswe2023group3/issues/312) | BE/Batuhan Çetin | 20.11.2023 | [#348](https://github.com/bounswe/bounswe2023group3/pull/348) | 1hr | 1hr |
@@ -41,10 +41,10 @@ Faruk Yıldırım: I wasn't able to complete my [task](https://github.com/bounsw
 | Add Logo | [#374](https://github.com/bounswe/bounswe2023group3/issues/374)| FE/Beyza | 26.11.2023 | 1.5hr |
 | Implement Interact with Poll and Follow Mechanisms | [#387](https://github.com/bounswe/bounswe2023group3/issues/387) | FE/Berk | 26.11.2023 | 1.5hr |
 | Implement Moderator Data Connections | [#377](https://github.com/bounswe/bounswe2023group3/issues/377) | FE/Beyza | 26.11.2023 | 1.5hr |
-| Like Functionality | --- | BE/Batuhan İlhan | 27.11.2023 | 2hr |
-| Comment Functionality | --- | BE/Batuhan İlhan | 27.11.2023 | 2hr |
-| Add .env file | --- | BE/Batuhan İlhan | 26.11.2023 | 1hr |
-| Fixing of approve status | --- | BE/Batuhan İlhan | 26.11.2023 | 1hr |
+| Like Functionality | [#388](https://github.com/bounswe/bounswe2023group3/issues/388) | BE/Batuhan İlhan | 27.11.2023 | 2hr |
+| Comment Functionality | [#389](https://github.com/bounswe/bounswe2023group3/issues/389)| BE/Batuhan İlhan | 27.11.2023 | 2hr |
+| Add .env file | [#390](https://github.com/bounswe/bounswe2023group3/issues/390) | BE/Batuhan İlhan | 26.11.2023 | 1hr |
+| Fixing of approve status | [#391](https://github.com/bounswe/bounswe2023group3/issues/391)| BE/Batuhan İlhan | 26.11.2023 | 1hr |
 | Badge Entity | [#363](https://github.com/bounswe/bounswe2023group3/issues/363) | BE/Batuhan Çetin | 25.11.2023 | 1hr |
 | Moderator Login | [#364](https://github.com/bounswe/bounswe2023group3/issues/364) | BE/Batuhan Çetin | 24.11.2023 | 1hr |
 | Settle Poll | [#366](https://github.com/bounswe/bounswe2023group3/issues/366) | BE/Batuhan Çetin | 27.11.2023 | 2.5hr |
