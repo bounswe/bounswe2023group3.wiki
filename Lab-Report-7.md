@@ -30,7 +30,9 @@
 
 
 ## Planned vs. Actual
-Faruk Yıldırım: I wasn't able to complete my [task](https://github.com/bounswe/bounswe2023group3/issues/283) last week. I [completed](https://github.com/bounswe/bounswe2023group3/pull/359) it this week.
+- Faruk Yıldırım: I wasn't able to complete my [task](https://github.com/bounswe/bounswe2023group3/issues/283) last week. I [completed](https://github.com/bounswe/bounswe2023group3/pull/359) it this week.
+- [This](https://github.com/bounswe/bounswe2023group3/issues/322) issue of the frontend was not completed.
+
 
 ## Your plans for the next week
 | Description | Issue | Assignee | Due | Estimated Duration |
