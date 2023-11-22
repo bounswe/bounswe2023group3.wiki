@@ -60,6 +60,12 @@ Faruk Yıldırım: I wasn't able to complete my [task](https://github.com/bounsw
 | Connecting Necessary Endpoints of the Moderator Home Screen | [#370](https://github.com/bounswe/bounswe2023group3/issues/370) | MT/Simar | 27.11.2023 | 2hr |
 | Connecting Necessary Endpoints of the Home Screen | [#369](https://github.com/bounswe/bounswe2023group3/issues/369) | MT/Berke | 27.11.2023 | 2hr |
 
+## Scenarios for The Milestone
+
+
+## User Testing
+
+
 ## Risks
 
 
@@ -68,7 +74,6 @@ Faruk Yıldırım: I wasn't able to complete my [task](https://github.com/bounsw
 - [Alp Tuna](https://github.com/bounswe/bounswe2023group3/wiki/About-Alp-Tuna) (Communicator)
 - [Batuhan Çetin](https://github.com/bounswe/bounswe2023group3/wiki/About-Batuhan-%C3%87etin)
 - [Beyza Akçınar](https://github.com/bounswe/bounswe2023group3/wiki/About-Beyza-Ak%C3%A7%C4%B1nar)
-- [Faruk Yıldırım](https://github.com/bounswe/bounswe2023group3/wiki/About-Faruk-Y%C4%B1ld%C4%B1r%C4%B1m)
 - [Hatice Serra Hakyemez](https://github.com/bounswe/bounswe2023group3/wiki/About-Hatice-Serra-Hakyemez)
 - [Muhammet Batuhan İlhan](https://github.com/bounswe/bounswe2023group3/wiki/About-Muhammet-Batuhan-%C4%B0lhan)
 - [Simar Achmet Kechagia](https://github.com/bounswe/bounswe2023group3/wiki/About-Simar-Achmet-Kechagia)
