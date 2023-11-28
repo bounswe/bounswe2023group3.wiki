@@ -58,10 +58,7 @@ Mobile:
 ## 2. Status and Evaluation of Deliverables
 - [Weekly Reports](https://github.com/bounswe/bounswe2023group3/wiki#lab-reports)
 
-So far we prepared four weekly reports. We meet weekly as a whole team to get on the same page on our implementation and to see how our project is going so far. These weekly reports helps us catch up with the roadmap, make important decisions as a group and to be aware of possible shortcomings and risks.
 - [Software Pre-Release]()
-
-We dockerized and deployed the backend, mobile and frontend apps of our project. With this, other people can quickly review how our implementation is going so far. 
 
 ***
 
