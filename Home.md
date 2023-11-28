@@ -52,6 +52,7 @@ A platform where users open “polls” for the other users (and themselves) to 
 * [CMPE 352 Milestone 1 report](https://github.com/bounswe/bounswe2023group3/wiki/Milestone-1-report)
 * [CMPE 352 Milestone 2 report](https://github.com/bounswe/bounswe2023group3/wiki/Milestone-2-Report)
 * [CMPE 451 Milestone 1 review](https://github.com/bounswe/bounswe2023group3/wiki/Milestone-1-Review)
+* [CMPE 451 Milestone 2 review](https://github.com/bounswe/bounswe2023group3/wiki/Milestone-2-Review)
 
 ## Lab Reports ##
 
