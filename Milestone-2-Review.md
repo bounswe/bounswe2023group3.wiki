@@ -41,6 +41,18 @@ Our project is about a platform where users open “polls” for the other users
 Backend:
 
 Frontend:
+- We implemented poll component and poll view page.
+- We implemented other's profile view.
+- We implemented detailed tag page.
+- We reviewed our work according to milestone 1 feedback.
+- We added prettier format to our code.
+- We modified the CSS and HTML files to avoid redundancy. 
+- We added moderator pending poll requests page and poll review page.
+- We implemented poll lists view and added poll filters.
+- We added a logo to our app.
+- We added unit tests.
+- We completed login, register, forget password, verify account implementations.
+- We connected our app to the backend and provided the data connections.
 
 Mobile:
 
@@ -50,6 +62,9 @@ Mobile:
 Backend:
 
 Frontend:
+- Moderator data connections, actions and dependencies (approve and settle request) will be added.
+- We will implement poll voting.
+- We will add ranks, rating info and leaderboard to the frontend when they are implemented by our backend.
 
 Mobile:
 
@@ -59,6 +74,7 @@ Mobile:
 - [Weekly Reports](https://github.com/bounswe/bounswe2023group3/wiki#lab-reports)
 
 - [Software Pre-Release]()
+   - You can see our deployed frontend [here](http://13.49.224.117:8000/).
 
 ***
 
