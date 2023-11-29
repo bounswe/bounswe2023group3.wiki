@@ -37,7 +37,19 @@ Overall, I helped with the data connections on the user and home pages, adding t
 
 ## Pull Requests and Issues
 ### Pull Requests
--
+- [Poll Component](https://github.com/bounswe/bounswe2023group3/pull/297)
+- [Poll Component](https://github.com/bounswe/bounswe2023group3/pull/297)
+- [Poll Component](https://github.com/bounswe/bounswe2023group3/pull/297)
+- [Poll Component](https://github.com/bounswe/bounswe2023group3/pull/297)
+- [Poll Component](https://github.com/bounswe/bounswe2023group3/pull/297)
 
 ### Issues
--
+- [Unit Tests](https://github.com/bounswe/bounswe2023group3/issues/398)
+- [Frontend Deployment](https://github.com/bounswe/bounswe2023group3/issues/376)
+- [Poll Filtering](https://github.com/bounswe/bounswe2023group3/issues/375)
+- [Poll Lists View](https://github.com/bounswe/bounswe2023group3/issues/324)
+- [Reduce Redundancy in HTML and CSS](https://github.com/bounswe/bounswe2023group3/issues/282)
+- [Reviewing Our Work According to Milestone 1](https://github.com/bounswe/bounswe2023group3/issues/280)
+- [Detailed Tag Page](https://github.com/bounswe/bounswe2023group3/issues/279)
+- [Other's Profile View](https://github.com/bounswe/bounswe2023group3/issues/278)
+- [Poll Component](https://github.com/bounswe/bounswe2023group3/issues/276)
