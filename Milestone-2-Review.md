@@ -72,6 +72,7 @@ Mobile:
 
 ## 2. Status and Evaluation of Deliverables
 - [Weekly Reports](https://github.com/bounswe/bounswe2023group3/wiki#lab-reports)
+
 Weekly reports were useful for us to keep track of our progress.
 
 - [Software Pre-Release]()
