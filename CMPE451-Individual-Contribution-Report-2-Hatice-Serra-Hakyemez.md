@@ -37,10 +37,14 @@ Overall, I helped with the data connections on the user and home pages, adding t
 
 ## Pull Requests and Issues
 ### Pull Requests
-- [Poll Component](https://github.com/bounswe/bounswe2023group3/pull/297)
-- [Poll Component](https://github.com/bounswe/bounswe2023group3/pull/297)
-- [Poll Component](https://github.com/bounswe/bounswe2023group3/pull/297)
-- [Poll Component](https://github.com/bounswe/bounswe2023group3/pull/297)
+- [Poll Comments and "Liked" Filter](https://github.com/bounswe/bounswe2023group3/pull/440)
+- [Badges Connection and "Following" Filter](https://github.com/bounswe/bounswe2023group3/pull/425)
+- [Unit Tests](https://github.com/bounswe/bounswe2023group3/pull/409)
+- [Going to Own Profile from Poll](https://github.com/bounswe/bounswe2023group3/pull/404)
+- ["Created" filter and Prettier](https://github.com/bounswe/bounswe2023group3/pull/402)
+- [Corrected Poll Creation Request](https://github.com/bounswe/bounswe2023group3/pull/343)
+- [Poll Lists](https://github.com/bounswe/bounswe2023group3/pull/342)
+- [Ohter's Profile and CSS fix](https://github.com/bounswe/bounswe2023group3/pull/298)
 - [Poll Component](https://github.com/bounswe/bounswe2023group3/pull/297)
 
 ### Issues
