@@ -86,7 +86,7 @@ Weekly reports were useful for us to keep track of our progress.
 <details open> 
 <summary>1.1: Authentication </summary>
 <ul>
-  <li>1.1.1: **(Completed)** Authentication shall be available on the main page.</li>
+  <li>1.1.1: **Completed** Authentication shall be available on the main page.</li>
   <li>1.1.2: **(Completed)** Users shall be able to authenticate with username and password they've provided upon registering.</li>
   <li>1.1.3: **(Completed)** Users must verify their e-mail after registration.</li>
   <li>1.1.4: **(In progress)** Users shall be treated as guests before authenticating.</li>
