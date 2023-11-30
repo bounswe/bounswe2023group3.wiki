@@ -228,7 +228,7 @@ We will add annotations to the user badges and the images so that the annotation
 
 ## 7. Individual Contribution Reports
 - [Ali Üçer](https://github.com/bounswe/bounswe2023group3/wiki/About-Ali-%C3%9C%C3%A7er)
-- [Alp Tuna](https://github.com/bounswe/bounswe2023group3/wiki/Alp-Tuna-CMPE451-Milestone1-Individual-Contribution-Report)
+- [Alp Tuna](https://github.com/bounswe/bounswe2023group3/wiki/Alp-Tuna-CMPE451-Milestone2-Individual-Contribution-Report)
 - [Batuhan Çetin](https://github.com/bounswe/bounswe2023group3/wiki/Individual-Contribution-Report-Batuhan-%C3%87etin)
 - [Beyza Akçınar](https://github.com/bounswe/bounswe2023group3/wiki/CMPE451-Individual-Contribution-Report-1-Beyza-Ak%C3%A7%C4%B1nar)
 - [Faruk Yıldırım](https://github.com/bounswe/bounswe2023group3/wiki/CMPE-451-Individual-Contribution-Report-2--Faruk-Y%C4%B1ld%C4%B1r%C4%B1m)
