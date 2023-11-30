@@ -209,6 +209,10 @@ Weekly reports were useful for us to keep track of our progress.
 ***
 
 ## 4. API Endpoints
+You can find all the documentation of our API in the following swagger link.
+### [Swagger Link](http://34.105.66.254:1923/docs)
+* /
+
 
 ***
 
