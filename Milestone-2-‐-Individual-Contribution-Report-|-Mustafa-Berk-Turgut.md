@@ -23,7 +23,7 @@
 - [#399](https://github.com/bounswe/bounswe2023group3/issues/399)
 
 ### Management Related Significant Issues
-[#280](https://github.com/bounswe/bounswe2023group3/issues/280)
+- [#280](https://github.com/bounswe/bounswe2023group3/issues/280)
 
 ## Pull Requests
 |PR| Status | Description| Notes (Conflict/Resolution) |
@@ -38,4 +38,4 @@
 |[#404](https://github.com/bounswe/bounswe2023group3/pull/444) | Reviewer | Fixed going to own profile from poll | - |
 
 ## Additional Information
--
+- N/A
