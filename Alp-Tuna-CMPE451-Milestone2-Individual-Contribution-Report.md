@@ -43,15 +43,17 @@ Overall, I helped our team with devops related issues and CI/CD pipeline made ou
 
 ## Pull Requests and Issues
 ### Pull Requests
-- [Poll Comments and "Liked" Filter](https://github.com/bounswe/bounswe2023group3/pull/440)
-- [Badges Connection and "Following" Filter](https://github.com/bounswe/bounswe2023group3/pull/425)
-- [Unit Tests](https://github.com/bounswe/bounswe2023group3/pull/409)
-- [Going to Own Profile from Poll](https://github.com/bounswe/bounswe2023group3/pull/404)
-- ["Created" filter and Prettier](https://github.com/bounswe/bounswe2023group3/pull/402)
-- [Corrected Poll Creation Request](https://github.com/bounswe/bounswe2023group3/pull/343)
-- [Poll Lists](https://github.com/bounswe/bounswe2023group3/pull/342)
-- [Ohter's Profile and CSS fix](https://github.com/bounswe/bounswe2023group3/pull/298)
-- [Poll Component](https://github.com/bounswe/bounswe2023group3/pull/297)
+- [Unit Tests For Poll Module](https://github.com/bounswe/bounswe2023group3/pull/478)
+- [Unit Tests For User Module](https://github.com/bounswe/bounswe2023group3/pull/480)
+- [Unit Tests For Moderator Module](https://github.com/bounswe/bounswe2023group3/pull/481)
+- [CI/CD Pipeline](https://github.com/bounswe/bounswe2023group3/pull/295)
+- [Swagger Enhancement](https://github.com/bounswe/bounswe2023group3/pull/346)
+- [CRUD For Poll](https://github.com/bounswe/bounswe2023group3/pull/301)
+- [Add Poll Filtering Options](https://github.com/bounswe/bounswe2023group3/pull/349)
+- [Extend Poll Filtering Options](https://github.com/bounswe/bounswe2023group3/pull/423)
+- [Fix dockerignore for production machine](https://github.com/bounswe/bounswe2023group3/pull/412)
+- [Quick bug fix for resolving production error](https://github.com/bounswe/bounswe2023group3/pull/352)
+
 
 ### Issues
 - [Unit Tests For Poll Module](https://github.com/bounswe/bounswe2023group3/issues/393)
