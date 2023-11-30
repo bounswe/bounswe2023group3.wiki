@@ -26,16 +26,18 @@
 - [#280](https://github.com/bounswe/bounswe2023group3/issues/280)
 
 ## Pull Requests
-|PR| Status | Description| Notes (Conflict/Resolution) |
-|---|---|---|---|
-|[#304](https://github.com/bounswe/bounswe2023group3/pull/304)| Creator  | Implementing prettier formatter | - |
-|[#400](https://github.com/bounswe/bounswe2023group3/pull/400)| Creator | Implementing other user data connection |- |
-|[#405](https://github.com/bounswe/bounswe2023group3/pull/405)| Creator | Implementing  dynamic username in side bar and profile pages |- |
-|[#444](https://github.com/bounswe/bounswe2023group3/pull/444) | Creator | Implementing follow | - |
-|[#474](https://github.com/bounswe/bounswe2023group3/pull/474) | Creator | Implementing poll like | - |
-|[#298](https://github.com/bounswe/bounswe2023group3/pull/298) | Reviewer | Other's profile & CSS fix | - |
-|[#342](https://github.com/bounswe/bounswe2023group3/pull/342) | Reviewer | Poll Lists | Suggested an intuitive way to click the posts, as UI/UX importance was mentioned by Suzan Hoca that week's lecture. Eventually Serra did post bodies underlined, which was a nice way to address the point |
-|[#404](https://github.com/bounswe/bounswe2023group3/pull/444) | Reviewer | Fixed going to own profile from poll | - |
+|PR| Ownership | Description|
+|---|---|---|
+|[#304](https://github.com/bounswe/bounswe2023group3/pull/304)| Creator  | Implementing prettier formatter |
+|[#400](https://github.com/bounswe/bounswe2023group3/pull/400)| Creator | Implementing other user data connection |
+|[#405](https://github.com/bounswe/bounswe2023group3/pull/405)| Creator | Implementing  dynamic username in side bar and profile pages |
+|[#444](https://github.com/bounswe/bounswe2023group3/pull/444) | Creator | Implementing follow |
+|[#474](https://github.com/bounswe/bounswe2023group3/pull/474) | Creator | Implementing poll like |
+|[#298](https://github.com/bounswe/bounswe2023group3/pull/298) | Reviewer | Other's profile & CSS fix |
+|[#342](https://github.com/bounswe/bounswe2023group3/pull/342) | Reviewer | Poll Lists|
+|[#404](https://github.com/bounswe/bounswe2023group3/pull/444) | Reviewer | Fixed going to own profile from poll | 
+
+- Note: For [#342](https://github.com/bounswe/bounswe2023group3/pull/342), I suggested to add an intuitive way to click the posts, as UI/UX importance was mentioned by Suzan Hoca that week's lecture. Eventually Serra did post bodies underlined, which was a nice way to address the point
 
 ## Additional Information
 - N/A
