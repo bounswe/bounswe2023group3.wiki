@@ -63,4 +63,4 @@ Overall, I helped our team with devops related issues and CI/CD pipeline made ou
 - [CRUD For Poll](https://github.com/bounswe/bounswe2023group3/issues/293)
 - [Swagger Enhancement](https://github.com/bounswe/bounswe2023group3/issues/317)
 - [Adding Poll Filtering Options](https://github.com/bounswe/bounswe2023group3/issues/318)
-- [Extending Poll Filteringg Options](https://github.com/bounswe/bounswe2023group3/issues/397)
+- [Extending Poll Filtering Options](https://github.com/bounswe/bounswe2023group3/issues/397)
