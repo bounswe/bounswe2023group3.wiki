@@ -7,6 +7,16 @@ I am one of the members of Mobile team to develop the mobile application of our 
 
 
 ### Code-Related Significant Issues
+[328](https://github.com/bounswe/bounswe2023group3/issues/460),
+[329](https://github.com/bounswe/bounswe2023group3/issues/329),
+[356](https://github.com/bounswe/bounswe2023group3/issues/356),
+[357](https://github.com/bounswe/bounswe2023group3/issues/357),
+[371](https://github.com/bounswe/bounswe2023group3/issues/371),
+[421](https://github.com/bounswe/bounswe2023group3/issues/421),
+[454](https://github.com/bounswe/bounswe2023group3/issues/454),
+[460](https://github.com/bounswe/bounswe2023group3/issues/460),
+[466](https://github.com/bounswe/bounswe2023group3/issues/466),
+[486](https://github.com/bounswe/bounswe2023group3/issues/486),
 
 ## Pull Requests
 
