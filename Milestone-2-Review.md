@@ -75,6 +75,14 @@ Frontend:
 - We will add ranks, rating info and leaderboard to the frontend when they are implemented by our backend.
 
 Mobile:
+- implement vote functionality
+- implement settle functionality for moderator
+- link a user's profile to his username in the poll views. 
+- add profile settings (add profile photo, privacy settings etc)
+- add pending polls page under profile page
+- notifications
+- (optional) refine color scheme/layout
+- (optional) add more flexibility and fluency for better UX
 
 ***
 
