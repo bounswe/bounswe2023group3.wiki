@@ -19,7 +19,9 @@ Hello, I am Beyza from the Group #3 for the course CMPE 451. To find out more ab
 - I added real prediction poll examples to make the definition of "prediction poll" more clear to audience.
 Some of the related issues or pull requests can be seen here:
   - [Implementing Poll View page](https://github.com/bounswe/bounswe2023group3/pull/220)
-  - [Ensure necessary connections for pages](https://github.com/bounswe/bounswe2023group3/pull/228)
+  - [Implementing Moderator Pending Requests page and its components](https://github.com/bounswe/bounswe2023group3/pull/396)
+  - [Implementing Moderator Login page](https://github.com/bounswe/bounswe2023group3/pull/430)
+  - [Making revisions on our code according to Milestone 1 Reviews](https://github.com/bounswe/bounswe2023group3/pull/467)
 - I reviewed my team members' code, made improvements and merged them.
   - [Poll component](https://github.com/bounswe/bounswe2023group3/pull/297)
   - [Poll Filter](https://github.com/bounswe/bounswe2023group3/pull/402)
@@ -39,7 +41,7 @@ My most important contribution is implementing the moderator login, moderator pe
 - [Adding app logo to all app headers](https://github.com/bounswe/bounswe2023group3/issues/374)
 - [Implementing necessary connections for moderator pages](https://github.com/bounswe/bounswe2023group3/issues/377)
 - [Revising our Work according to Milestone 1 Reviews](https://github.com/bounswe/bounswe2023group3/issues/280)
-- [Dockerizing and Deploying the Frontend Application](https://github.com/bounswe/bounswe2023group3/issues/376)
+- [Dockerize and Deploying the Frontend Application](https://github.com/bounswe/bounswe2023group3/issues/376)
 
 ### Management-Related Significant Issues
 I had a role in our project plan, and I helped create weekly issues in order to stay in line with the roadmap. I also attended all of the group and frontend team meetings.
@@ -48,7 +50,7 @@ I had a role in our project plan, and I helped create weekly issues in order to 
 ## Pull Requests
 - I reviewed my team member Serra's work for the poll component. See the related PR [#297](https://github.com/bounswe/bounswe2023group3/pull/297).
 - I implemented Poll View page along with its design. I also made overall design improvements. See the related PR [#332](https://github.com/bounswe/bounswe2023group3/pull/332).
-- I implemented Moderator Pending Views page along with its design. I also ensured reset password mechanism. See the related PR [#396](https://github.com/bounswe/bounswe2023group3/pull/396).
+- I implemented Moderator Pending Views page along with its design and components. I also ensured reset password mechanism. See the related PR [#396](https://github.com/bounswe/bounswe2023group3/pull/396).
 - I reviewed my team member Serra's work for the poll filters. See the related PR [#402](https://github.com/bounswe/bounswe2023group3/pull/402).
 - I reviewed my team member Serra's work for the frontend application unit tests. See the related PR [#409](https://github.com/bounswe/bounswe2023group3/pull/409).
 - I reviewed my team member Serra's work for badges connection and following filter. See the related PR [#425](https://github.com/bounswe/bounswe2023group3/pull/425).
