@@ -251,6 +251,6 @@ We will add annotations to the user badges and the images so that the annotation
 - [Hatice Serra Hakyemez](https://github.com/bounswe/bounswe2023group3/wiki/CMPE451-Individual-Contribution-Report-2-Hatice-Serra-Hakyemez)
 - [Muhammet Batuhan İlhan](https://github.com/bounswe/bounswe2023group3/wiki/Individual-Contribution-Report-Batuhan-%C4%B0lhan)
 - [Simar Achmet Kechagia](https://github.com/bounswe/bounswe2023group3/wiki/Customer-Milestone-2-%E2%80%90-Individual-Contribution-Report-%E2%80%90-Simar-Achmet-Kechagia)
-- [Mustafa Berk Turgut](https://github.com/bounswe/bounswe2023group3/wiki/Milestone-1-%E2%80%90-Individual-Contribution-Report-%7C-Mustafa-Berk-Turgut)
+- [Mustafa Berk Turgut](https://github.com/bounswe/bounswe2023group3/wiki/Milestone-2-%E2%80%90-Individual-Contribution-Report-%7C-Mustafa-Berk-Turgut)
 - [Berke Çalışkan](https://github.com/bounswe/bounswe2023group3/wiki/Individual-Contribution-Report-Berke-Çalışkan-M2)
 - [Taha Baturhan Akbulut](https://github.com/bounswe/bounswe2023group3/wiki/Customer-Milestone-1-%E2%80%90-Individual-Contribution-Report-%E2%80%90-Taha-Baturhan-Akbulut)
