@@ -27,15 +27,15 @@ I added logo of the app and changed app’s name. [#472](https://github.com/boun
 * 
 
 ## Pull requests: 
-* [#136](https://github.com/bounswe/bounswe2023group3/pull/136): In this pull request, updated README.md to add myself as a new member.
-* [#152](https://github.com/bounswe/bounswe2023group3/pull/152): In this pull request, I reviewed Simar's initialisation of the flutter project.
-* [#153](https://github.com/bounswe/bounswe2023group3/pull/153): In this pull request, I reviewed the deletion of /lib from .gitignore that is done by Simar.
-* [#154](https://github.com/bounswe/bounswe2023group3/pull/154): In this pull request, I reviewed the addition of lib folder that is completed by Simar.
-* [#178](https://github.com/bounswe/bounswe2023group3/pull/178): In this pull request, I reviewed Faruk's code for the welcome page.
-* [#211](https://github.com/bounswe/bounswe2023group3/pull/211): In this pull request, I implemented first version of forget password page and fixed it later due to forgetting adding the fixes I have done before.
-* [#226](https://github.com/bounswe/bounswe2023group3/pull/226): In this pull request, I implemented the first forget password page completely.
-* [#241](https://github.com/bounswe/bounswe2023group3/pull/241): In this pull request, I reviewed Simar's code for the logout implementation and the update on poll creation route.
-* [#250](https://github.com/bounswe/bounswe2023group3/pull/250): In this pull request, I implemented password verification and new password pages.
+* [#136](https://github.com/bounswe/bounswe2023group3/pull/136): In this pull request, I implemented moderator approvement screen. 
+* [#355](https://github.com/bounswe/bounswe2023group3/pull/355): In this pull request, I updated the text fields in the moderator approvement screen.
+* [#358](https://github.com/bounswe/bounswe2023group3/pull/358): In this pull request, I connected the moderator approvement screen to the backend .
+* [#361](https://github.com/bounswe/bounswe2023group3/pull/361): In this pull request, I reviewed the connection of moderator homepage to the backend that is completed by Simar.
+* [#416](https://github.com/bounswe/bounswe2023group3/pull/416): In this pull request, I reviewed Simar’s code for adding and reviewing necessary backend connections.
+* [#429](https://github.com/bounswe/bounswe2023group3/pull/429): In this pull request, I connected the moderator approvement screen to the app flow after the implementation of other moderator pages.
+* [#433](https://github.com/bounswe/bounswe2023group3/pull/433): In this pull request, I implemented the login page for moderators.
+* [#427](https://github.com/bounswe/bounswe2023group3/pull/427): In this pull request, I reviewed Faruk’s code for follow/unfollow, badge and poll lists implementation in the app.
+* [#437](https://github.com/bounswe/bounswe2023group3/pull/437): In this pull request, I reviewed Berke’s code for like implementation to show reactions to the polls.
 * [#251](https://github.com/bounswe/bounswe2023group3/pull/251): In this pull request, I implemented the e-mail verification page for sign up.
 * [#253](https://github.com/bounswe/bounswe2023group3/pull/253): In this pull request, I added the title to our welcome page.
 * [#260](https://github.com/bounswe/bounswe2023group3/pull/260): In this pull request, I, Simar and Faruk adjusted the color palette of our app.
