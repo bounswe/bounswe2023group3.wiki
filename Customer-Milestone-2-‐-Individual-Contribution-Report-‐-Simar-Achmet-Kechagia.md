@@ -23,8 +23,8 @@ For our project, I was a member of our mobile application development team. I ma
 * [#416](https://github.com/bounswe/bounswe2023group3/pull/416), [#438](https://github.com/bounswe/bounswe2023group3/pull/438), [#457](https://github.com/bounswe/bounswe2023group3/pull/457) : In these pull requests, I made the necessary backend calls to complete the moderators functionality as accepting or rejecting polls.
 * [#441](https://github.com/bounswe/bounswe2023group3/pull/441): In this pull request, I created a filter in the moderator homepage to allow the moderator to choose between viewing poll creation and poll settling requests. 
 * [#453](https://github.com/bounswe/bounswe2023group3/pull/453): In this pull request, I created a custom error widget that can be used to display errors to the user in a readable way.
-* [#473](https://github.com/bounswe/bounswe2023group3/pull/473), [#154](https://github.com/bounswe/bounswe2023group3/pull/235), [#185](https://github.com/bounswe/bounswe2023group3/pull/185): In this pull request, I implemented the comment submission functionality to the polls.
-* [#410](https://github.com/bounswe/bounswe2023group3/pull/410), [#236](https://github.com/bounswe/bounswe2023group3/pull/236): In these pull request, I reviewed Berke's code for fetching posts to the homepage. There were no conflicts. 
+* [#473](https://github.com/bounswe/bounswe2023group3/pull/473): In this pull request, I implemented the comment submission functionality to the polls.
+* [#410](https://github.com/bounswe/bounswe2023group3/pull/410): In this pull request, I reviewed Berke's code for fetching posts to the homepage. There were no conflicts. 
 * [#475](https://github.com/bounswe/bounswe2023group3/pull/475): In this pull request, I reviewed Baturhan's code for preparing the app to the release.
 * [#451](https://github.com/bounswe/bounswe2023group3/pull/451): In this pull request, I reviewed Berke's code for the approved filter implementation. There were no conflicts.
 * [#461](https://github.com/bounswe/bounswe2023group3/pull/461): In this pull request, I reviewed Baturhan's code that fixes some errors in settle request creations. 
