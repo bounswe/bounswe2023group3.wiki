@@ -45,12 +45,14 @@ I had a role in our project plan, and I helped create weekly issues in order to 
 
 
 ## Pull Requests
-- I updated the READ.ME of our project noting our former members. See the related PR [#156](https://github.com/bounswe/bounswe2023group3/pull/156).
-- I reviewed my team member Serra's work for the side bar component. See the related PR [#160](https://github.com/bounswe/bounswe2023group3/pull/160).
-- I reviewed my team member Serra's work for the Profile page and its components. See the related PR [#162](https://github.com/bounswe/bounswe2023group3/pull/162).
-- I implemented Welcome, Sign-Up, Login, Forget and Reset Password pages along with their designs. See the related PR [#220](https://github.com/bounswe/bounswe2023group3/pull/220).
-- I ensured and checked the necessary connections between all of the pages that I have created. See the related PR [#228](https://github.com/bounswe/bounswe2023group3/pull/228).
+- I reviewed my team member Serra's work for the poll component. See the related PR [#297](https://github.com/bounswe/bounswe2023group3/pull/297).
+- I reviewed my team member Serra's work for the poll filters. See the related PR [#402](https://github.com/bounswe/bounswe2023group3/pull/402).
+- I reviewed my team member Serra's work for the frontend application unit tests. See the related PR [#409](https://github.com/bounswe/bounswe2023group3/pull/409).
+- I implemented Poll View page along with its design. I also made overall design improvements. See the related PR [#332](https://github.com/bounswe/bounswe2023group3/pull/332).
+- I implemented Moderator Pending Views page along with its design. I also ensured reset password mechanism. See the related PR [#396](https://github.com/bounswe/bounswe2023group3/pull/396).
+- I implemented Moderator Login page along with its design. I also added app logo to all headers along with overall design improvements. See the related PR [#430](https://github.com/bounswe/bounswe2023group3/pull/430).
+- I revised our work according to Milestone 1 reviews we got before Milestone 2. I designed the FAQ section to be collapsable and added a picture that visualizes our user interface to newcomer users. See the related PR [#467](https://github.com/bounswe/bounswe2023group3/pull/467).
 - I reviewed my team member Serra's work for the additional improvements before Milestone 1. See the related PR [#245](https://github.com/bounswe/bounswe2023group3/pull/245).
-- I reviewed my team member Berk's work for connection between Frontend and Backend. See the related PR [#246](https://github.com/bounswe/bounswe2023group3/pull/246).
+- I reviewed my team member Serra's work for badges connection and following filter. See the related PR [#425](https://github.com/bounswe/bounswe2023group3/pull/425).
 
 
