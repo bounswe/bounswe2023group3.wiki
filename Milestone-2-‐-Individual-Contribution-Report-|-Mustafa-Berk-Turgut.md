@@ -1,5 +1,6 @@
 ## Member: Mustafa Berk Turgut
 
+Hi, I am Berk, a member of the frontend team of group 3. You can find more about me [here](https://github.com/bounswe/bounswe2023group3/wiki/About-Berk-Turgut).
 ***
 
 ## My Responsibilities
@@ -8,7 +9,8 @@
 - Attending group meetings.
 - Contributing to weekly and milestone reports.
 - Implementing prettier formatter and ensuring it through our development.
-- Implementing the user related back-end connections of the frontend part of our application.
+- Implementing the user related back-end connections and their corresponding data logic
+   - fetch user data
    - poll like
    - user follow
 
