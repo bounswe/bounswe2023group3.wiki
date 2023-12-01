@@ -39,6 +39,18 @@ Our project is about a platform where users open “polls” for the other users
 
 ### 1.2. Project Status
 Backend:
+- We implemented poll entity and necessary endpoints.
+- We implemented option entity and necessary endpoints.
+- We implemented user entity and necessary endpoints.
+- We implemented moderator entity and necessary endpoints.
+- We added ci/cd pipeline for deployment process.
+- We implemented like entity and necessary endpoints.
+- We implemented comment entity and necessary endpoints.
+- We added authentication functionality and create auth middleware.
+- We implemented badge entity and necessary endpoints.
+- We implemented tag entity and necessary endpoints.
+- We added unit tests.
+
 
 Frontend:
 - We implemented poll component and poll view page.
@@ -68,6 +80,11 @@ Mobile:
 
 ### 1.4 Changes and Future Plans
 Backend:
+- We will implement voting functionality.
+- We will implement ranking and leaderboard functionality.
+- We will enhance the fetching poll endpoints so that frontend and mobile will make flexible filtering on the data.
+- We will implement the feature of adding images to polls.
+
 
 Frontend:
 - Moderator data connections, actions and dependencies (approve and settle request) will be added.
