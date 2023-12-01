@@ -19,6 +19,12 @@ I am one of the members of Mobile team to develop the mobile application of our 
 [486](https://github.com/bounswe/bounswe2023group3/issues/486),
 
 ## [Pull Requests](https://github.com/bounswe/bounswe2023group3/pulls?q=is%3Apr+assignee%3Afarukyld)
-
+[418](https://github.com/bounswe/bounswe2023group3/pull/418),
+[422](https://github.com/bounswe/bounswe2023group3/pull/422),
+[427](https://github.com/bounswe/bounswe2023group3/pull/427),
+[455](https://github.com/bounswe/bounswe2023group3/pull/455),
+[464](https://github.com/bounswe/bounswe2023group3/pull/464),
+[476](https://github.com/bounswe/bounswe2023group3/pull/476),
+[488](https://github.com/bounswe/bounswe2023group3/pull/488),
 
 
