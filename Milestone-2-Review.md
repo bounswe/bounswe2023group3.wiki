@@ -93,7 +93,9 @@ Weekly reports were useful for us to keep track of our progress.
 
 - [Software Pre-Release]()
    - You can see our deployed frontend [here](http://13.49.224.117:8000/).
+   - here is our [apk](https://github.com/bounswe/bounswe2023group3/releases/download/customer-milestone-2/app-release.apk). 
 
+   
 ***
 
 ## 3. Software Requirements Status
