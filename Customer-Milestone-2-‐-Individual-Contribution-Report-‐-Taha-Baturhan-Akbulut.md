@@ -27,7 +27,7 @@ I added logo of the app and changed app’s name. [#472](https://github.com/boun
 * 
 
 ## Pull requests: 
-* [#136](https://github.com/bounswe/bounswe2023group3/pull/136): In this pull request, I implemented moderator approvement screen. 
+* [#314](https://github.com/bounswe/bounswe2023group3/pull/314): In this pull request, I implemented moderator approvement screen. 
 * [#355](https://github.com/bounswe/bounswe2023group3/pull/355): In this pull request, I updated the text fields in the moderator approvement screen.
 * [#358](https://github.com/bounswe/bounswe2023group3/pull/358): In this pull request, I connected the moderator approvement screen to the backend .
 * [#361](https://github.com/bounswe/bounswe2023group3/pull/361): In this pull request, I reviewed the connection of moderator homepage to the backend that is completed by Simar.
@@ -44,6 +44,8 @@ I added logo of the app and changed app’s name. [#472](https://github.com/boun
 * [#453](https://github.com/bounswe/bounswe2023group3/pull/453): In this pull request, I reviewed Simar’s code for custom error widget.
 * [#455](https://github.com/bounswe/bounswe2023group3/pull/455): In this pull request, I reviewed Faruk’s code for improvements in profile page.
 * [#457](https://github.com/bounswe/bounswe2023group3/pull/457): In this pull request, I reviewed Simar’s code for the bug in response status code.
-* [#459](https://github.com/bounswe/bounswe2023group3/pull/459): In this pull request, I reviewed Simar’s code for adding onPressed action to the custom error widget.
-* [#453](https://github.com/bounswe/bounswe2023group3/pull/453): In this pull request, I reviewed Simar’s code for custom error widget.
-* [#453](https://github.com/bounswe/bounswe2023group3/pull/453): In this pull request, I reviewed Simar’s code for custom error widget.
+* [#461](https://github.com/bounswe/bounswe2023group3/pull/461): In this pull request, I fixed a problem in the three dots button.
+* [#464](https://github.com/bounswe/bounswe2023group3/pull/464): In this pull request, I reviewed Faruk’s code for returning empty list for voted polls.
+* [#465](https://github.com/bounswe/bounswe2023group3/pull/465): In this pull request, I fixed sidebar home button for moderators.
+* [#469](https://github.com/bounswe/bounswe2023group3/pull/469): In this pull request, I fixed sidebar home button for users.
+* [#475](https://github.com/bounswe/bounswe2023group3/pull/475): In this pull request, I added the logo to our mobile apl and changed the app’s name from default to “Poll’Up”
