@@ -9,6 +9,8 @@
 - Contributing to weekly and milestone reports.
 - Implementing prettier formatter and ensuring it through our development.
 - Implementing the user related back-end connections of the frontend part of our application.
+   - poll like
+   - user follow
 
 ## My Main Contributions
 - I described to the frontend team how to apply the prettier formater via command prompt / IDE.
