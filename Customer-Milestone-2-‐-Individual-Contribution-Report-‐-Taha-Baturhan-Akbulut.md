@@ -24,7 +24,7 @@ I added logo of the app and changed app’s name. [#472](https://github.com/boun
 
 
 ### Management-related significant issues:
-* 
+* I've consistently engaged in lab group meetings, contributing my ideas to our project. Furthermore, with the extra sessions we arranged with our mobile application team, we improved our product and offered support to each other.
 
 ## Pull requests: 
 * [#314](https://github.com/bounswe/bounswe2023group3/pull/314): In this pull request, I implemented moderator approvement screen. 
