@@ -24,13 +24,7 @@ I added logo of the app and changed app’s name. [#472](https://github.com/boun
 
 
 ### Management-related significant issues:
-* Together with our team, I reviewed our project's requirements. We then made some changes to the use case, sequence, and class diagrams. [#117](https://github.com/bounswe/bounswe2023group3/issues/117), [#137](https://github.com/bounswe/bounswe2023group3/issues/137), [#139](https://github.com/bounswe/bounswe2023group3/issues/139), [#140](https://github.com/bounswe/bounswe2023group3/issues/140)
-* I highly contributed to our project plan as well. I took part in the preparation of the roadmap  and RAM of our project. [#118](https://github.com/bounswe/bounswe2023group3/issues/118), [#119](https://github.com/bounswe/bounswe2023group3/issues/119)
-* I added my about me page to the wiki.[#120](https://github.com/bounswe/bounswe2023group3/issues/120)
-* Together with the mobile development team, we chose the tech stack that we are going to use and did some research about it to get familiar with it before starting the development process. [#123](https://github.com/bounswe/bounswe2023group3/issues/123)
-* I did research on flutter and studied a lot to get familiar with it before starting development. [#128](https://github.com/bounswe/bounswe2023group3/issues/128)
-* Together with Simar, we prepared the Customer Milestone 1 release. [#269](https://github.com/bounswe/bounswe2023group3/issues/269)
-* I've actively participated in all lab group meetings except one, offering my ideas for our project. For the week that I missed, I was one of the biggest contributors that week. Additionally, we organized additional sessions with our mobile application team to collaborate and provide mutual assistance. 
+* 
 
 ## Pull requests: 
 * [#136](https://github.com/bounswe/bounswe2023group3/pull/136): In this pull request, updated README.md to add myself as a new member.
