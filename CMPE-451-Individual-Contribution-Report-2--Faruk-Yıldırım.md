@@ -6,9 +6,9 @@ Hello, I am [Faruk ](https://github.com/bounswe/bounswe2023group3/wiki/About-Far
 I am one of the members of Mobile team to develop the mobile application of our project.
 
 
-### [Code-Related Significant Issues](https://github.com/bounswe/bounswe2023group3/issues?q=assignee%3Afarukyld)
+here my [Code-Related Significant Issues](https://github.com/bounswe/bounswe2023group3/issues?q=assignee%3Afarukyld)
 
-## [Pull Requests](https://github.com/bounswe/bounswe2023group3/pulls?q=is%3Apr+assignee%3Afarukyld)
+and [Pull Requests](https://github.com/bounswe/bounswe2023group3/pulls?q=is%3Apr+assignee%3Afarukyld)
 
 
 
