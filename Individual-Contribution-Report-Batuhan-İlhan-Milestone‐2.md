@@ -34,14 +34,17 @@ within the scope of this issue [#310](https://github.com/bounswe/bounswe2023grou
 * I contributed to lab reports.
 
 ## Pull requests:
-* (https://github.com/bounswe/bounswe2023group3/pull/257)
-* (https://github.com/bounswe/bounswe2023group3/pull/257)
-* (https://github.com/bounswe/bounswe2023group3/pull/257)
-* (https://github.com/bounswe/bounswe2023group3/pull/257)
-* (https://github.com/bounswe/bounswe2023group3/pull/257)
-* (https://github.com/bounswe/bounswe2023group3/pull/257)
-* (https://github.com/bounswe/bounswe2023group3/pull/257)
-* (https://github.com/bounswe/bounswe2023group3/pull/257)
-* (https://github.com/bounswe/bounswe2023group3/pull/257)
+* [Creating follow relations on database](https://github.com/bounswe/bounswe2023group3/pull/306)
+* [Creating follow and unfollow endpoints](https://github.com/bounswe/bounswe2023group3/pull/307)
+* [Creating moderator entity](https://github.com/bounswe/bounswe2023group3/pull/340)
+* [Creating register and verify endpoints for moderator](https://github.com/bounswe/bounswe2023group3/pull/345)
+* [Creating approve-disapprove endpoints for pending poll requests](https://github.com/bounswe/bounswe2023group3/pull/360)
+* [Adding authentication to follow endpoints](https://github.com/bounswe/bounswe2023group3/pull/362)
+* [Reading environment variables and adding .env file ](https://github.com/bounswe/bounswe2023group3/pull/407)
+* [Fixing approve status bug of polls](https://github.com/bounswe/bounswe2023group3/pull/408)
+* [Creating the like entity and endpoints for liking, removing liking, and fetching the users that liked a poll](https://github.com/bounswe/bounswe2023group3/pull/413)
+* [Fixing follow endpoint bug](https://github.com/bounswe/bounswe2023group3/pull/415)
+* [Adding api responses for swagger documentation](https://github.com/bounswe/bounswe2023group3/pull/417)
+* [Creating the comment entity and endpoints for making comment, removing an existing comments, and fetching the users that made comment on a poll](https://github.com/bounswe/bounswe2023group3/pull/426)
 
 
