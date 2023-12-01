@@ -8,6 +8,7 @@ Hi, I am Berk, a member of the frontend team of group 3. You can find more about
 - Maintaining and contributing to our wiki page.
 - Attending group meetings.
 - Contributing to weekly and milestone reports.
+- Reviewing our work before milestone 2 and presentation preperation.
 - Implementing prettier formatter and ensuring it through our development.
 - Implementing the user related back-end connections and their corresponding data logic
    - fetch user data
@@ -16,7 +17,8 @@ Hi, I am Berk, a member of the frontend team of group 3. You can find more about
 
 ## My Main Contributions
 - I described to the frontend team how to apply the prettier formater via command prompt / IDE.
-- I helped build the customer scenario for Milestone 2 demo with Alp and Serra. 
+- I helped build the customer scenario for Milestone 2 demo with Alp and Serra.
+- I designed a reusable coding structure where user-related backend endpoints are called in services/user-service folder. 
 - I held communication with Simar from the mobile team to ensure a cohesive scenario for the demo.
 
 ### Code Related Significant Issues
