@@ -18,7 +18,7 @@ I am one of the members of Mobile team to develop the mobile application of our 
 [466](https://github.com/bounswe/bounswe2023group3/issues/466),
 [486](https://github.com/bounswe/bounswe2023group3/issues/486),
 
-## Pull Requests
+## [Pull Requests](https://github.com/bounswe/bounswe2023group3/pulls?q=is%3Apr+assignee%3Afarukyld)
 
 
 
