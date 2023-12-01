@@ -55,6 +55,13 @@ Frontend:
 - We connected our app to the backend and provided the data connections.
 
 Mobile:
+- we have moderator login page. a moderator can authenticate himself.
+- we have moderator approval page, in which moderator can approve or disaprove a poll creation request
+- we have moderator home page. a moderator can see pending poll creation requests.
+- we have profile page, a user can see his or some other's created/liked/voted polls
+- we have home page, user's can see active/settled polls.
+- we have comment (partially functioning) and like functionalities.
+- we have search page (partially implemented)
 
 ### 1.3 Customer Feedback and Reflections
 
