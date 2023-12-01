@@ -62,6 +62,7 @@ Mobile:
 - we have home page, user's can see active/settled polls.
 - we have comment (partially functioning) and like functionalities.
 - we have search page (partially implemented)
+- we have poll settle request page, in which a user can send a settle request consisting of a result (correct option) and a reference to confirm the result.
 
 ### 1.3 Customer Feedback and Reflections
 
