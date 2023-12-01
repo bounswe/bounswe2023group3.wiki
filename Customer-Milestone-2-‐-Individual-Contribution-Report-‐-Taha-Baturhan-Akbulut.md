@@ -36,8 +36,14 @@ I added logo of the app and changed app’s name. [#472](https://github.com/boun
 * [#433](https://github.com/bounswe/bounswe2023group3/pull/433): In this pull request, I implemented the login page for moderators.
 * [#427](https://github.com/bounswe/bounswe2023group3/pull/427): In this pull request, I reviewed Faruk’s code for follow/unfollow, badge and poll lists implementation in the app.
 * [#437](https://github.com/bounswe/bounswe2023group3/pull/437): In this pull request, I reviewed Berke’s code for like implementation to show reactions to the polls.
-* [#251](https://github.com/bounswe/bounswe2023group3/pull/251): In this pull request, I implemented the e-mail verification page for sign up.
-* [#253](https://github.com/bounswe/bounswe2023group3/pull/253): In this pull request, I added the title to our welcome page.
-* [#260](https://github.com/bounswe/bounswe2023group3/pull/260): In this pull request, I, Simar and Faruk adjusted the color palette of our app.
-* [#262](https://github.com/bounswe/bounswe2023group3/pull/262): In this pull request, I edited the AndroidManifest.xml file for fixing deployment issue.
-* [#268](https://github.com/bounswe/bounswe2023group3/pull/268): In this pull request, I connected the password reset code to the new backend API.
+* [#438](https://github.com/bounswe/bounswe2023group3/pull/438): In this pull request, I fixed some errors in the backend calls.
+* [#442](https://github.com/bounswe/bounswe2023group3/pull/442): In this pull request, I reviewed the settled app implementation of Berke.
+* [#443](https://github.com/bounswe/bounswe2023group3/pull/443): In this pull request, I created the request page for settling a poll.
+* [#446](https://github.com/bounswe/bounswe2023group3/pull/446): In this pull request, I fixed the bugs in home page and moderator login. Besides, I deleted an extra api class.
+* [#452](https://github.com/bounswe/bounswe2023group3/pull/452): In this pull request, I fixed some problems in signup, forget password pages and implemented snack bars for these scenes.
+* [#453](https://github.com/bounswe/bounswe2023group3/pull/453): In this pull request, I reviewed Simar’s code for custom error widget.
+* [#455](https://github.com/bounswe/bounswe2023group3/pull/455): In this pull request, I reviewed Faruk’s code for improvements in profile page.
+* [#457](https://github.com/bounswe/bounswe2023group3/pull/457): In this pull request, I reviewed Simar’s code for the bug in response status code.
+* [#459](https://github.com/bounswe/bounswe2023group3/pull/459): In this pull request, I reviewed Simar’s code for adding onPressed action to the custom error widget.
+* [#453](https://github.com/bounswe/bounswe2023group3/pull/453): In this pull request, I reviewed Simar’s code for custom error widget.
+* [#453](https://github.com/bounswe/bounswe2023group3/pull/453): In this pull request, I reviewed Simar’s code for custom error widget.
