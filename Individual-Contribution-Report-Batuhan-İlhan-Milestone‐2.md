@@ -32,6 +32,7 @@ within the scope of this issue [#310](https://github.com/bounswe/bounswe2023grou
 * I kept in touch with frontend and mobile teams to ensure that we satisfy their needs.
 * I tried to give useful feedbacks in code reviews.
 * I contributed to lab reports.
+* I added to .env file to make deployment process more smooth.
 
 ## Pull requests:
 * [Creating follow relations on database](https://github.com/bounswe/bounswe2023group3/pull/306)
