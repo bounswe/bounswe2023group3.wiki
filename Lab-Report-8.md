@@ -58,7 +58,7 @@
 | Implement apply for moderator page | [#537](https://github.com/bounswe/bounswe2023group3/issues/537) | FE/Beyza | 12.12.2023 | 1.5hr |
 | Improve design for settled polls | [#538](https://github.com/bounswe/bounswe2023group3/issues/538) | FE/Beyza | 12.12.2023 | 2hr |
 | Implement poll vote | [#535](https://github.com/bounswe/bounswe2023group3/issues/535) | FE/Berk | 12.12.2023 | 2h |
-| Implementing highlight for poll filter buttons | [#517](https://github.com/bounswe/bounswe2023group3/issues/517) | FE/Berk | 12.12.2023 | 0h30 |
+| Implementing highlight for poll filter buttons | [#517](https://github.com/bounswe/bounswe2023group3/issues/517) | FE/Berk | 12.12.2023 | 0.5hr |
 | Implementing modify tags & moderator feedback for moderator | [#516](https://github.com/bounswe/bounswe2023group3/issues/516) | FE/Berk | 12.12.2023 | 3h |
 | Semantic Search | [#520](https://github.com/bounswe/bounswe2023group3/issues/520) | BE/Batuhan Çetin | 12.12.2023 | 3hr |
 | Change Password | [#518](https://github.com/bounswe/bounswe2023group3/issues/518) | BE/Batuhan Çetin | 10.12.2023 | 1hr |
