@@ -44,7 +44,17 @@
 
 ## Your plans for the next week
 | Description | Issue | Assignee | Due | Estimated Duration |
-| --- | --- | --- | --- | --- |
+| Semantic Search | [#520](https://github.com/bounswe/bounswe2023group3/issues/520) | BE/Batuhan Çetin | 12.12.2023 | 3hr |
+| Change Password | [#518](https://github.com/bounswe/bounswe2023group3/issues/518) | BE/Batuhan Çetin | 10.12.2023 | 1hr |
+| Annotation | --- | BE/Alp Tuna | 12.12.2023 | 3hr |
+| Adding isLikedByMe to fetch poll endpoints | --- | BE/Alp Tuna | 12.12.2023 | 1hr |
+| Vote | --- | BE/Batuhan İlhan | 12.12.2023 | 2hr |
+| Create Poll Request Moderator Feedback | --- | BE/Batuhan İlhan | 12.12.2023 | 1hr |
+| Settle Poll Request Moderator Feedback | --- | BE/Batuhan İlhan | 12.12.2023 | 1hr |
+
+
+
+
 
 
 ## Risks
