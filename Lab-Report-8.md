@@ -50,7 +50,7 @@
 
 
 ## Planned vs. Actual
-- The frontend team opened an [issue](https://github.com/bounswe/bounswe2023group3/issues/489) for our plans after our milestone 2 review, and added [popup options for the poll](https://github.com/bounswe/bounswe2023group3/pull/494).
+- The frontend team opened an [issue](https://github.com/bounswe/bounswe2023group3/issues/489) for our plans after our milestone 2 review.
 
 ## Your plans for the next week
 | Description | Issue | Assignee | Due | Estimated Duration |
@@ -80,14 +80,12 @@
 | Like dislike mechanism | [#522](https://github.com/bounswe/bounswe2023group3/issues/522) | MT/Berke | 12.12.2023 | 1.5hr |
 | Revise your your project plan | [#536](https://github.com/bounswe/bounswe2023group3/issues/536) | Everyone | 12.12.2023 | 3hr |
 
-## Risks
-
-
 ## Participants
 - [Ali Üçer](https://github.com/bounswe/bounswe2023group3/wiki/About-Ali-%C3%9C%C3%A7er)
 - [Alp Tuna](https://github.com/bounswe/bounswe2023group3/wiki/About-Alp-Tuna) (Communicator)
 - [Batuhan Çetin](https://github.com/bounswe/bounswe2023group3/wiki/About-Batuhan-%C3%87etin)
 - [Beyza Akçınar](https://github.com/bounswe/bounswe2023group3/wiki/About-Beyza-Ak%C3%A7%C4%B1nar)
+- [Faruk Yıldırım](https://github.com/bounswe/bounswe2023group3/wiki/About-Faruk-Y%C4%B1ld%C4%B1r%C4%B1m)
 - [Hatice Serra Hakyemez](https://github.com/bounswe/bounswe2023group3/wiki/About-Hatice-Serra-Hakyemez)
 - [Muhammet Batuhan İlhan](https://github.com/bounswe/bounswe2023group3/wiki/About-Muhammet-Batuhan-%C4%B0lhan)
 - [Simar Achmet Kechagia](https://github.com/bounswe/bounswe2023group3/wiki/About-Simar-Achmet-Kechagia)
