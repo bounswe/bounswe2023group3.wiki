@@ -58,6 +58,7 @@
 | Vote Functionality | --- | BE/Batuhan İlhan | 12.12.2023 | 2hr |
 | Create Poll Request Moderator Feedback | --- | BE/Batuhan İlhan | 12.12.2023 | 1hr |
 | Settle Poll Request Moderator Feedback | --- | BE/Batuhan İlhan | 12.12.2023 | 1hr |
+| Enable user to make multiple comments on polls | --- | BE/Batuhan İlhan | 12.12.2023 | 1hr |
 | Create voting mechanism | [521](https://github.com/bounswe/bounswe2023group3/issues/521) | MT Baturhan | 12.12.2023 | 3h |
 | Moderator settle poll mechanism | [519](https://github.com/bounswe/bounswe2023group3/issues/519) | MT Simar | 12.12.2023 | 2.5h |
 | Fix comment bug | [524](https://github.com/bounswe/bounswe2023group3/issues/524) | MT Faruk | 12.12.2023 | 1h |
