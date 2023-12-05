@@ -8,15 +8,15 @@
 ## What was planned for the week? How did it go?
 | Description | Issue | Assignee | Due | PR | Estimated Duration | Actual Duration |
 | --- | --- | --- | --- | --- | --- | --- |
-| Implement Poll Lists According to Filter | [#375](https://github.com/bounswe/bounswe2023group3/issues/375) | FE/Serra | 26.11.2023 | --- | 1.5hr | --- |
-| Implement Detailed Tag Page | [#279](https://github.com/bounswe/bounswe2023group3/issues/279) | FE/Serra | 26.11.2023 | --- | 1.5hr | --- |
-| Deploy Frontend | [#376](https://github.com/bounswe/bounswe2023group3/issues/376) | FE/Serra, FE/Beyza, BE/Batuhan | 26.11.2023 | --- | 1.5hr | --- |
-| Add Logo | [#374](https://github.com/bounswe/bounswe2023group3/issues/374)| FE/Beyza | 26.11.2023 | --- | 1.5hr | --- |
-| Implement Interact with Poll and Follow Mechanisms | [#387](https://github.com/bounswe/bounswe2023group3/issues/387) | FE/Berk | 26.11.2023 | --- | 1.5hr | --- |
+| Implement Poll Lists According to Filter | [#375](https://github.com/bounswe/bounswe2023group3/issues/375) | FE/Serra | 26.11.2023 | [440](https://github.com/bounswe/bounswe2023group3/pull/440), [425](https://github.com/bounswe/bounswe2023group3/pull/425), [402](https://github.com/bounswe/bounswe2023group3/pull/402) | 1.5hr | 1.5hr |
+| Implement Detailed Tag Page | [#279](https://github.com/bounswe/bounswe2023group3/issues/279) | FE/Serra | 26.11.2023 | --- | 1.5hr | 1hr |
+| Deploy Frontend | [#376](https://github.com/bounswe/bounswe2023group3/issues/376) | FE/Serra, FE/Beyza, BE/Batuhan | 26.11.2023 | [376](https://github.com/bounswe/bounswe2023group3/issues/376) | 1.5hr | 1.5hr |
+| Add Logo | [#374](https://github.com/bounswe/bounswe2023group3/issues/374)| FE/Beyza | 26.11.2023 | [430](https://github.com/bounswe/bounswe2023group3/pull/430) | 1.5hr | 0.5hr |
+| Implement Interact with Poll and Follow Mechanisms | [#387](https://github.com/bounswe/bounswe2023group3/issues/387) | FE/Berk | 26.11.2023 | [444](https://github.com/bounswe/bounswe2023group3/pull/444) | 1.5hr | 2hr |
 | Implement User Connections | [#399](https://github.com/bounswe/bounswe2023group3/issues/387) | FE/Berk | 26.11.2023 | --- | 2hr | --- |
-| Implement Moderator Data Connections | [#377](https://github.com/bounswe/bounswe2023group3/issues/377) | FE/Beyza | 26.11.2023 | --- | 1.5hr | --- |
-| Implement Verification Page | [#392](https://github.com/bounswe/bounswe2023group3/issues/392) | FE/Ali | 26.11.2023 | --- | 1.5hr | --- |
-| Implement Unit Tests | [#398](https://github.com/bounswe/bounswe2023group3/issues/398) | FE Team | 26.11.2023 | --- | 1.5hr | --- |
+| Implement Moderator Data Connections | [#377](https://github.com/bounswe/bounswe2023group3/issues/377) | FE/Beyza | 26.11.2023 | [430](https://github.com/bounswe/bounswe2023group3/pull/430) | 1.5hr | 1.5hr |
+| Implement Verification Page | [#392](https://github.com/bounswe/bounswe2023group3/issues/392) | FE/Ali | 26.11.2023 | [479](https://github.com/bounswe/bounswe2023group3/pull/479) | 1.5hr | 1.5hr |
+| Implement Unit Tests | [#398](https://github.com/bounswe/bounswe2023group3/issues/398) | FE Team | 26.11.2023 | [409](https://github.com/bounswe/bounswe2023group3/pull/409) | 1.5hr | 2hr |
 | Like Functionality | [#388](https://github.com/bounswe/bounswe2023group3/issues/388) | BE/Batuhan İlhan | 27.11.2023 | --- | 2hr | --- |
 | Comment Functionality | [#389](https://github.com/bounswe/bounswe2023group3/issues/389)| BE/Batuhan İlhan | 27.11.2023 | --- | 2hr | --- |
 | Add .env file | [#390](https://github.com/bounswe/bounswe2023group3/issues/390) | BE/Batuhan İlhan | 26.11.2023 | --- | 1hr | --- |
