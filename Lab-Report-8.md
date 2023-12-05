@@ -45,9 +45,9 @@
 ## Your plans for the next week
 | Description | Issue | Assignee | Due | Estimated Duration |
 | --- | --- | --- | --- | --- |
-| Edit profile options | --- | FE/Serra | 12.12.2023 | 1hr |
-| Change password | --- | FE/Serra | 12.12.2023 | 1hr |
-| Reports polls/users | --- | FE/Serra | 12.12.2023 | 2hr |
+| Implement edit profile options | [#525](https://github.com/bounswe/bounswe2023group3/issues/525) | FE/Serra | 12.12.2023 | 1hr |
+| Add change password to settings | [#526](https://github.com/bounswe/bounswe2023group3/issues/526) | FE/Serra | 12.12.2023 | 1hr |
+| Implement report polls/users | [#527](https://github.com/bounswe/bounswe2023group3/issues/527) | FE/Serra | 12.12.2023 | 2hr |
 | Semantic Search | [#520](https://github.com/bounswe/bounswe2023group3/issues/520) | BE/Batuhan Çetin | 12.12.2023 | 3hr |
 | Change Password | [#518](https://github.com/bounswe/bounswe2023group3/issues/518) | BE/Batuhan Çetin | 10.12.2023 | 1hr |
 | Annotation | --- | BE/Alp Tuna | 12.12.2023 | 3hr |
@@ -55,10 +55,6 @@
 | Vote Functionality | --- | BE/Batuhan İlhan | 12.12.2023 | 2hr |
 | Create Poll Request Moderator Feedback | --- | BE/Batuhan İlhan | 12.12.2023 | 1hr |
 | Settle Poll Request Moderator Feedback | --- | BE/Batuhan İlhan | 12.12.2023 | 1hr |
-
-
-
-
 
 
 ## Risks
