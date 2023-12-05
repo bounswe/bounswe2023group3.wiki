@@ -32,10 +32,13 @@
 | Update User Fields Endpoint | [#500](https://github.com/bounswe/bounswe2023group3/issues/500) | BE/Batuhan Çetin | 04.12.2023 | [#501](https://github.com/bounswe/bounswe2023group3/pull/501) | 1hr | 1hr |
 | Duration of authentication tokens | [#508](https://github.com/bounswe/bounswe2023group3/issues/508) | BE/Batuhan Çetin | 04.12.2023 | [#510](https://github.com/bounswe/bounswe2023group3/pull/510) | 0.5hr | 0.5hr |
 | Report and ban functionality | [#509](https://github.com/bounswe/bounswe2023group3/issues/509) | BE/Batuhan Çetin | 04.12.2023 | [#515](https://github.com/bounswe/bounswe2023group3/pull/515) | 2hr | 2hr |
-| Poll Unit Tests | [#393](https://github.com/bounswe/bounswe2023group3/issues/393) | BE/Alp Tuna | 27.11.2023 | --- | 3hr | --- |
-| User Unit Tests | [#394](https://github.com/bounswe/bounswe2023group3/issues/394) | BE/Alp Tuna | 27.11.2023 | --- | 1.5hr | --- |
-| Moderator Unit Tests | [#395](https://github.com/bounswe/bounswe2023group3/issues/395) | BE/Alp Tuna | 27.11.2023 | --- | 1.5hr | --- |
-| Extending Filtering of Poll | [#397](https://github.com/bounswe/bounswe2023group3/issues/397) | BE/Alp Tuna | 26.11.2023 | --- | 2hr | --- |
+| Poll Unit Tests | [#393](https://github.com/bounswe/bounswe2023group3/issues/393) | BE/Alp Tuna | 27.11.2023 | [#478](https://github.com/bounswe/bounswe2023group3/pull/478)  | 3hr | 3hr |
+| User Unit Tests | [#394](https://github.com/bounswe/bounswe2023group3/issues/394) | BE/Alp Tuna | 27.11.2023 | [#480](https://github.com/bounswe/bounswe2023group3/pull/480)  | 1.5hr | 2hr |
+| Moderator Unit Tests | [#395](https://github.com/bounswe/bounswe2023group3/issues/395) | BE/Alp Tuna | 27.11.2023 | [#481](https://github.com/bounswe/bounswe2023group3/pull/481)  | 1.5hr | 1.5hr |
+| Extending Filtering of Poll | [#397](https://github.com/bounswe/bounswe2023group3/issues/397) | BE/Alp Tuna | 26.11.2023 | [#423](https://github.com/bounswe/bounswe2023group3/pull/423)  | 2hr | 1.5hr |
+| Return only approved polls based on a query parameter | [#498](https://github.com/bounswe/bounswe2023group3/issues/498) | BE/Alp tUNA| 04.12.2023 | [#515](https://github.com/bounswe/bounswe2023group3/pull/515) | 2hr | 2hr |
+| Add tag filtering to polls | [#499](https://github.com/bounswe/bounswe2023group3/issues/499) | BE/Alp Tuna | 04.12.2023 | [#504](https://github.com/bounswe/bounswe2023group3/pull/504) | 2hr | 2hr |
+| Add sorting option to fetching polls | [#505](https://github.com/bounswe/bounswe2023group3/issues/505) | BE/Alp Tuna | 04.12.2023 | [#512](https://github.com/bounswe/bounswe2023group3/pull/512) | 2hr | 2hr |
 | Create Request Page for Settling Polls | [#373](https://github.com/bounswe/bounswe2023group3/issues/373) | MT/Baturhan | 27.11.2023 | [#443](https://github.com/bounswe/bounswe2023group3/pull/443) | 3hr | 3hr |
 | Moderator Login Page | [#372](https://github.com/bounswe/bounswe2023group3/issues/372) | MT/Baturhan | 27.11.2023 | [#433](https://github.com/bounswe/bounswe2023group3/pull/433) | 2hr | 2.5hr |
 | Connecting Necessary Endpoints of the Profile Page | [#371](https://github.com/bounswe/bounswe2023group3/issues/371) | MT/Faruk | 27.11.2023 | [#427](https://github.com/bounswe/bounswe2023group3/pull/427) | 2hr | 2.5hr |
