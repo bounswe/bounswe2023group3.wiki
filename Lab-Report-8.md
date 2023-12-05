@@ -21,11 +21,11 @@
 | Comment Functionality | [#389](https://github.com/bounswe/bounswe2023group3/issues/389)| BE/Batuhan İlhan | 27.11.2023 | --- | 2hr | --- |
 | Add .env file | [#390](https://github.com/bounswe/bounswe2023group3/issues/390) | BE/Batuhan İlhan | 26.11.2023 | --- | 1hr | --- |
 | Fixing of approve status | [#391](https://github.com/bounswe/bounswe2023group3/issues/391)| BE/Batuhan İlhan | 26.11.2023 | --- | 1hr | --- |
-| Badge Entity | [#363](https://github.com/bounswe/bounswe2023group3/issues/363) | BE/Batuhan Çetin | 25.11.2023 | --- | 1hr | 1hr |
-| Moderator Login | [#364](https://github.com/bounswe/bounswe2023group3/issues/364) | BE/Batuhan Çetin | 24.11.2023 | --- | 1hr | 1hr |
-| Settle Poll | [#366](https://github.com/bounswe/bounswe2023group3/issues/366) | BE/Batuhan Çetin | 27.11.2023 | --- | 2.5hr | 2.5hr |
-| Refactor codebase and fix all bugs on endpoints | [#367](https://github.com/bounswe/bounswe2023group3/issues/367) | BE/Batuhan Çetin | 27.11.2023 | --- | 2.5hr | 3hr |
-| Get User by Username Endpoint | [#380](https://github.com/bounswe/bounswe2023group3/issues/380) | BE/Batuhan Çetin | 24.11.2023 | --- | 0.5hr | 0.5hr |
+| Badge Entity | [#363](https://github.com/bounswe/bounswe2023group3/issues/363) | BE/Batuhan Çetin | 25.11.2023 | [#379](https://github.com/bounswe/bounswe2023group3/pull/379) | 1hr | 1hr |
+| Moderator Login | [#364](https://github.com/bounswe/bounswe2023group3/issues/364) | BE/Batuhan Çetin | 24.11.2023 | [#378](https://github.com/bounswe/bounswe2023group3/pull/378) | 1hr | 1hr |
+| Settle Poll | [#366](https://github.com/bounswe/bounswe2023group3/issues/366) | BE/Batuhan Çetin | 27.11.2023 | [#406](https://github.com/bounswe/bounswe2023group3/pull/406) | 2.5hr | 2.5hr |
+| Refactor codebase and fix all bugs on endpoints | [#367](https://github.com/bounswe/bounswe2023group3/issues/367) | BE/Batuhan Çetin | 27.11.2023 | [#382](https://github.com/bounswe/bounswe2023group3/pull/382), [#403](https://github.com/bounswe/bounswe2023group3/pull/403) | 2.5hr | 3hr |
+| Get User by Username Endpoint | [#380](https://github.com/bounswe/bounswe2023group3/issues/380) | BE/Batuhan Çetin | 24.11.2023 | [#501](https://github.com/bounswe/bounswe2023group3/pull/501) | 0.5hr | 0.5hr |
 | Poll Unit Tests | [#393](https://github.com/bounswe/bounswe2023group3/issues/393) | BE/Alp Tuna | 27.11.2023 | --- | 3hr | --- |
 | User Unit Tests | [#394](https://github.com/bounswe/bounswe2023group3/issues/394) | BE/Alp Tuna | 27.11.2023 | --- | 1.5hr | --- |
 | Moderator Unit Tests | [#395](https://github.com/bounswe/bounswe2023group3/issues/395) | BE/Alp Tuna | 27.11.2023 | --- | 1.5hr | --- |
