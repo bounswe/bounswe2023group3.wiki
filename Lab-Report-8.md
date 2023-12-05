@@ -1,0 +1,59 @@
+# Project Development Weekly Progress Report 8
+**Team Name:** Group 3 - Prediction Poll  
+**Date:** 5.12.2023
+
+## Progress Summary
+**Last two weeks**, **Looking ahead to the next week**,
+
+## What was planned for the week? How did it go?
+| Description | Issue | Assignee | Due | PR | Estimated Duration | Actual Duration |
+| --- | --- | --- | --- | --- | --- | --- |
+| Implement Poll Lists According to Filter | [#375](https://github.com/bounswe/bounswe2023group3/issues/375) | FE/Serra | 26.11.2023 | --- | 1.5hr | --- |
+| Implement Detailed Tag Page | [#279](https://github.com/bounswe/bounswe2023group3/issues/279) | FE/Serra | 26.11.2023 | --- | 1.5hr | --- |
+| Deploy Frontend | [#376](https://github.com/bounswe/bounswe2023group3/issues/376) | FE/Serra, FE/Beyza, BE/Batuhan | 26.11.2023 | --- | 1.5hr | --- |
+| Add Logo | [#374](https://github.com/bounswe/bounswe2023group3/issues/374)| FE/Beyza | 26.11.2023 | --- | 1.5hr | --- |
+| Implement Interact with Poll and Follow Mechanisms | [#387](https://github.com/bounswe/bounswe2023group3/issues/387) | FE/Berk | 26.11.2023 | --- | 1.5hr | --- |
+| Implement User Connections | [#399](https://github.com/bounswe/bounswe2023group3/issues/387) | FE/Berk | 26.11.2023 | --- | 2hr | --- |
+| Implement Moderator Data Connections | [#377](https://github.com/bounswe/bounswe2023group3/issues/377) | FE/Beyza | 26.11.2023 | --- | 1.5hr | --- |
+| Implement Verification Page | [#392](https://github.com/bounswe/bounswe2023group3/issues/392) | FE/Ali | 26.11.2023 | --- | 1.5hr | --- |
+| Implement Unit Tests | [#398](https://github.com/bounswe/bounswe2023group3/issues/398) | FE Team | 26.11.2023 | --- | 1.5hr | --- |
+| Like Functionality | [#388](https://github.com/bounswe/bounswe2023group3/issues/388) | BE/Batuhan İlhan | 27.11.2023 | --- | 2hr | --- |
+| Comment Functionality | [#389](https://github.com/bounswe/bounswe2023group3/issues/389)| BE/Batuhan İlhan | 27.11.2023 | --- | 2hr | --- |
+| Add .env file | [#390](https://github.com/bounswe/bounswe2023group3/issues/390) | BE/Batuhan İlhan | 26.11.2023 | --- | 1hr | --- |
+| Fixing of approve status | [#391](https://github.com/bounswe/bounswe2023group3/issues/391)| BE/Batuhan İlhan | 26.11.2023 | --- | 1hr | --- |
+| Badge Entity | [#363](https://github.com/bounswe/bounswe2023group3/issues/363) | BE/Batuhan Çetin | 25.11.2023 | --- | 1hr | --- |
+| Moderator Login | [#364](https://github.com/bounswe/bounswe2023group3/issues/364) | BE/Batuhan Çetin | 24.11.2023 | --- | 1hr | --- |
+| Settle Poll | [#366](https://github.com/bounswe/bounswe2023group3/issues/366) | BE/Batuhan Çetin | 27.11.2023 | --- | 2.5hr | --- |
+| Refactor codebase and fix all bugs on endpoints | [#367](https://github.com/bounswe/bounswe2023group3/issues/367) | BE/Batuhan Çetin | 27.11.2023 | --- | 2.5hr | --- |
+| Get User by Username Endpoint | [#380](https://github.com/bounswe/bounswe2023group3/issues/380) | BE/Batuhan Çetin | 24.11.2023 | --- | 0.5hr | --- |
+| Poll Unit Tests | [#393](https://github.com/bounswe/bounswe2023group3/issues/393) | BE/Alp Tuna | 27.11.2023 | --- | 3hr | --- |
+| User Unit Tests | [#394](https://github.com/bounswe/bounswe2023group3/issues/394) | BE/Alp Tuna | 27.11.2023 | --- | 1.5hr | --- |
+| Moderator Unit Tests | [#395](https://github.com/bounswe/bounswe2023group3/issues/395) | BE/Alp Tuna | 27.11.2023 | --- | 1.5hr | --- |
+| Extending Filtering of Poll | [#397](https://github.com/bounswe/bounswe2023group3/issues/397) | BE/Alp Tuna | 26.11.2023 | --- | 2hr | --- |
+| Create Request Page for Settling Polls | [#373](https://github.com/bounswe/bounswe2023group3/issues/373) | MT/Baturhan | 27.11.2023 | --- | 3hr | --- |
+| Moderator Login Page | [#372](https://github.com/bounswe/bounswe2023group3/issues/372) | MT/Baturhan | 27.11.2023 | --- | 2hr | --- |
+| Connecting Necessary Endpoints of the Profile Page | [#371](https://github.com/bounswe/bounswe2023group3/issues/371) | MT/Faruk | 27.11.2023 | --- | 2hr | --- |
+| Connecting Necessary Endpoints of the Moderator Home Screen | [#370](https://github.com/bounswe/bounswe2023group3/issues/370) | MT/Simar | 27.11.2023 | --- | 2hr | --- |
+| Connecting Necessary Endpoints of the Home Screen | [#369](https://github.com/bounswe/bounswe2023group3/issues/369) | MT/Berke | 27.11.2023 | --- | 2hr | --- |
+
+## Planned vs. Actual
+
+## Your plans for the next week
+| Description | Issue | Assignee | Due | Estimated Duration |
+| --- | --- | --- | --- | --- |
+
+
+## Risks
+
+
+## Participants
+- [Ali Üçer](https://github.com/bounswe/bounswe2023group3/wiki/About-Ali-%C3%9C%C3%A7er)
+- [Alp Tuna](https://github.com/bounswe/bounswe2023group3/wiki/About-Alp-Tuna) (Communicator)
+- [Batuhan Çetin](https://github.com/bounswe/bounswe2023group3/wiki/About-Batuhan-%C3%87etin)
+- [Beyza Akçınar](https://github.com/bounswe/bounswe2023group3/wiki/About-Beyza-Ak%C3%A7%C4%B1nar)
+- [Hatice Serra Hakyemez](https://github.com/bounswe/bounswe2023group3/wiki/About-Hatice-Serra-Hakyemez)
+- [Muhammet Batuhan İlhan](https://github.com/bounswe/bounswe2023group3/wiki/About-Muhammet-Batuhan-%C4%B0lhan)
+- [Simar Achmet Kechagia](https://github.com/bounswe/bounswe2023group3/wiki/About-Simar-Achmet-Kechagia)
+- [Mustafa Berk Turgut](https://github.com/bounswe/bounswe2023group3/wiki/About-Berk-Turgut)
+- [Berke Çalışkan](https://github.com/bounswe/bounswe2023group3/wiki/About-Berke-Çalışkan)
+- [Taha Baturhan Akbulut](https://github.com/bounswe/bounswe2023group3/wiki/About-Taha-Baturhan-Akbulut)
