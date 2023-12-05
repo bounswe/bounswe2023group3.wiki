@@ -56,8 +56,8 @@
 | Implement report polls/users | [#527](https://github.com/bounswe/bounswe2023group3/issues/527) | FE/Serra | 12.12.2023 | 2hr |
 | Semantic Search | [#520](https://github.com/bounswe/bounswe2023group3/issues/520) | BE/Batuhan Çetin | 12.12.2023 | 3hr |
 | Change Password | [#518](https://github.com/bounswe/bounswe2023group3/issues/518) | BE/Batuhan Çetin | 10.12.2023 | 1hr |
-| Annotation | #531](https://github.com/bounswe/bounswe2023group3/issues/531) | BE/Alp Tuna | 12.12.2023 | 3hr |
-| Adding isLikedByMe to fetch poll endpoints | #533](https://github.com/bounswe/bounswe2023group3/issues/533) | BE/Alp Tuna | 12.12.2023 | 1hr |
+| Annotation | [#531](https://github.com/bounswe/bounswe2023group3/issues/531) | BE/Alp Tuna | 12.12.2023 | 3hr |
+| Adding isLikedByMe to fetch poll endpoints | [#533](https://github.com/bounswe/bounswe2023group3/issues/533) | BE/Alp Tuna | 12.12.2023 | 1hr |
 | Vote Functionality | --- | BE/Batuhan İlhan | 12.12.2023 | 2hr |
 | Create Poll Request Moderator Feedback | --- | BE/Batuhan İlhan | 12.12.2023 | 1hr |
 | Settle Poll Request Moderator Feedback | --- | BE/Batuhan İlhan | 12.12.2023 | 1hr |
