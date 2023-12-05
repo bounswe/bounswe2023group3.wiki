@@ -68,6 +68,7 @@
 | Add pending polls to profile page | [528](https://github.com/bounswe/bounswe2023group3/issues/528) | MT Faruk | 12.12.2023 | 1h |
 | Milestone 2 review fixes | [523](https://github.com/bounswe/bounswe2023group3/issues/523) | MT Berke | 12.12.2023 | 1.5h |
 | Like dislike mechanism | [522](https://github.com/bounswe/bounswe2023group3/issues/522) | MT Berke | 12.12.2023 | 1.5h |
+| Revise your your project plan | [536](https://github.com/bounswe/bounswe2023group3/issues/536) | Everyone | 12.12.2023 | 3h |
 
 ## Risks
 
