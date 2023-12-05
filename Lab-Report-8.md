@@ -17,10 +17,13 @@
 | Implement Moderator Data Connections | [#377](https://github.com/bounswe/bounswe2023group3/issues/377) | FE/Beyza | 26.11.2023 | [#430](https://github.com/bounswe/bounswe2023group3/pull/430) | 1.5hr | 1.5hr |
 | Implement Verification Page | [#392](https://github.com/bounswe/bounswe2023group3/issues/392) | FE/Ali | 26.11.2023 | [#479](https://github.com/bounswe/bounswe2023group3/pull/479) | 1.5hr | 1.5hr |
 | Implement Unit Tests | [#398](https://github.com/bounswe/bounswe2023group3/issues/398) | FE Team | 26.11.2023 | [#409](https://github.com/bounswe/bounswe2023group3/pull/409) | 1.5hr | 2hr |
-| Like Functionality | [#388](https://github.com/bounswe/bounswe2023group3/issues/388) | BE/Batuhan İlhan | 27.11.2023 | --- | 2hr | --- |
-| Comment Functionality | [#389](https://github.com/bounswe/bounswe2023group3/issues/389)| BE/Batuhan İlhan | 27.11.2023 | --- | 2hr | --- |
-| Add .env file | [#390](https://github.com/bounswe/bounswe2023group3/issues/390) | BE/Batuhan İlhan | 26.11.2023 | --- | 1hr | --- |
-| Fixing of approve status | [#391](https://github.com/bounswe/bounswe2023group3/issues/391)| BE/Batuhan İlhan | 26.11.2023 | --- | 1hr | --- |
+| Like Functionality | [#388](https://github.com/bounswe/bounswe2023group3/issues/388) | BE/Batuhan İlhan | 27.11.2023 | [#413](https://github.com/bounswe/bounswe2023group3/pull/413) | 2hr | 3hr |
+| Comment Functionality | [#389](https://github.com/bounswe/bounswe2023group3/issues/389)| BE/Batuhan İlhan | 27.11.2023 | [#426](https://github.com/bounswe/bounswe2023group3/pull/426) | 2hr | 2hr |
+| Add .env file | [#390](https://github.com/bounswe/bounswe2023group3/issues/390) | BE/Batuhan İlhan | 26.11.2023 | [#407](https://github.com/bounswe/bounswe2023group3/pull/407) | 1hr | 1hr |
+| Fixing of approve status | [#391](https://github.com/bounswe/bounswe2023group3/issues/391)| BE/Batuhan İlhan | 26.11.2023 | [#408](https://github.com/bounswe/bounswe2023group3/pull/408) | 1hr | 0.5hr |
+| Follow and unfollow endpoint bug fix | [#414](https://github.com/bounswe/bounswe2023group3/issues/414)| BE/Batuhan İlhan | 26.11.2023 | [#415](https://github.com/bounswe/bounswe2023group3/pull/415) | 1hr | 1hr |
+| Add datetime field to comment entity| [#502](https://github.com/bounswe/bounswe2023group3/issues/502)| BE/Batuhan İlhan | 26.11.2023 | [#507](https://github.com/bounswe/bounswe2023group3/pull/507) | 1hr | 0.5hr |
+| Create endpoint for users to fetch polls of themselves | [#503](https://github.com/bounswe/bounswe2023group3/issues/503)| BE/Batuhan İlhan | 26.11.2023 | [#506](https://github.com/bounswe/bounswe2023group3/pull/506) | 1hr | 1hr |
 | Badge Entity | [#363](https://github.com/bounswe/bounswe2023group3/issues/363) | BE/Batuhan Çetin | 25.11.2023 | [#379](https://github.com/bounswe/bounswe2023group3/pull/379) | 1hr | 1hr |
 | Moderator Login | [#364](https://github.com/bounswe/bounswe2023group3/issues/364) | BE/Batuhan Çetin | 24.11.2023 | [#378](https://github.com/bounswe/bounswe2023group3/pull/378) | 1hr | 1hr |
 | Settle Poll | [#366](https://github.com/bounswe/bounswe2023group3/issues/366) | BE/Batuhan Çetin | 27.11.2023 | [#406](https://github.com/bounswe/bounswe2023group3/pull/406) | 2.5hr | 2.5hr |
