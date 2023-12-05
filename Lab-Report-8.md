@@ -33,11 +33,11 @@
 | User Unit Tests | [#394](https://github.com/bounswe/bounswe2023group3/issues/394) | BE/Alp Tuna | 27.11.2023 | --- | 1.5hr | --- |
 | Moderator Unit Tests | [#395](https://github.com/bounswe/bounswe2023group3/issues/395) | BE/Alp Tuna | 27.11.2023 | --- | 1.5hr | --- |
 | Extending Filtering of Poll | [#397](https://github.com/bounswe/bounswe2023group3/issues/397) | BE/Alp Tuna | 26.11.2023 | --- | 2hr | --- |
-| Create Request Page for Settling Polls | [#373](https://github.com/bounswe/bounswe2023group3/issues/373) | MT/Baturhan | 27.11.2023 | --- | 3hr | --- |
-| Moderator Login Page | [#372](https://github.com/bounswe/bounswe2023group3/issues/372) | MT/Baturhan | 27.11.2023 | --- | 2hr | --- |
-| Connecting Necessary Endpoints of the Profile Page | [#371](https://github.com/bounswe/bounswe2023group3/issues/371) | MT/Faruk | 27.11.2023 | --- | 2hr | --- |
-| Connecting Necessary Endpoints of the Moderator Home Screen | [#370](https://github.com/bounswe/bounswe2023group3/issues/370) | MT/Simar | 27.11.2023 | --- | 2hr | --- |
-| Connecting Necessary Endpoints of the Home Screen | [#369](https://github.com/bounswe/bounswe2023group3/issues/369) | MT/Berke | 27.11.2023 | --- | 2hr | --- |
+| Create Request Page for Settling Polls | [#373](https://github.com/bounswe/bounswe2023group3/issues/373) | MT/Baturhan | 27.11.2023 | [#443](https://github.com/bounswe/bounswe2023group3/pull/443) | 3hr | 3hr |
+| Moderator Login Page | [#372](https://github.com/bounswe/bounswe2023group3/issues/372) | MT/Baturhan | 27.11.2023 | [#433](https://github.com/bounswe/bounswe2023group3/pull/433) | 2hr | 2.5hr |
+| Connecting Necessary Endpoints of the Profile Page | [#371](https://github.com/bounswe/bounswe2023group3/issues/371) | MT/Faruk | 27.11.2023 | [#427](https://github.com/bounswe/bounswe2023group3/pull/427) | 2hr | 2.5hr |
+| Connecting Necessary Endpoints of the Moderator Home Screen | [#370](https://github.com/bounswe/bounswe2023group3/issues/370) | MT/Simar | 27.11.2023 | [#416](https://github.com/bounswe/bounswe2023group3/pull/416) | 2hr | 2.5hr |
+| Connecting Necessary Endpoints of the Home Screen | [#369](https://github.com/bounswe/bounswe2023group3/issues/369) | MT/Berke | 27.11.2023 | [#437](https://github.com/bounswe/bounswe2023group3/pull/437) | 2hr | 2.5hr |
 
 ## Planned vs. Actual
 - The frontend team opened an [issue](https://github.com/bounswe/bounswe2023group3/issues/489) for our plans after our milestone 2 review, and added [popup options for the poll](https://github.com/bounswe/bounswe2023group3/pull/494).
