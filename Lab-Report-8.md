@@ -37,6 +37,7 @@
 | Connecting Necessary Endpoints of the Home Screen | [#369](https://github.com/bounswe/bounswe2023group3/issues/369) | MT/Berke | 27.11.2023 | --- | 2hr | --- |
 
 ## Planned vs. Actual
+- The frontend team opened an [issue](https://github.com/bounswe/bounswe2023group3/issues/489) for our plans after our milestone 2 review, and added [popup options for the poll](https://github.com/bounswe/bounswe2023group3/pull/494).
 
 ## Your plans for the next week
 | Description | Issue | Assignee | Due | Estimated Duration |
