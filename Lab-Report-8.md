@@ -25,7 +25,10 @@
 | Moderator Login | [#364](https://github.com/bounswe/bounswe2023group3/issues/364) | BE/Batuhan Çetin | 24.11.2023 | [#378](https://github.com/bounswe/bounswe2023group3/pull/378) | 1hr | 1hr |
 | Settle Poll | [#366](https://github.com/bounswe/bounswe2023group3/issues/366) | BE/Batuhan Çetin | 27.11.2023 | [#406](https://github.com/bounswe/bounswe2023group3/pull/406) | 2.5hr | 2.5hr |
 | Refactor codebase and fix all bugs on endpoints | [#367](https://github.com/bounswe/bounswe2023group3/issues/367) | BE/Batuhan Çetin | 27.11.2023 | [#382](https://github.com/bounswe/bounswe2023group3/pull/382), [#403](https://github.com/bounswe/bounswe2023group3/pull/403) | 2.5hr | 3hr |
-| Get User by Username Endpoint | [#380](https://github.com/bounswe/bounswe2023group3/issues/380) | BE/Batuhan Çetin | 24.11.2023 | [#501](https://github.com/bounswe/bounswe2023group3/pull/501) | 0.5hr | 0.5hr |
+| Get User by Username Endpoint | [#380](https://github.com/bounswe/bounswe2023group3/issues/380) | BE/Batuhan Çetin | 24.11.2023 | [#381](https://github.com/bounswe/bounswe2023group3/pull/381) | 0.5hr | 0.5hr |
+| Update User Fields Endpoint | [#500](https://github.com/bounswe/bounswe2023group3/issues/500) | BE/Batuhan Çetin | 04.12.2023 | [#501](https://github.com/bounswe/bounswe2023group3/pull/501) | 1hr | 1hr |
+| Duration of authentication tokens | [#508](https://github.com/bounswe/bounswe2023group3/issues/508) | BE/Batuhan Çetin | 04.12.2023 | [#510](https://github.com/bounswe/bounswe2023group3/pull/510) | 0.5hr | 0.5hr |
+| Report and ban functionality | [#509](https://github.com/bounswe/bounswe2023group3/issues/509) | BE/Batuhan Çetin | 04.12.2023 | [#515](https://github.com/bounswe/bounswe2023group3/pull/515) | 2hr | 2hr |
 | Poll Unit Tests | [#393](https://github.com/bounswe/bounswe2023group3/issues/393) | BE/Alp Tuna | 27.11.2023 | --- | 3hr | --- |
 | User Unit Tests | [#394](https://github.com/bounswe/bounswe2023group3/issues/394) | BE/Alp Tuna | 27.11.2023 | --- | 1.5hr | --- |
 | Moderator Unit Tests | [#395](https://github.com/bounswe/bounswe2023group3/issues/395) | BE/Alp Tuna | 27.11.2023 | --- | 1.5hr | --- |
