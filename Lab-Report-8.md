@@ -58,10 +58,10 @@
 | Change Password | [#518](https://github.com/bounswe/bounswe2023group3/issues/518) | BE/Batuhan Çetin | 10.12.2023 | 1hr |
 | Annotation | [#531](https://github.com/bounswe/bounswe2023group3/issues/531) | BE/Alp Tuna | 12.12.2023 | 3hr |
 | Adding isLikedByMe to fetch poll endpoints | [#533](https://github.com/bounswe/bounswe2023group3/issues/533) | BE/Alp Tuna | 12.12.2023 | 1hr |
-| Vote Functionality | --- | BE/Batuhan İlhan | 12.12.2023 | 2hr |
-| Create Poll Request Moderator Feedback | --- | BE/Batuhan İlhan | 12.12.2023 | 1hr |
-| Settle Poll Request Moderator Feedback | --- | BE/Batuhan İlhan | 12.12.2023 | 1hr |
-| Enable user to make multiple comments on polls | --- | BE/Batuhan İlhan | 12.12.2023 | 1hr |
+| Vote Functionality | [529](https://github.com/bounswe/bounswe2023group3/issues/529) | BE/Batuhan İlhan | 12.12.2023 | 2hr |
+| Create Poll Request Moderator Feedback | [530](https://github.com/bounswe/bounswe2023group3/issues/530) | BE/Batuhan İlhan | 12.12.2023 | 1hr |
+| Settle Poll Request Moderator Feedback | [532](https://github.com/bounswe/bounswe2023group3/issues/532) | BE/Batuhan İlhan | 12.12.2023 | 1hr |
+| Enable user to make multiple comments on polls | [534](https://github.com/bounswe/bounswe2023group3/issues/534) | BE/Batuhan İlhan | 12.12.2023 | 1hr |
 | Create voting mechanism | [521](https://github.com/bounswe/bounswe2023group3/issues/521) | MT Baturhan | 12.12.2023 | 3h |
 | Moderator settle poll mechanism | [519](https://github.com/bounswe/bounswe2023group3/issues/519) | MT Simar | 12.12.2023 | 2.5h |
 | Fix comment bug | [524](https://github.com/bounswe/bounswe2023group3/issues/524) | MT Faruk | 12.12.2023 | 1h |
