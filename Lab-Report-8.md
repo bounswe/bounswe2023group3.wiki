@@ -17,6 +17,9 @@
 | Implement Moderator Data Connections | [#377](https://github.com/bounswe/bounswe2023group3/issues/377) | FE/Beyza | 26.11.2023 | [#430](https://github.com/bounswe/bounswe2023group3/pull/430) | 1.5hr | 1.5hr |
 | Implement Verification Page | [#392](https://github.com/bounswe/bounswe2023group3/issues/392) | FE/Ali | 26.11.2023 | [#479](https://github.com/bounswe/bounswe2023group3/pull/479) | 1.5hr | 1.5hr |
 | Implement Unit Tests | [#398](https://github.com/bounswe/bounswe2023group3/issues/398) | FE Team | 26.11.2023 | [#409](https://github.com/bounswe/bounswe2023group3/pull/409) | 1.5hr | 2hr |
+| Implement Guest Requirements | [#492](https://github.com/bounswe/bounswe2023group3/issues/492) | FE/Serra | 4.12.2023 | [#494](https://github.com/bounswe/bounswe2023group3/pull/494) | 1hr | 1hr |
+| Improve tag bar and add redirects to tag page | [#491](https://github.com/bounswe/bounswe2023group3/issues/491) | FE/Serra | 4.12.2023 | [#494](https://github.com/bounswe/bounswe2023group3/pull/494) | 0.5hr | 0.5hr |
+| Add deletion, report and outcome verification request to poll | [#490](https://github.com/bounswe/bounswe2023group3/issues/490) | FE/Serra | 4.12.2023 | [#494](https://github.com/bounswe/bounswe2023group3/pull/494) | 2hr | 2hr |
 | Like Functionality | [#388](https://github.com/bounswe/bounswe2023group3/issues/388) | BE/Batuhan İlhan | 27.11.2023 | [#413](https://github.com/bounswe/bounswe2023group3/pull/413) | 2hr | 3hr |
 | Comment Functionality | [#389](https://github.com/bounswe/bounswe2023group3/issues/389)| BE/Batuhan İlhan | 27.11.2023 | [#426](https://github.com/bounswe/bounswe2023group3/pull/426) | 2hr | 2hr |
 | Add .env file | [#390](https://github.com/bounswe/bounswe2023group3/issues/390) | BE/Batuhan İlhan | 26.11.2023 | [#407](https://github.com/bounswe/bounswe2023group3/pull/407) | 1hr | 1hr |
@@ -44,6 +47,7 @@
 | Connecting Necessary Endpoints of the Profile Page | [#371](https://github.com/bounswe/bounswe2023group3/issues/371) | MT/Faruk | 27.11.2023 | [#427](https://github.com/bounswe/bounswe2023group3/pull/427) | 2hr | 2.5hr |
 | Connecting Necessary Endpoints of the Moderator Home Screen | [#370](https://github.com/bounswe/bounswe2023group3/issues/370) | MT/Simar | 27.11.2023 | [#416](https://github.com/bounswe/bounswe2023group3/pull/416) | 2hr | 2.5hr |
 | Connecting Necessary Endpoints of the Home Screen | [#369](https://github.com/bounswe/bounswe2023group3/issues/369) | MT/Berke | 27.11.2023 | [#437](https://github.com/bounswe/bounswe2023group3/pull/437) | 2hr | 2.5hr |
+
 
 ## Planned vs. Actual
 - The frontend team opened an [issue](https://github.com/bounswe/bounswe2023group3/issues/489) for our plans after our milestone 2 review, and added [popup options for the poll](https://github.com/bounswe/bounswe2023group3/pull/494).
