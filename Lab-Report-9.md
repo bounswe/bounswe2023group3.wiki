@@ -22,8 +22,8 @@
 | Add date info to comments | [#552](https://github.com/bounswe/bounswe2023group3/issues/552) | FE/Ali | 12.12.2023 | --- | 1h | --- |
 | Semantic Search | [#520](https://github.com/bounswe/bounswe2023group3/issues/520) | BE/Batuhan Çetin | 12.12.2023 | --- | 3hr | --- |
 | Change Password | [#518](https://github.com/bounswe/bounswe2023group3/issues/518) | BE/Batuhan Çetin | 10.12.2023 | [#541](https://github.com/bounswe/bounswe2023group3/issues/541) | 1hr | 1hr |
-| Annotation | [#531](https://github.com/bounswe/bounswe2023group3/issues/531) | BE/Alp Tuna | 12.12.2023 | --- | 3hr | --- |
-| Adding isLikedByMe to fetch poll endpoints | [#533](https://github.com/bounswe/bounswe2023group3/issues/533) | BE/Alp Tuna | 12.12.2023 | --- | 1hr | --- |
+| Annotation | [#531](https://github.com/bounswe/bounswe2023group3/issues/531) | BE/Alp Tuna | 12.12.2023 | https://github.com/bounswe/bounswe2023group3/pull/554 | 3hr | 3hr |
+| Adding isLikedByMe to fetch poll endpoints | [#533](https://github.com/bounswe/bounswe2023group3/issues/533) | BE/Alp Tuna | 12.12.2023 | https://github.com/bounswe/bounswe2023group3/pull/540 | 1hr | 1hr |
 | Vote Functionality | [#529](https://github.com/bounswe/bounswe2023group3/issues/529) | BE/Batuhan İlhan | 12.12.2023 | [#543](https://github.com/bounswe/bounswe2023group3/pull/543) | 2hr | 4hr |
 | Create Poll Request Moderator Feedback | [#530](https://github.com/bounswe/bounswe2023group3/issues/530) | BE/Batuhan İlhan | 12.12.2023 | [#545](https://github.com/bounswe/bounswe2023group3/pull/545) | 1hr | 1hr |
 | Settle Poll Request Moderator Feedback | [#532](https://github.com/bounswe/bounswe2023group3/issues/532) | BE/Batuhan İlhan | 12.12.2023 | [#547](https://github.com/bounswe/bounswe2023group3/pull/547) | 1hr | 20m |
