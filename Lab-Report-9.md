@@ -38,6 +38,7 @@
 
 ## Planned vs. Actual
 Batuhan Çetin: I wasn't able to complete my semantic search [task](https://github.com/bounswe/bounswe2023group3/issues/520). Semantic search development is still in progress.
+Beyza Akçınar: My task under issue [#513](https://github.com/bounswe/bounswe2023group3/issues/513) side-bar design improvement is not completed yet and extended to next week.
 
 
 ## Your plans for the next week
@@ -50,6 +51,7 @@ Batuhan Çetin: I wasn't able to complete my semantic search [task](https://gith
 
 ## Path Convergence
 For the upcoming two weeks, we need to complete the voting mechanism, add rating, ranks, leaderboard and badge annotations. These are dependent on each other so we built a convergence path for these tasks. The diagram can be seen below:
+<img width="927" alt="image" src="https://github.com/bounswe/bounswe2023group3/assets/93255363/8d3eda69-ad2d-45d2-94ea-5d7c21a5c77c">
 
 
 ## Participants
