@@ -43,6 +43,8 @@ Batuhan Çetin: I wasn't able to complete my semantic search [task](https://gith
 ## Your plans for the next week
 | Description | Issue | Assignee | Due | Estimated Duration |
 | --- | --- | --- | --- | --- |
+| Add users pending request page | [#556](https://github.com/bounswe/bounswe2023group3/issues/556) | FE/Beyza | 19.12.2023 | 1hr |
+| Add sectioning to polls | [#557](https://github.com/bounswe/bounswe2023group3/issues/557) | FE/Berk, FE/Serra | 19.12.2023 | 1.5hr |
 
 
 ## Participants
