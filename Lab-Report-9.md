@@ -3,16 +3,17 @@
 **Date:** 12.12.2023
 
 ## Progress Summary
-**This week**, . **Looking ahead to the next week**, .
+**This week** we added voting mechansim, implemented moderator views such as poll creation and outcome verification requests and user reports. We also revised our project plan. **Looking ahead to the next week**, we will be implementing algorithms for rating, adding images to our app, and improving our ranks, tags and badges components.
+
 ## What was planned for the week? How did it go?
 | Description | Issue | Assignee | Due | PR | Estimated Duration | Actual Duration |
 | --- | --- | --- | --- | --- | --- | --- |
-| Implement edit profile options | [#525](https://github.com/bounswe/bounswe2023group3/issues/525) | FE/Serra | 12.12.2023 | --- | 1hr | --- |
-| Add change password to settings | [#526](https://github.com/bounswe/bounswe2023group3/issues/526) | FE/Serra | 12.12.2023 | --- | 1hr | --- |
-| Implement report polls/users | [#527](https://github.com/bounswe/bounswe2023group3/issues/527) | FE/Serra | 12.12.2023 | --- | 2hr | --- |
-| Overall Design Improvements after Milestone 2 | [#513](https://github.com/bounswe/bounswe2023group3/issues/513) | FE/Beyza | 12.12.2023 | --- | 2hr | --- |
-| Implement apply for moderator page | [#537](https://github.com/bounswe/bounswe2023group3/issues/537) | FE/Beyza | 12.12.2023 | --- | 1.5hr | --- |
-| Improve design for settled polls | [#538](https://github.com/bounswe/bounswe2023group3/issues/538) | FE/Beyza | 12.12.2023 | --- | 2hr | --- |
+| Implement edit profile options | [#525](https://github.com/bounswe/bounswe2023group3/issues/525) | FE/Serra | 12.12.2023 | [#546](https://github.com/bounswe/bounswe2023group3/pull/546) | 1hr | 1.5hr |
+| Add change password to settings | [#526](https://github.com/bounswe/bounswe2023group3/issues/526) | FE/Serra | 12.12.2023 | [#546](https://github.com/bounswe/bounswe2023group3/pull/546) | 1hr | 0.5hr |
+| Implement report polls/users | [#527](https://github.com/bounswe/bounswe2023group3/issues/527) | FE/Serra | 12.12.2023 | [#546](https://github.com/bounswe/bounswe2023group3/pull/546) | 2hr | 1.5hr |
+| Overall Design Improvements after Milestone 2 | [#513](https://github.com/bounswe/bounswe2023group3/issues/513) | FE/Beyza | 12.12.2023 | [#542](https://github.com/bounswe/bounswe2023group3/pull/542) | 2hr | 2.5hr |
+| Implement apply for moderator page | [#537](https://github.com/bounswe/bounswe2023group3/issues/537) | FE/Beyza | 12.12.2023 | --- | 1.5hr | 1hr |
+| Improve design for settled polls | [#538](https://github.com/bounswe/bounswe2023group3/issues/538) | FE/Beyza | 12.12.2023 | --- | 2hr | 1.5hr |
 | Implement poll vote | [#535](https://github.com/bounswe/bounswe2023group3/issues/535) | FE/Berk | 12.12.2023 | --- | 2h | --- |
 | Implementing highlight for poll filter buttons | [#517](https://github.com/bounswe/bounswe2023group3/issues/517) | FE/Berk | 12.12.2023 | --- | 0.5hr | --- |
 | Implementing modify tags & moderator feedback for moderator | [#516](https://github.com/bounswe/bounswe2023group3/issues/516) | FE/Berk | 12.12.2023 | --- | 3h | --- |
