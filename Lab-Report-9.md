@@ -20,7 +20,7 @@
 | Add more poll and users | [#551](https://github.com/bounswe/bounswe2023group3/issues/551) | FE/Ali | 12.12.2023 | --- | 1.5hr | --- |
 | Add date info to comments | [#552](https://github.com/bounswe/bounswe2023group3/issues/552) | FE/Ali | 12.12.2023 | --- | 1h | --- |
 | Semantic Search | [#520](https://github.com/bounswe/bounswe2023group3/issues/520) | BE/Batuhan Çetin | 12.12.2023 | --- | 3hr | --- |
-| Change Password | [#518](https://github.com/bounswe/bounswe2023group3/issues/518) | BE/Batuhan Çetin | 10.12.2023 | --- | 1hr | --- |
+| Change Password | [#518](https://github.com/bounswe/bounswe2023group3/issues/518) | BE/Batuhan Çetin | 10.12.2023 | [#541](https://github.com/bounswe/bounswe2023group3/issues/541) | 1hr | 1hr |
 | Annotation | [#531](https://github.com/bounswe/bounswe2023group3/issues/531) | BE/Alp Tuna | 12.12.2023 | --- | 3hr | --- |
 | Adding isLikedByMe to fetch poll endpoints | [#533](https://github.com/bounswe/bounswe2023group3/issues/533) | BE/Alp Tuna | 12.12.2023 | --- | 1hr | --- |
 | Vote Functionality | [#529](https://github.com/bounswe/bounswe2023group3/issues/529) | BE/Batuhan İlhan | 12.12.2023 | --- | 2hr | --- |
@@ -36,6 +36,7 @@
 | Revise your your project plan | [#536](https://github.com/bounswe/bounswe2023group3/issues/536) | Everyone | 12.12.2023 | --- | 3hr | --- |
 
 ## Planned vs. Actual
+Batuhan Çetin: I wasn't able to complete my semantic search [task](https://github.com/bounswe/bounswe2023group3/issues/520). Semantic search development is still in progress.
 
 
 ## Your plans for the next week
