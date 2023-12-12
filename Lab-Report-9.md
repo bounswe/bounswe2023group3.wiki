@@ -29,7 +29,7 @@
 | Settle Poll Request Moderator Feedback | [#532](https://github.com/bounswe/bounswe2023group3/issues/532) | BE/Batuhan İlhan | 12.12.2023 | [#547](https://github.com/bounswe/bounswe2023group3/pull/547) | 1hr | 20m |
 | Enable user to make multiple comments on polls | [#534](https://github.com/bounswe/bounswe2023group3/issues/534) | BE/Batuhan İlhan | 12.12.2023 | [#544](https://github.com/bounswe/bounswe2023group3/pull/544)  | 1hr | 45m |
 | Create voting mechanism | [#521](https://github.com/bounswe/bounswe2023group3/issues/521) | MT/Baturhan | 12.12.2023 | --- | 3hr | --- |
-| Moderator settle poll mechanism | [#519](https://github.com/bounswe/bounswe2023group3/issues/519) | MT/Simar | 12.12.2023 | --- | 2.5hr | --- |
+| Moderator settle poll mechanism | [#519](https://github.com/bounswe/bounswe2023group3/issues/519) | MT/Simar | 12.12.2023 | [#561](https://github.com/bounswe/bounswe2023group3/pull/561) | 2.5hr | 2h |
 | Fix comment bug | [#524](https://github.com/bounswe/bounswe2023group3/issues/524) | MT/Faruk | 12.12.2023 | --- | 1hr | --- |
 | Add pending polls to profile page | [#528](https://github.com/bounswe/bounswe2023group3/issues/528) | MT/Faruk | 12.12.2023 | --- | 1hr | --- |
 | Milestone 2 review fixes | [#523](https://github.com/bounswe/bounswe2023group3/issues/523) | MT/Berke | 12.12.2023 | --- | 1.5hr | --- |
