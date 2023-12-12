@@ -45,8 +45,8 @@ Batuhan Çetin: I wasn't able to complete my semantic search [task](https://gith
 | --- | --- | --- | --- | --- |
 | Add users pending request page | [#556](https://github.com/bounswe/bounswe2023group3/issues/556) | FE/Beyza | 19.12.2023 | 1hr |
 | Add sectioning to polls | [#557](https://github.com/bounswe/bounswe2023group3/issues/557) | FE/Berk, FE/Serra | 19.12.2023 | 1.5hr |
-| Implement ranking functionality| [#557](https://github.com/bounswe/bounswe2023group3/issues/557) | BE/ Batuhan İlhan | 19.12.2023 | 4hr |
-| Add image url field to polls| [#560](https://github.com/bounswe/bounswe2023group3/issues/557) | BE/ Batuhan İlhan | 19.12.2023 | 4hr |
+| Implement ranking functionality| [#559](https://github.com/bounswe/bounswe2023group3/issues/559) | BE/ Batuhan İlhan | 19.12.2023 | 4hr |
+| Add image url field to polls| [#560](https://github.com/bounswe/bounswe2023group3/issues/560) | BE/ Batuhan İlhan | 19.12.2023 | 1hr |
 
 
 ## Participants
