@@ -19,7 +19,6 @@
 | Implementing modify tags & moderator feedback for moderator | [#516](https://github.com/bounswe/bounswe2023group3/issues/516) | FE/Berk | 12.12.2023 | --- | 3h | --- |
 | Annotations for badges | [#550](https://github.com/bounswe/bounswe2023group3/issues/550) | FE/Ali | 12.12.2023 | --- | 2h | --- |
 | Add more poll and users | [#551](https://github.com/bounswe/bounswe2023group3/issues/551) | FE/Ali | 12.12.2023 | --- | 1.5hr | --- |
-| Add date info to comments | [#552](https://github.com/bounswe/bounswe2023group3/issues/552) | FE/Ali | 12.12.2023 | --- | 1h | --- |
 | Semantic Search | [#520](https://github.com/bounswe/bounswe2023group3/issues/520) | BE/Batuhan Çetin | 12.12.2023 | --- | 3hr | --- |
 | Change Password | [#518](https://github.com/bounswe/bounswe2023group3/issues/518) | BE/Batuhan Çetin | 10.12.2023 | [#541](https://github.com/bounswe/bounswe2023group3/issues/541) | 1hr | 1hr |
 | Annotation | [#531](https://github.com/bounswe/bounswe2023group3/issues/531) | BE/Alp Tuna | 12.12.2023 | [#554](https://github.com/bounswe/bounswe2023group3/pull/554) | 3hr | 3hr |
