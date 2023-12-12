@@ -45,6 +45,10 @@ Batuhan Çetin: I wasn't able to complete my semantic search [task](https://gith
 | --- | --- | --- | --- | --- |
 | Add users pending request page | [#556](https://github.com/bounswe/bounswe2023group3/issues/556) | FE/Beyza | 19.12.2023 | 1hr |
 | Add sectioning to polls | [#557](https://github.com/bounswe/bounswe2023group3/issues/557) | FE/Berk, FE/Serra | 19.12.2023 | 1.5hr |
+| Rating | --- | BE/Batuhan İlhan | 19.12.2023 | 4hr |
+| Semantic Search | [#520](https://github.com/bounswe/bounswe2023group3/issues/520) | BE/Batuhan Çetin | 19.12.2023 | 4hr |
+| Rest of the annotation implementation | --- | BE/Alp Tuna | 19.12.2023 | 4hr |
+
 
 ## Path Convergence
 For the upcoming two weeks, we need to complete the voting mechanism, add rating, ranks and leaderboard. These are dependent on each other so we built a convergence path for these tasks. The diagram can be seen below:
