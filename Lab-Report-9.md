@@ -55,6 +55,8 @@
 | Handle console error messages | [#568](https://github.com/bounswe/bounswe2023group3/issues/568) | FE/Berk, FE/Serra | 19.12.2023 | 1hr |
 | Implement ranking functionality| [#558](https://github.com/bounswe/bounswe2023group3/issues/558) | BE/ Batuhan İlhan | 19.12.2023 | 4hr |
 | Add image url field to polls| [#560](https://github.com/bounswe/bounswe2023group3/issues/560) | BE/ Batuhan İlhan | 19.12.2023 | 1hr |
+| Semantic Search | [#520](https://github.com/bounswe/bounswe2023group3/issues/520) | BE/Batuhan Çetin | 19.12.2023 | 4hr |
+
 
 ## Path Convergence
 For the upcoming two weeks, we need to complete the voting mechanism, add rating, ranks, leaderboard and badge annotations. These are dependent on each other so we built a convergence path for these tasks. The diagram can be seen below:
