@@ -64,3 +64,4 @@ A platform where users open “polls” for the other users (and themselves) to 
 * [Lab Report 6](https://github.com/bounswe/bounswe2023group3/wiki/Lab-Report-6)
 * [Lab Report 7](https://github.com/bounswe/bounswe2023group3/wiki/Lab-Report-7)
 * [Lab Report 8](https://github.com/bounswe/bounswe2023group3/wiki/Lab-Report-8)
+* [Lab Report 9](https://github.com/bounswe/bounswe2023group3/wiki/Lab-Report-9)
