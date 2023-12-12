@@ -56,6 +56,8 @@
 | Implement ranking functionality| [#558](https://github.com/bounswe/bounswe2023group3/issues/558) | BE/ Batuhan İlhan | 19.12.2023 | 4hr |
 | Add image url field to polls| [#560](https://github.com/bounswe/bounswe2023group3/issues/560) | BE/ Batuhan İlhan | 19.12.2023 | 1hr |
 | Semantic Search | [#520](https://github.com/bounswe/bounswe2023group3/issues/520) | BE/Batuhan Çetin | 19.12.2023 | 4hr |
+| Implement Notification | [#570](https://github.com/bounswe/bounswe2023group3/issues/570) | MT/Baturhan | 19.12.2023 | 4hr |
+| Implement Annotations | [#571](https://github.com/bounswe/bounswe2023group3/issues/571) | MT/Berke, MT/Simar | 19.12.2023 | 4hr |
 
 
 ## Path Convergence
