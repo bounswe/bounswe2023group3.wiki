@@ -33,7 +33,7 @@
 | Fix comment bug | [#524](https://github.com/bounswe/bounswe2023group3/issues/524) | MT/Faruk | 12.12.2023 | [#555](https://github.com/bounswe/bounswe2023group3/pull/555) | 1hr | 2hr |
 | Add pending polls to profile page | [#528](https://github.com/bounswe/bounswe2023group3/issues/528) | MT/Faruk | 12.12.2023 | --- | 1hr | --- |
 | Milestone 2 review fixes | [#523](https://github.com/bounswe/bounswe2023group3/issues/523) | MT/Berke | 12.12.2023 | --- | 1.5hr | --- |
-| Like dislike mechanism | [#522](https://github.com/bounswe/bounswe2023group3/issues/522) | MT/Berke | 12.12.2023 | --- | 1.5hr | --- |
+| Like dislike mechanism | [#522](https://github.com/bounswe/bounswe2023group3/issues/522) | MT/Berke | 12.12.2023 | [#553](https://github.com/bounswe/bounswe2023group3/pull/553) | 1.5hr | 2hr |
 | Revise your your project plan | [#536](https://github.com/bounswe/bounswe2023group3/issues/536) | Everyone | 12.12.2023 | [Revised RAM](https://github.com/bounswe/bounswe2023group3/wiki/Revised-RAM) | 3hr | 1.5hr |
 
 ## Planned vs. Actual
