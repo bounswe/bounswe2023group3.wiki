@@ -38,6 +38,8 @@
 
 [RAM](https://github.com/bounswe/bounswe2023group3/wiki/Responsibility-Assignment-Matrix)
 
+[Revised RAM](https://github.com/bounswe/bounswe2023group3/wiki/Revised-RAM)
+
 [Software Requirements Speciﬁcation](https://github.com/bounswe/bounswe2023group3/wiki/Software-Requirements-Speciﬁcation)
 
 [Mockups](https://github.com/bounswe/bounswe2023group3/wiki/Mockups)
