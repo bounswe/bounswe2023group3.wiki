@@ -1,0 +1,57 @@
+# Project Development Weekly Progress Report 9
+**Team Name:** Group 3 - Prediction Poll  
+**Date:** 12.12.2023
+
+## Progress Summary
+**This week**, . **Looking ahead to the next week**, .
+## What was planned for the week? How did it go?
+| Description | Issue | Assignee | Due | PR | Estimated Duration | Actual Duration |
+| --- | --- | --- | --- | --- | --- | --- |
+| Implement edit profile options | [#525](https://github.com/bounswe/bounswe2023group3/issues/525) | FE/Serra | 12.12.2023 | --- | 1hr | --- |
+| Add change password to settings | [#526](https://github.com/bounswe/bounswe2023group3/issues/526) | FE/Serra | 12.12.2023 | --- | 1hr | --- |
+| Implement report polls/users | [#527](https://github.com/bounswe/bounswe2023group3/issues/527) | FE/Serra | 12.12.2023 | --- | 2hr | --- |
+| Overall Design Improvements after Milestone 2 | [#513](https://github.com/bounswe/bounswe2023group3/issues/513) | FE/Beyza | 12.12.2023 | --- | 2hr | --- |
+| Implement apply for moderator page | [#537](https://github.com/bounswe/bounswe2023group3/issues/537) | FE/Beyza | 12.12.2023 | --- | 1.5hr | --- |
+| Improve design for settled polls | [#538](https://github.com/bounswe/bounswe2023group3/issues/538) | FE/Beyza | 12.12.2023 | --- | 2hr | --- |
+| Implement poll vote | [#535](https://github.com/bounswe/bounswe2023group3/issues/535) | FE/Berk | 12.12.2023 | --- | 2h | --- |
+| Implementing highlight for poll filter buttons | [#517](https://github.com/bounswe/bounswe2023group3/issues/517) | FE/Berk | 12.12.2023 | --- | 0.5hr | --- |
+| Implementing modify tags & moderator feedback for moderator | [#516](https://github.com/bounswe/bounswe2023group3/issues/516) | FE/Berk | 12.12.2023 | --- | 3h | --- |
+| Annotations for badges | [#550](https://github.com/bounswe/bounswe2023group3/issues/550) | FE/Ali | 12.12.2023 | --- | 2h | --- |
+| Add more poll and users | [#551](https://github.com/bounswe/bounswe2023group3/issues/551) | FE/Ali | 12.12.2023 | --- | 1.5hr | --- |
+| Add date info to comments | [#552](https://github.com/bounswe/bounswe2023group3/issues/552) | FE/Ali | 12.12.2023 | --- | 1h | --- |
+| Semantic Search | [#520](https://github.com/bounswe/bounswe2023group3/issues/520) | BE/Batuhan Çetin | 12.12.2023 | --- | 3hr | --- |
+| Change Password | [#518](https://github.com/bounswe/bounswe2023group3/issues/518) | BE/Batuhan Çetin | 10.12.2023 | --- | 1hr | --- |
+| Annotation | [#531](https://github.com/bounswe/bounswe2023group3/issues/531) | BE/Alp Tuna | 12.12.2023 | --- | 3hr | --- |
+| Adding isLikedByMe to fetch poll endpoints | [#533](https://github.com/bounswe/bounswe2023group3/issues/533) | BE/Alp Tuna | 12.12.2023 | --- | 1hr | --- |
+| Vote Functionality | [#529](https://github.com/bounswe/bounswe2023group3/issues/529) | BE/Batuhan İlhan | 12.12.2023 | --- | 2hr | --- |
+| Create Poll Request Moderator Feedback | [#530](https://github.com/bounswe/bounswe2023group3/issues/530) | BE/Batuhan İlhan | 12.12.2023 | --- | 1hr | --- |
+| Settle Poll Request Moderator Feedback | [#532](https://github.com/bounswe/bounswe2023group3/issues/532) | BE/Batuhan İlhan | 12.12.2023 | --- | 1hr | --- |
+| Enable user to make multiple comments on polls | [#534](https://github.com/bounswe/bounswe2023group3/issues/534) | BE/Batuhan İlhan | 12.12.2023 | --- | 1hr | --- |
+| Create voting mechanism | [#521](https://github.com/bounswe/bounswe2023group3/issues/521) | MT/Baturhan | 12.12.2023 | --- | 3hr | --- |
+| Moderator settle poll mechanism | [#519](https://github.com/bounswe/bounswe2023group3/issues/519) | MT/Simar | 12.12.2023 | --- | 2.5hr | --- |
+| Fix comment bug | [#524](https://github.com/bounswe/bounswe2023group3/issues/524) | MT/Faruk | 12.12.2023 | --- | 1hr | --- |
+| Add pending polls to profile page | [#528](https://github.com/bounswe/bounswe2023group3/issues/528) | MT/Faruk | 12.12.2023 | --- | 1hr | --- |
+| Milestone 2 review fixes | [#523](https://github.com/bounswe/bounswe2023group3/issues/523) | MT/Berke | 12.12.2023 | --- | 1.5hr | --- |
+| Like dislike mechanism | [#522](https://github.com/bounswe/bounswe2023group3/issues/522) | MT/Berke | 12.12.2023 | --- | 1.5hr | --- |
+| Revise your your project plan | [#536](https://github.com/bounswe/bounswe2023group3/issues/536) | Everyone | 12.12.2023 | --- | 3hr | --- |
+
+## Planned vs. Actual
+
+
+## Your plans for the next week
+| Description | Issue | Assignee | Due | Estimated Duration |
+| --- | --- | --- | --- | --- |
+
+
+## Participants
+- [Ali Üçer](https://github.com/bounswe/bounswe2023group3/wiki/About-Ali-%C3%9C%C3%A7er)
+- [Alp Tuna](https://github.com/bounswe/bounswe2023group3/wiki/About-Alp-Tuna) (Communicator)
+- [Batuhan Çetin](https://github.com/bounswe/bounswe2023group3/wiki/About-Batuhan-%C3%87etin)
+- [Beyza Akçınar](https://github.com/bounswe/bounswe2023group3/wiki/About-Beyza-Ak%C3%A7%C4%B1nar)
+- [Faruk Yıldırım](https://github.com/bounswe/bounswe2023group3/wiki/About-Faruk-Y%C4%B1ld%C4%B1r%C4%B1m)
+- [Hatice Serra Hakyemez](https://github.com/bounswe/bounswe2023group3/wiki/About-Hatice-Serra-Hakyemez)
+- [Muhammet Batuhan İlhan](https://github.com/bounswe/bounswe2023group3/wiki/About-Muhammet-Batuhan-%C4%B0lhan)
+- [Simar Achmet Kechagia](https://github.com/bounswe/bounswe2023group3/wiki/About-Simar-Achmet-Kechagia)
+- [Mustafa Berk Turgut](https://github.com/bounswe/bounswe2023group3/wiki/About-Berk-Turgut)
+- [Berke Çalışkan](https://github.com/bounswe/bounswe2023group3/wiki/About-Berke-Çalışkan)
+- [Taha Baturhan Akbulut](https://github.com/bounswe/bounswe2023group3/wiki/About-Taha-Baturhan-Akbulut)
