@@ -19,6 +19,7 @@
 | Implementing modify tags & moderator feedback for moderator | [#516](https://github.com/bounswe/bounswe2023group3/issues/516) | FE/Berk | 12.12.2023 | --- | 3h | --- |
 | Annotations for badges | [#550](https://github.com/bounswe/bounswe2023group3/issues/550) | FE/Ali | 12.12.2023 | --- | 2h | --- |
 | Add more poll and users | [#551](https://github.com/bounswe/bounswe2023group3/issues/551) | FE/Ali | 12.12.2023 | --- | 1.5hr | --- |
+| Add date info to comments | [#552](https://github.com/bounswe/bounswe2023group3/issues/552) | FE/Ali | 12.12.2023 | --- | 1h | --- |
 | Semantic Search | [#520](https://github.com/bounswe/bounswe2023group3/issues/520) | BE/Batuhan Çetin | 12.12.2023 | --- | 3hr | --- |
 | Change Password | [#518](https://github.com/bounswe/bounswe2023group3/issues/518) | BE/Batuhan Çetin | 10.12.2023 | [#541](https://github.com/bounswe/bounswe2023group3/issues/541) | 1hr | 1hr |
 | Annotation | [#531](https://github.com/bounswe/bounswe2023group3/issues/531) | BE/Alp Tuna | 12.12.2023 | [#554](https://github.com/bounswe/bounswe2023group3/pull/554) | 3hr | 3hr |
@@ -44,13 +45,8 @@ Batuhan Çetin: I wasn't able to complete my semantic search [task](https://gith
 | --- | --- | --- | --- | --- |
 | Add users pending request page | [#556](https://github.com/bounswe/bounswe2023group3/issues/556) | FE/Beyza | 19.12.2023 | 1hr |
 | Add sectioning to polls | [#557](https://github.com/bounswe/bounswe2023group3/issues/557) | FE/Berk, FE/Serra | 19.12.2023 | 1.5hr |
-| Rating | --- | BE/Batuhan İlhan | 19.12.2023 | 4hr |
-| Semantic Search | [#520](https://github.com/bounswe/bounswe2023group3/issues/520) | BE/Batuhan Çetin | 19.12.2023 | 4hr |
-| Annotation Refactor | [#559](https://github.com/bounswe/bounswe2023group3/issues/559) | BE/Alp Tuna | 19.12.2023 | 5hr |
-
-
-## Path Convergence
-For the upcoming two weeks, we need to complete the voting mechanism, add rating, ranks and leaderboard. These are dependent on each other so we built a convergence path for these tasks. The diagram can be seen below:
+| Implement ranking functionality| [#557](https://github.com/bounswe/bounswe2023group3/issues/557) | BE/ Batuhan İlhan | 19.12.2023 | 4hr |
+| Add image url field to polls| [#560](https://github.com/bounswe/bounswe2023group3/issues/557) | BE/ Batuhan İlhan | 19.12.2023 | 4hr |
 
 
 ## Participants
