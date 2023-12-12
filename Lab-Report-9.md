@@ -39,6 +39,7 @@
 ## Planned vs. Actual
 - Batuhan Çetin: I wasn't able to complete my semantic search [task](https://github.com/bounswe/bounswe2023group3/issues/520). Semantic search development is still in progress.
 - Beyza Akçınar: My task under issue [#513](https://github.com/bounswe/bounswe2023group3/issues/513) side-bar design improvement is not completed yet and extended to next week.
+- Faruk: I didn't yet complete the [#528](https://github.com/bounswe/bounswe2023group3/issues/528)
 
 
 ## Your plans for the next week
