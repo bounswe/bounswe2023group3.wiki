@@ -30,7 +30,7 @@
 | Enable user to make multiple comments on polls | [#534](https://github.com/bounswe/bounswe2023group3/issues/534) | BE/Batuhan İlhan | 12.12.2023 | [#544](https://github.com/bounswe/bounswe2023group3/pull/544)  | 1hr | 45m |
 | Create voting mechanism | [#521](https://github.com/bounswe/bounswe2023group3/issues/521) | MT/Baturhan | 12.12.2023 | --- | 3hr | --- |
 | Moderator settle poll mechanism | [#519](https://github.com/bounswe/bounswe2023group3/issues/519) | MT/Simar | 12.12.2023 | [#561](https://github.com/bounswe/bounswe2023group3/pull/561) | 2.5hr | 2h |
-| Fix comment bug | [#524](https://github.com/bounswe/bounswe2023group3/issues/524) | MT/Faruk | 12.12.2023 | --- | 1hr | --- |
+| Fix comment bug | [#524](https://github.com/bounswe/bounswe2023group3/issues/524) | MT/Faruk | 12.12.2023 | [#555](https://github.com/bounswe/bounswe2023group3/pull/555) | 1hr | 2hr |
 | Add pending polls to profile page | [#528](https://github.com/bounswe/bounswe2023group3/issues/528) | MT/Faruk | 12.12.2023 | --- | 1hr | --- |
 | Milestone 2 review fixes | [#523](https://github.com/bounswe/bounswe2023group3/issues/523) | MT/Berke | 12.12.2023 | --- | 1.5hr | --- |
 | Like dislike mechanism | [#522](https://github.com/bounswe/bounswe2023group3/issues/522) | MT/Berke | 12.12.2023 | --- | 1.5hr | --- |
@@ -58,6 +58,9 @@
 | Semantic Search | [#520](https://github.com/bounswe/bounswe2023group3/issues/520) | BE/Batuhan Çetin | 19.12.2023 | 4hr |
 | Implement Notification | [#570](https://github.com/bounswe/bounswe2023group3/issues/570) | MT/Baturhan | 19.12.2023 | 4hr |
 | Implement Annotations | [#571](https://github.com/bounswe/bounswe2023group3/issues/571) | MT/Berke, MT/Simar | 19.12.2023 | 4hr |
+| Add user profile link in polls | [#572](https://github.com/bounswe/bounswe2023group3/issues/572) | MT/Faruk | 19.12.2023 | 0.5hr |
+| fix profile pictures in polls | [#573](https://github.com/bounswe/bounswe2023group3/issues/573) | MT/Faruk | 19.12.2023 | 1hr |
+| edit profile page | [#574](https://github.com/bounswe/bounswe2023group3/issues/574) | MT/Faruk | 19.12.2023 | 2hr |
 
 
 ## Path Convergence
