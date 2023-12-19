@@ -46,7 +46,7 @@
 | Add current user information to ranking endpoint | [#620](https://github.com/bounswe/bounswe2023group3/issues/620) | BE/Batuhan İlhan | 24.12.2023 | 0.5hr |
 | Creation of tags refactor | [#615](https://github.com/bounswe/bounswe2023group3/issues/615) | BE/Batuhan Çetin | 24.12.2023 | 1hr |
 | Searching of tags refactor | [#617](https://github.com/bounswe/bounswe2023group3/issues/617) | BE/Batuhan Çetin | 24.12.2023 | 0.5hr |
-| User Keyword Search | [#622](https://github.com/bounswe/bounswe2023group3/issues/622) | BE/Batuhan Çetin | 24.12.2023 | 1.5hr |
+| User Keyword Search | [#622](https://github.com/bounswe/bounswe2023group3/issues/622) | BE/Batuhan Çetin | 26.12.2023 | 1.5hr |
 | Vote infos on fetch polls | --- | BE/Alp Tuna | 26.12.2023 | 2.5hr |
 
 
