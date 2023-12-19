@@ -34,6 +34,7 @@
 * Hatice Serra Hakyemez: I couldn't complete [this](https://github.com/bounswe/bounswe2023group3/issues/567) issue.
 * Hatice Serra Hakyemez: I forgot that Berk already implemented the [adding sectioning](https://github.com/bounswe/bounswe2023group3/issues/563) task last week, and opened an unnecessary issue. His PR can be seen [here](https://github.com/bounswe/bounswe2023group3/pull/577). (This was an error on my part, Berk shouldn't be hold accountable)
 * Berk: I completed the issue of the previous week. [PR](https://github.com/bounswe/bounswe2023group3/pull/623)
+* Berk: I removed myself from the issues  [#563](https://github.com/bounswe/bounswe2023group3/issues/563) and [#568](https://github.com/bounswe/bounswe2023group3/issues/568) as they were resolved by my friends and my input was not necessary
 
 ## Your plans for the next week
 | Description | Issue | Assignee | Due | Estimated Duration |
