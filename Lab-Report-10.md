@@ -8,13 +8,13 @@
 ## What was planned for the week? How did it go?
 | Description | Issue | Assignee | Due | PR | Estimated Duration | Actual Duration |
 | --- | --- | --- | --- | --- | --- | --- |
-| Add users pending request page | [#556](https://github.com/bounswe/bounswe2023group3/issues/556) | FE/Beyza | 19.12.2023 | --- | 1hr | --- |
-| Improve side-bar styling | [#562](https://github.com/bounswe/bounswe2023group3/issues/562) | FE/Beyza | 19.12.2023 | --- | 1hr | --- |
+| Add users pending request page | [#556](https://github.com/bounswe/bounswe2023group3/issues/556) | FE/Beyza | 19.12.2023 | [#642](https://github.com/bounswe/bounswe2023group3/pull/642) | 1hr | 1hr |
+| Improve side-bar styling | [#562](https://github.com/bounswe/bounswe2023group3/issues/562) | FE/Beyza | 19.12.2023 | [#642](https://github.com/bounswe/bounswe2023group3/pull/642) | 1hr | 1.5hr |
 | Add sectioning to polls | [#557](https://github.com/bounswe/bounswe2023group3/issues/557) | FE/Berk, FE/Serra | 19.12.2023 | --- | 1.5hr | --- |
 | Add images to poll | [#563](https://github.com/bounswe/bounswe2023group3/issues/563) | FE/Berk, FE/Ali | 19.12.2023 | [#638](https://github.com/bounswe/bounswe2023group3/pull/638) | 1.5hr | 2hr |
 | Complete moderator requirements | [#564](https://github.com/bounswe/bounswe2023group3/issues/564) | FE/Serra, FE/Ali | 19.12.2023 | [#582](https://github.com/bounswe/bounswe2023group3/pull/582) | 1.5hr | 1.5hr |
 | Add view for seeing followers and followings | [#565](https://github.com/bounswe/bounswe2023group3/issues/565) | FE/Serra | 19.12.2023 | [#582](https://github.com/bounswe/bounswe2023group3/pull/582) | 1.5hr | 1hr |
-| Improve detailed poll request page for moderator | [#566](https://github.com/bounswe/bounswe2023group3/issues/564) | FE/Beyza | 19.12.2023 | --- | 1.5hr | --- |
+| Improve detailed poll request page for moderator | [#566](https://github.com/bounswe/bounswe2023group3/issues/564) | FE/Beyza | 19.12.2023 | [#642](https://github.com/bounswe/bounswe2023group3/pull/642) | 1.5hr | 1hr |
 | Improve voting view | [#567](https://github.com/bounswe/bounswe2023group3/issues/567) | FE/Serra | 19.12.2023 | --- | 1.5hr | --- |
 | Handle console error messages | [#568](https://github.com/bounswe/bounswe2023group3/issues/568) | FE/Berk, FE/Serra | 19.12.2023 | [#582](https://github.com/bounswe/bounswe2023group3/pull/582) | 1hr | 1hr |
 | Implement ranking functionality| [#558](https://github.com/bounswe/bounswe2023group3/issues/558) | BE/ Batuhan İlhan | 19.12.2023 | [#585](https://github.com/bounswe/bounswe2023group3/issues/585) | 4hr | 4hr|
