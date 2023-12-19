@@ -35,7 +35,7 @@
 * Hatice Serra Hakyemez: I forgot that Berk already implemented the [adding sectioning](https://github.com/bounswe/bounswe2023group3/issues/563) task last week, and opened an unnecessary issue. His PR can be seen [here](https://github.com/bounswe/bounswe2023group3/pull/577). (This was an error on my part, Berk shouldn't be hold accountable)
 * Berk: I completed the issue of the previous week. [PR](https://github.com/bounswe/bounswe2023group3/pull/623)
 * Berk: I removed myself from the issues  [#563](https://github.com/bounswe/bounswe2023group3/issues/563) and [#568](https://github.com/bounswe/bounswe2023group3/issues/568) as they were resolved by my friends and my input was not necessary
-Baturhan: after meeting with backend team, I changed my plan from implementing [#570](https://github.com/bounswe/bounswe2023group3/issues/570) to [#588](https://github.com/bounswe/bounswe2023group3/issues/588). [PR](https://github.com/bounswe/bounswe2023group3/pull/611)
+* Baturhan: after meeting with backend team, I changed my plan from implementing [#570](https://github.com/bounswe/bounswe2023group3/issues/570) to [#588](https://github.com/bounswe/bounswe2023group3/issues/588). [PR](https://github.com/bounswe/bounswe2023group3/pull/611)
 
 ## Your plans for the next week
 | Description | Issue | Assignee | Due | Estimated Duration |
@@ -69,6 +69,10 @@ Baturhan: after meeting with backend team, I changed my plan from implementing [
 | Fix leaderboard system bugs | [#631](https://github.com/bounswe/bounswe2023group3/issues/631) | MT/Baturhan | 25.12.2023 | 0.5hr |
 | Implement settings page | [#630](https://github.com/bounswe/bounswe2023group3/issues/630) | MT/Baturhan | 25.12.2023 | 2hr |
 | Moderator approve page error fix | [#603](https://github.com/bounswe/bounswe2023group3/issues/603) | MT/Baturhan | 25.12.2023 | 1hr |
+| Moderator approve page error fix | [589](https://github.com/bounswe/bounswe2023group3/issues/589) | MT/Faruk| 25.12.2023 | 1hr |
+| Moderator approve page error fix | [609](https://github.com/bounswe/bounswe2023group3/issues/609) | MT/Faruk| 25.12.2023 | 1hr |
+| Moderator approve page error fix | [640](https://github.com/bounswe/bounswe2023group3/issues/640) | MT/Faruk| 25.12.2023 | 1hr |
+| Moderator approve page error fix | [641](https://github.com/bounswe/bounswe2023group3/issues/641) | MT/Faruk| 25.12.2023 | 1hr |
 
 ## Participants
 - [Ali Üçer](https://github.com/bounswe/bounswe2023group3/wiki/About-Ali-%C3%9C%C3%A7er)
