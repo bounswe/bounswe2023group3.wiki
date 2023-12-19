@@ -37,9 +37,11 @@
 | --- | --- | --- | --- | --- |
 | Include semantic search to home page | [#614](https://github.com/bounswe/bounswe2023group3/issues/614)| FE/Berk | 24.12.2023 | 2hr |
 | Add annotations to frontend | [#616](https://github.com/bounswe/bounswe2023group3/issues/616)| FE/Serra | 24.12.2023 | 2hr |
-| Implement rating algorithm | --- | BE/Batuhan | --- | 2hr |
-| Add an default global tag for all polls | --- |BE/Batuhan | --- | 0.5hr |
-| Add current user information to ranking endpoint | --- | BE/Batuhan | --- | 0.5hr |
+| Implement rating algorithm | --- | BE/Batuhan İlhan | --- | 2hr |
+| Add an default global tag for all polls | --- |BE/Batuhan İlhan | --- | 0.5hr |
+| Add current user information to ranking endpoint | --- | BE/Batuhan İlhan | --- | 0.5hr |
+| Creation of tags refactor | [#615](https://github.com/bounswe/bounswe2023group3/issues/615) | BE/Batuhan Çetin | 24.12.2023 | 1hr |
+| Searching of tags refactor | [#617](https://github.com/bounswe/bounswe2023group3/issues/617) | BE/Batuhan Çetin | 24.12.2023 | 0.5hr |
 
 
 
