@@ -22,7 +22,7 @@
 | Semantic Search | [#520](https://github.com/bounswe/bounswe2023group3/issues/520) | BE/Batuhan Çetin | 19.12.2023 | [#593](https://github.com/bounswe/bounswe2023group3/pull/593) | 4hr | 4hr |
 | Refactor Annotation | [#559](https://github.com/bounswe/bounswe2023group3/issues/559) | BE/Alp Tuna | 19.12.2023 | [#586](https://github.com/bounswe/bounswe2023group3/pull/586) | 4hr | 4hr |
 | Implement Notification | [#570](https://github.com/bounswe/bounswe2023group3/issues/570) | MT/Baturhan | 19.12.2023 | --- | 4hr | --- |
-| Implement Annotations | [#571](https://github.com/bounswe/bounswe2023group3/issues/571) | MT/Berke, MT/Simar | 19.12.2023 | --- | 4hr | --- |
+| Implement Annotations | [#571](https://github.com/bounswe/bounswe2023group3/issues/571) | MT/Berke, MT/Simar | 19.12.2023 | [#606](https://github.com/bounswe/bounswe2023group3/pull/606) , [#607](https://github.com/bounswe/bounswe2023group3/pull/607) | 4hr | 4h|
 | Add user profile link in polls | [#572](https://github.com/bounswe/bounswe2023group3/issues/572) | MT/Faruk | 19.12.2023 | [#590](https://github.com/bounswe/bounswe2023group3/pull/590) | 0.5hr | 0.5hr |
 | fix profile pictures in polls | [#573](https://github.com/bounswe/bounswe2023group3/issues/573) | MT/Faruk | 19.12.2023 | [#608](https://github.com/bounswe/bounswe2023group3/pull/608) | 1hr | 2hr |
 | edit profile page | [#574](https://github.com/bounswe/bounswe2023group3/issues/574) | MT/Faruk | 19.12.2023 | [#601](https://github.com/bounswe/bounswe2023group3/pull/601) | 2hr | 2hr |
