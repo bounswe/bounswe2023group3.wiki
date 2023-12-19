@@ -55,14 +55,15 @@
 | Display polls from followed users on homepage | [#636](https://github.com/bounswe/bounswe2023group3/issues/636) | MT/Berke | 25.12.2023 | 1hr |
 | Implement annotations to detailed poll pages | [#635](https://github.com/bounswe/bounswe2023group3/issues/635) | MT/Berke | 25.12.2023 | 1hr |
 | Make necessary connections to the backend and implement searching | [#634](https://github.com/bounswe/bounswe2023group3/issues/634) | MT/Berke | 25.12.2023 | 1.5hr |
-| Connect annotations to backend server | [#612](https://github.com/bounswe/bounswe2023group3/issues/612) | MT/Berke, Simar | 25.12.2023 | 1.5hr |
-| Implement annotation creation | [#637](https://github.com/bounswe/bounswe2023group3/issues/637) | MT/Berke, Simar | 25.12.2023 | 1.5hr |
+| Connect annotations to backend server | [#612](https://github.com/bounswe/bounswe2023group3/issues/612) | MT/Berke, Simar | 25.12.2023 | 2.5hr |
+| Implement annotation creation | [#637](https://github.com/bounswe/bounswe2023group3/issues/637) | MT/Berke, Simar | 25.12.2023 | 2.5hr |
 | Backend connection for settle requests | [#643](https://github.com/bounswe/bounswe2023group3/issues/643) | MT/Simar | 25.12.2023 | 1hr |
 | Fix loading screen | [#644](https://github.com/bounswe/bounswe2023group3/issues/644) | MT/Simar | 25.12.2023 | 1hr |
-| Fix loading screen | [#644](https://github.com/bounswe/bounswe2023group3/issues/644) | MT/Simar | 25.12.2023 | 1hr |
-| Fix loading screen | [#644](https://github.com/bounswe/bounswe2023group3/issues/644) | MT/Simar | 25.12.2023 | 1hr |
-| Fix loading screen | [#644](https://github.com/bounswe/bounswe2023group3/issues/644) | MT/Simar | 25.12.2023 | 1hr |
-
+| Implement application page for new moderators| [#633](https://github.com/bounswe/bounswe2023group3/issues/633) | MT/Baturhan | 25.12.2023 | 2hr |
+| Fix voting system bugs | [#632](https://github.com/bounswe/bounswe2023group3/issues/632) | MT/Baturhan | 25.12.2023 | 0.5hr |
+| Fix leaderboard system bugs | [#631](https://github.com/bounswe/bounswe2023group3/issues/631) | MT/Baturhan | 25.12.2023 | 0.5hr |
+| Implement settings page | [#630](https://github.com/bounswe/bounswe2023group3/issues/630) | MT/Baturhan | 25.12.2023 | 2hr |
+| Moderator approve page error fix | [#603](https://github.com/bounswe/bounswe2023group3/issues/603) | MT/Baturhan | 25.12.2023 | 1hr |
 
 ## Participants
 - [Ali Üçer](https://github.com/bounswe/bounswe2023group3/wiki/About-Ali-%C3%9C%C3%A7er)
