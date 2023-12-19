@@ -29,6 +29,8 @@
 
 
 ## Planned vs. Actual
+Batuhan Çetin: I implemented two bugfix issues on semantic search issue:[#596](https://github.com/bounswe/bounswe2023group3/issues/596) pr: [#597](https://github.com/bounswe/bounswe2023group3/pull/597), issue: [#598](https://github.com/bounswe/bounswe2023group3/issues/598), pr:[#599](https://github.com/bounswe/bounswe2023group3/pull/599).
+Batuhan Çetin: I implemented moderator fetch polls with isSettled query endpoint issue: [#602](https://github.com/bounswe/bounswe2023group3/issues/602) pr: [#605](https://github.com/bounswe/bounswe2023group3/pull/605).
 
 ## Your plans for the next week
 | Description | Issue | Assignee | Due | Estimated Duration |
