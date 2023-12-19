@@ -44,6 +44,7 @@
 | Implement rating algorithm |[#618](https://github.com/bounswe/bounswe2023group3/issues/618) | BE/Batuhan İlhan | 24.12.2023 | 2hr |
 | Add a default global tag for all polls | [#619](https://github.com/bounswe/bounswe2023group3/issues/619) |BE/Batuhan İlhan | 24.12.2023 | 0.5hr |
 | Add current user information to ranking endpoint | [#620](https://github.com/bounswe/bounswe2023group3/issues/620) | BE/Batuhan İlhan | 24.12.2023 | 0.5hr |
+| Add vote distributions to poll/id endpoint | [#626](https://github.com/bounswe/bounswe2023group3/issues/626) |BE/Batuhan İlhan | 26.12.2023 | 1hr |
 | Add sorting to fetch comments | [#619](https://github.com/bounswe/bounswe2023group3/issues/619) |BE/Alp Tuna | 24.12.2023 | 0.5hr |
 | Creation of tags refactor | [#615](https://github.com/bounswe/bounswe2023group3/issues/615) | BE/Batuhan Çetin | 24.12.2023 | 1hr |
 | Searching of tags refactor | [#617](https://github.com/bounswe/bounswe2023group3/issues/617) | BE/Batuhan Çetin | 24.12.2023 | 0.5hr |
