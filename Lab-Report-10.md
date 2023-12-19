@@ -65,7 +65,7 @@
 | Backend connection for settle requests | [#643](https://github.com/bounswe/bounswe2023group3/issues/643) | MT/Simar | 25.12.2023 | 1hr |
 | Fix loading screen | [#644](https://github.com/bounswe/bounswe2023group3/issues/644) | MT/Simar | 25.12.2023 | 1hr |
 | Implement application page for new moderators| [#633](https://github.com/bounswe/bounswe2023group3/issues/633) | MT/Baturhan | 25.12.2023 | 2hr |
-| Fix voting system bugs | [#632](https://github.com/bounswe/bounswe2023group3/issues/632) | MT/Baturhan | 25.12.2023 | 0.5hr |
+| Update voting system and connect to backend | [#632](https://github.com/bounswe/bounswe2023group3/issues/632) | MT/Baturhan | 25.12.2023 | 2hr |
 | Fix leaderboard system bugs | [#631](https://github.com/bounswe/bounswe2023group3/issues/631) | MT/Baturhan | 25.12.2023 | 0.5hr |
 | Implement settings page | [#630](https://github.com/bounswe/bounswe2023group3/issues/630) | MT/Baturhan | 25.12.2023 | 2hr |
 | Moderator approve page error fix | [#603](https://github.com/bounswe/bounswe2023group3/issues/603) | MT/Baturhan | 25.12.2023 | 1hr |
