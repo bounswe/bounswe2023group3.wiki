@@ -1,0 +1,50 @@
+# Project Development Weekly Progress Report 10
+**Team Name:** Group 3 - Prediction Poll  
+**Date:** 19.12.2023
+
+## Progress Summary
+**This week**, . **Looking ahead to the next week**, .
+
+## What was planned for the week? How did it go?
+| Description | Issue | Assignee | Due | PR | Estimated Duration | Actual Duration |
+| --- | --- | --- | --- | --- | --- | --- |
+| Add users pending request page | [#556](https://github.com/bounswe/bounswe2023group3/issues/556) | FE/Beyza | 19.12.2023 | --- | 1hr | --- |
+| Improve side-bar styling | [#562](https://github.com/bounswe/bounswe2023group3/issues/562) | FE/Beyza | 19.12.2023 | --- | 1hr | --- |
+| Add sectioning to polls | [#557](https://github.com/bounswe/bounswe2023group3/issues/557) | FE/Berk, FE/Serra | 19.12.2023 | --- | 1.5hr | --- |
+| Add images to poll | [#563](https://github.com/bounswe/bounswe2023group3/issues/563) | FE/Berk, FE/Ali | 19.12.2023 | --- | 1.5hr | --- |
+| Complete moderator requirements | [#564](https://github.com/bounswe/bounswe2023group3/issues/564) | FE/Serra, FE/Ali | 19.12.2023 | --- | 1.5hr | --- |
+| Add view for seeing followers and followings | [#565](https://github.com/bounswe/bounswe2023group3/issues/565) | FE/Serra | 19.12.2023 | --- | 1.5hr | --- |
+| Improve detailed poll request page for moderator | [#566](https://github.com/bounswe/bounswe2023group3/issues/564) | FE/Beyza | 19.12.2023 | --- | 1.5hr | --- |
+| Improve voting view | [#567](https://github.com/bounswe/bounswe2023group3/issues/567) | FE/Serra | 19.12.2023 | --- | 1.5hr | --- |
+| Handle console error messages | [#568](https://github.com/bounswe/bounswe2023group3/issues/568) | FE/Berk, FE/Serra | 19.12.2023 | --- | 1hr | --- |
+| Implement ranking functionality| [#558](https://github.com/bounswe/bounswe2023group3/issues/558) | BE/ Batuhan İlhan | 19.12.2023 | --- | 4hr | --- |
+| Add image url field to polls| [#560](https://github.com/bounswe/bounswe2023group3/issues/560) | BE/ Batuhan İlhan | 19.12.2023 | --- | 1hr | --- |
+| Semantic Search | [#520](https://github.com/bounswe/bounswe2023group3/issues/520) | BE/Batuhan Çetin | 19.12.2023 | --- | 4hr | --- |
+| Refactor Annotation | [#559](https://github.com/bounswe/bounswe2023group3/issues/559) | BE/Alp Tuna | 19.12.2023 | --- | 4hr | --- |
+| Implement Notification | [#570](https://github.com/bounswe/bounswe2023group3/issues/570) | MT/Baturhan | 19.12.2023 | --- | 4hr | --- |
+| Implement Annotations | [#571](https://github.com/bounswe/bounswe2023group3/issues/571) | MT/Berke, MT/Simar | 19.12.2023 | --- | 4hr | --- |
+| Add user profile link in polls | [#572](https://github.com/bounswe/bounswe2023group3/issues/572) | MT/Faruk | 19.12.2023 | --- | 0.5hr | --- |
+| fix profile pictures in polls | [#573](https://github.com/bounswe/bounswe2023group3/issues/573) | MT/Faruk | 19.12.2023 | --- | 1hr | --- |
+| edit profile page | [#574](https://github.com/bounswe/bounswe2023group3/issues/574) | MT/Faruk | 19.12.2023 | --- | 2hr | --- |
+
+
+## Planned vs. Actual
+
+## Your plans for the next week
+| Description | Issue | Assignee | Due | Estimated Duration |
+| --- | --- | --- | --- | --- |
+
+
+
+## Participants
+- [Ali Üçer](https://github.com/bounswe/bounswe2023group3/wiki/About-Ali-%C3%9C%C3%A7er)
+- [Alp Tuna](https://github.com/bounswe/bounswe2023group3/wiki/About-Alp-Tuna) (Communicator)
+- [Batuhan Çetin](https://github.com/bounswe/bounswe2023group3/wiki/About-Batuhan-%C3%87etin)
+- [Beyza Akçınar](https://github.com/bounswe/bounswe2023group3/wiki/About-Beyza-Ak%C3%A7%C4%B1nar)
+- [Faruk Yıldırım](https://github.com/bounswe/bounswe2023group3/wiki/About-Faruk-Y%C4%B1ld%C4%B1r%C4%B1m)
+- [Hatice Serra Hakyemez](https://github.com/bounswe/bounswe2023group3/wiki/About-Hatice-Serra-Hakyemez)
+- [Muhammet Batuhan İlhan](https://github.com/bounswe/bounswe2023group3/wiki/About-Muhammet-Batuhan-%C4%B0lhan)
+- [Simar Achmet Kechagia](https://github.com/bounswe/bounswe2023group3/wiki/About-Simar-Achmet-Kechagia)
+- [Mustafa Berk Turgut](https://github.com/bounswe/bounswe2023group3/wiki/About-Berk-Turgut)
+- [Berke Çalışkan](https://github.com/bounswe/bounswe2023group3/wiki/About-Berke-Çalışkan)
+- [Taha Baturhan Akbulut](https://github.com/bounswe/bounswe2023group3/wiki/About-Taha-Baturhan-Akbulut)
