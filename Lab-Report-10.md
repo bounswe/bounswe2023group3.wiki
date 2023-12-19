@@ -35,6 +35,8 @@
 ## Your plans for the next week
 | Description | Issue | Assignee | Due | Estimated Duration |
 | --- | --- | --- | --- | --- |
+| Include semantic search to home page | [#614](https://github.com/bounswe/bounswe2023group3/issues/614)| FE/Berk | 24.12.2023 | 2hr |
+| Add annotations to frontend | [#616](https://github.com/bounswe/bounswe2023group3/issues/616)| FE/Serra | 24.12.2023 | 2hr |
 | Implement rating algorithm | --- | BE/Batuhan | --- | 2hr |
 | Add an default global tag for all polls | --- |BE/Batuhan | --- | 0.5hr |
 | Add current user information to ranking endpoint | --- | BE/Batuhan | --- | 0.5hr |
