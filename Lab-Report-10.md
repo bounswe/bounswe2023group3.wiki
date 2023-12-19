@@ -32,7 +32,7 @@
 * Batuhan Çetin: I implemented two bugfix issues on semantic search issue:[#596](https://github.com/bounswe/bounswe2023group3/issues/596) pr: [#597](https://github.com/bounswe/bounswe2023group3/pull/597), issue: [#598](https://github.com/bounswe/bounswe2023group3/issues/598), pr:[#599](https://github.com/bounswe/bounswe2023group3/pull/599).
 * Batuhan Çetin: I implemented moderator fetch polls with isSettled query endpoint issue: [#602](https://github.com/bounswe/bounswe2023group3/issues/602) pr: [#605](https://github.com/bounswe/bounswe2023group3/pull/605).
 * Hatice Serra Hakyemez: I couldn't complete [this](https://github.com/bounswe/bounswe2023group3/issues/567) issue.
-* Hatice Serra Hakyemez: I forgot that Berk already implemented the [adding sectioning](https://github.com/bounswe/bounswe2023group3/issues/563) task last week, and opened an unnecessary issue. His PR can be seen [here](https://github.com/bounswe/bounswe2023group3/pull/577). (This was an error on my part, Berk shouldn't be hold accountable.)
+* Hatice Serra Hakyemez: I forgot that Berk already implemented the [adding sectioning](https://github.com/bounswe/bounswe2023group3/issues/563) task last week, and opened an unnecessary issue. His PR can be seen [here](https://github.com/bounswe/bounswe2023group3/pull/577). (This was an error on my part, Berk shouldn't be hold accountable / Neither should Serra, I forgive her - Berk)
 
 ## Your plans for the next week
 | Description | Issue | Assignee | Due | Estimated Duration |
