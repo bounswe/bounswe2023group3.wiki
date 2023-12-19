@@ -57,6 +57,7 @@
 | User Keyword Search | [#622](https://github.com/bounswe/bounswe2023group3/issues/622) | BE/Batuhan Çetin | 26.12.2023 | 1.5hr |
 | Vote infos on fetch polls | [#625](https://github.com/bounswe/bounswe2023group3/issues/625) | BE/Alp Tuna | 26.12.2023 | 2.5hr |
 | New endpoint that takes pollIds instead in annotation server | [#629](https://github.com/bounswe/bounswe2023group3/issues/629) | BE/Alp Tuna | 25.12.2023 | 1.5hr |
+| Tag update feature for moderators | [#649](https://github.com/bounswe/bounswe2023group3/issues/649) | BE/Alp Tuna | 25.12.2023 | 1.5hr |
 | Display polls from followed users on homepage | [#636](https://github.com/bounswe/bounswe2023group3/issues/636) | MT/Berke | 25.12.2023 | 1hr |
 | Implement annotations to detailed poll pages | [#635](https://github.com/bounswe/bounswe2023group3/issues/635) | MT/Berke | 25.12.2023 | 1hr |
 | Make necessary connections to the backend and implement searching | [#634](https://github.com/bounswe/bounswe2023group3/issues/634) | MT/Berke | 25.12.2023 | 1.5hr |
