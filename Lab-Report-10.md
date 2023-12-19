@@ -38,7 +38,9 @@
 | Description | Issue | Assignee | Due | Estimated Duration |
 | --- | --- | --- | --- | --- |
 | Include semantic search to home page | [#614](https://github.com/bounswe/bounswe2023group3/issues/614)| FE/Berk | 24.12.2023 | 2hr |
-| Add annotations to frontend | [#616](https://github.com/bounswe/bounswe2023group3/issues/616)| FE/Serra | 24.12.2023 | 2hr |
+| Add annotations to frontend | [#616](https://github.com/bounswe/bounswe2023group3/issues/616)| FE/Serra | 24.12.2023 | 4hr |
+| Improve voting view | [#567](https://github.com/bounswe/bounswe2023group3/issues/567)| FE/Serra | 24.12.2023 | 1hr |
+| Add report by comment | [#621](https://github.com/bounswe/bounswe2023group3/issues/621)| FE/Serra | 24.12.2023 | 1hr |
 | Implement rating algorithm | --- | BE/Batuhan İlhan | --- | 2hr |
 | Add a default global tag for all polls | --- |BE/Batuhan İlhan | --- | 0.5hr |
 | Add current user information to ranking endpoint | --- | BE/Batuhan İlhan | --- | 0.5hr |
