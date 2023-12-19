@@ -45,6 +45,7 @@
 | Add report by comment | [#621](https://github.com/bounswe/bounswe2023group3/issues/621)| FE/Serra | 24.12.2023 | 1hr |
 | Improve edit profile and settings design | [#646](https://github.com/bounswe/bounswe2023group3/issues/646)| FE/Beyza | 24.12.2023 | 1hr |
 | Add image field to poll creation request | [#647](https://github.com/bounswe/bounswe2023group3/issues/647)| FE/Beyza | 24.12.2023 | 1hr |
+| Improve settle outcome request styling | [#648](https://github.com/bounswe/bounswe2023group3/issues/648)| FE/Beyza | 24.12.2023 | 1hr |
 | Implement rating algorithm |[#618](https://github.com/bounswe/bounswe2023group3/issues/618) | BE/Batuhan İlhan | 24.12.2023 | 2hr |
 | Add a default global tag for all polls | [#619](https://github.com/bounswe/bounswe2023group3/issues/619) |BE/Batuhan İlhan | 24.12.2023 | 0.5hr |
 | Add current user information to ranking endpoint | [#620](https://github.com/bounswe/bounswe2023group3/issues/620) | BE/Batuhan İlhan | 24.12.2023 | 0.5hr |
