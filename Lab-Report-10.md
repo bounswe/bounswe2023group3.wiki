@@ -50,7 +50,7 @@
 | Searching of tags refactor | [#617](https://github.com/bounswe/bounswe2023group3/issues/617) | BE/Batuhan Çetin | 24.12.2023 | 0.5hr |
 | User Keyword Search | [#622](https://github.com/bounswe/bounswe2023group3/issues/622) | BE/Batuhan Çetin | 26.12.2023 | 1.5hr |
 | Vote infos on fetch polls | [#625](https://github.com/bounswe/bounswe2023group3/issues/625) | BE/Alp Tuna | 26.12.2023 | 2.5hr |
-| New endpoint that takes pollIds instead in annotation server | [#625](https://github.com/bounswe/bounswe2023group3/issues/625) | BE/Alp Tuna | 25.12.2023 | 1.5hr |
+| New endpoint that takes pollIds instead in annotation server | [#629](https://github.com/bounswe/bounswe2023group3/issues/629) | BE/Alp Tuna | 25.12.2023 | 1.5hr |
 
 
 ## Participants
