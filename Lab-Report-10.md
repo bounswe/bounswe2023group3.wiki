@@ -57,6 +57,11 @@
 | Make necessary connections to the backend and implement searching | [#634](https://github.com/bounswe/bounswe2023group3/issues/634) | MT/Berke | 25.12.2023 | 1.5hr |
 | Connect annotations to backend server | [#612](https://github.com/bounswe/bounswe2023group3/issues/612) | MT/Berke, Simar | 25.12.2023 | 1.5hr |
 | Implement annotation creation | [#637](https://github.com/bounswe/bounswe2023group3/issues/637) | MT/Berke, Simar | 25.12.2023 | 1.5hr |
+| Backend connection for settle requests | [#643](https://github.com/bounswe/bounswe2023group3/issues/643) | MT/Simar | 25.12.2023 | 1hr |
+| Fix loading screen | [#644](https://github.com/bounswe/bounswe2023group3/issues/644) | MT/Simar | 25.12.2023 | 1hr |
+| Fix loading screen | [#644](https://github.com/bounswe/bounswe2023group3/issues/644) | MT/Simar | 25.12.2023 | 1hr |
+| Fix loading screen | [#644](https://github.com/bounswe/bounswe2023group3/issues/644) | MT/Simar | 25.12.2023 | 1hr |
+| Fix loading screen | [#644](https://github.com/bounswe/bounswe2023group3/issues/644) | MT/Simar | 25.12.2023 | 1hr |
 
 
 ## Participants
