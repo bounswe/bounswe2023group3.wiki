@@ -69,10 +69,10 @@
 | Fix leaderboard system bugs | [#631](https://github.com/bounswe/bounswe2023group3/issues/631) | MT/Baturhan | 25.12.2023 | 0.5hr |
 | Implement settings page | [#630](https://github.com/bounswe/bounswe2023group3/issues/630) | MT/Baturhan | 25.12.2023 | 2hr |
 | Moderator approve page error fix | [#603](https://github.com/bounswe/bounswe2023group3/issues/603) | MT/Baturhan | 25.12.2023 | 1hr |
-| Moderator approve page error fix | [589](https://github.com/bounswe/bounswe2023group3/issues/589) | MT/Faruk| 25.12.2023 | 1hr |
-| Moderator approve page error fix | [609](https://github.com/bounswe/bounswe2023group3/issues/609) | MT/Faruk| 25.12.2023 | 1hr |
-| Moderator approve page error fix | [640](https://github.com/bounswe/bounswe2023group3/issues/640) | MT/Faruk| 25.12.2023 | 1hr |
-| Moderator approve page error fix | [641](https://github.com/bounswe/bounswe2023group3/issues/641) | MT/Faruk| 25.12.2023 | 1hr |
+| modifications on comment widget | [589](https://github.com/bounswe/bounswe2023group3/issues/589) | MT/Faruk| 25.12.2023 | 1hr |
+| utilize updated endpoint for poll request creation | [609](https://github.com/bounswe/bounswe2023group3/issues/609) | MT/Faruk| 25.12.2023 | 1hr |
+| continue as guest feed | [640](https://github.com/bounswe/bounswe2023group3/issues/640) | MT/Faruk| 25.12.2023 | 1hr |
+| show xp of user in proflie page | [641](https://github.com/bounswe/bounswe2023group3/issues/641) | MT/Faruk| 25.12.2023 | 1hr |
 
 ## Participants
 - [Ali Üçer](https://github.com/bounswe/bounswe2023group3/wiki/About-Ali-%C3%9C%C3%A7er)
