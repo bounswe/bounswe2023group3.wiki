@@ -32,7 +32,9 @@
 
 ## Your plans for the next week
 | Description | Issue | Assignee | Due | Estimated Duration |
-| --- | --- | --- | --- | --- |
+| Implement rating algorithm | --- | BE/Batuhan | --- | 2hr |
+| Add an default global tag for all polls | BE/Batuhan | --- | --- | 0.5hr |
+| Add current user information to ranking endpoint | BE/Batuhan | --- | --- | 0.5hr |
 
 
 
