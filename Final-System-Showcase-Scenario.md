@@ -1,39 +1,43 @@
-We have an example scenario that would also be used as a reference for our milestone 2 presentation (the related requirement is noted in a paranthesis next to the step):
+# Frontend
 
-- Register with your email: 
-     email: `your_email`
-     password: 1234567890
-     username: poll_striker
+- Register to the application.
+- Log in to your account.
+- Check your email, enter your verification code to the system.
+- Go to your profile page and add a profile picture to your account.
+- Look through trending polls in the home page.
+- Like, comment and vote on some polls.
+- For a poll you are interested in, navigate to the user profile of its creator.
+- Follow the user, check out their ranks and badges. 
+- Check out the followers of the user, navigate to their profile.
+- View their page and report one of their polls.
+- Go to 'my profile' to see your voted and liked polls.
+- Create a poll request with an image.
+- View your pending requests.
+- Log out.
+- Log in with another already existing user.
+- Go to your profile and send an outcome verification request for one of your polls.
+- View your pending requests.
+- Go to home page.
+- View the settled polls of the users you are following (cross filter).
+- From leaderboard in home page, navigate to the profile of the first place user.
+- From the rank bar in their profile, select a tag and navigate to the page that includes the polls with that given tag.
+- View tag specific leaderboard.
+- Create an annotation on a poll question of another user.
+- Log out.
+- Log in with a moderator account.
+- From within the poll requests, outcome verification requests and report requests, find all the three requests that were sent previously in the scenario.
+- Approve the outcome verification request.
+- Disapprove some poll creation requests.
+- Log out.
 
-- Go to your email and look at your verification code. _(1.1.3)_
-- Go to login page enter your credentials: _(1.1.2)_
-    email: `your_email`
-    password: 1234567890
+# Mobile
 
-- You need to fill in your verification code in the page and you will be redirected to home page. (One time only) _(1.1.3)_
-- Click on a poll you are interested in from the home page.
-- Make a vote to the poll. _(1.3.1)_
-- Then change your idea and make an another vote. 
-- Like the post. _(1.3.3.)_
-- Read the comments and add a comment that you would like to write. _(1.3.2.)_
-- Click on the username or user photo and go to user's profile.  _(1.2.3.)_
-- Follow user. _(1.3.10.)_
-- Look at the users' polls.  _(1.2.1.)_
-- Click on create a poll request button on the lefts side of the screen. _(1.3.11.)_
-- Enter a poll question you would like to know the predictions of. _(1.3.11)_
-- Enter tags as you like. _(1.3.11)_
-- Add options as you like. _(1.3.11)_
-- Choose a deadline. _(1.3.11)_
-- Click send for approval. _(1.3.11)_
-- User logs out. _(1.3.13)_
-- Meanwhile, a moderator logs in with the given credentials:
-    username: xscdscd
-    password: xsdjncsdc
-- They click on 'see details' button on the corresponding poll request that has been sent for approval. _(1.4.1)_
-- They click approval. _(1.4.2)_
-- They log out from moderator account _(1.4.7)_
-- Log in as user again. _(1.1.2)_
-- Click 'my profile' button on the sidebar. Click 'created' section. 
-- See your newly created poll and enjoy your polling experience. 
-
-As you can see the implementation features cover most of the user and poll interactions such as liking, voting and commenting on a poll, creating a poll request, and also moderator and poll interactions such as approval or rejection. Moreover, there is user-user interactions like following a user and checking their profile and polls. 
+- Login as a moderator.
+- Approve the poll creation request that was created in the frontend.
+- Log out.
+- Login as a user.
+- Find the poll using semantic search.
+- Go to detailed view of the poll and write a comment.
+- View the annotation that was created by the user from the frontend.
+- Create an annotation and check it.
+- Log out.
