@@ -28,7 +28,6 @@ For our project, I was a member of our mobile application development team. I ma
 * I contributed to the revision of the project plan. [#536](https://github.com/bounswe/bounswe2023group3/issues/536)
 
 ## Pull requests: 
-Start from 561
 * [#561](https://github.com/bounswe/bounswe2023group3/pull/561): In this pull request, I made the necessary connections with the backend for the settle requests in the moderator homepage.
 * [#606](https://github.com/bounswe/bounswe2023group3/pull/606): In this pull request, I created a pop up box widget to display annotations.
 * [#658](https://github.com/bounswe/bounswe2023group3/pull/658): In this pull request, I made the necessary backend calls to fetch annotations from the backend.
