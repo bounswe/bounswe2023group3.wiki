@@ -45,3 +45,24 @@ Start from 561
 * [#776](https://github.com/bounswe/bounswe2023group3/pull/776): In this pull request, I fixed the problem of displaying the option id instead of the option text in the moderators settle request approval screen (the outcome option).
 * [#782](https://github.com/bounswe/bounswe2023group3/pull/782): In this pull request, I fixed the widget render problem when there where overlapping annotations.
 * [#795](https://github.com/bounswe/bounswe2023group3/pull/795): In this pull request, I added image fetching function to the guest and home pages.
+* [#555](https://github.com/bounswe/bounswe2023group3/pull/555): In this pull request, I reviewed Faruk's code for fixing an issue about comments.  
+* [#575](https://github.com/bounswe/bounswe2023group3/pull/575): In this pull request, I reviewed Baturhan's code for the implementation of the voting mechanism.
+* [#608](https://github.com/bounswe/bounswe2023group3/pull/608): In this pull request, I reviewed Faruk's code for fixing the profile pictures and the name/surname views.
+* [#610](https://github.com/bounswe/bounswe2023group3/pull/610): In this pull request, I reviewed Faruk's code that fixes errors regarding following count and pending polls. 
+* [#611](https://github.com/bounswe/bounswe2023group3/pull/611): In this pull request, I reviewed Baturhan's code for his implementation of the leaderboard. 
+* [#645](https://github.com/bounswe/bounswe2023group3/pull/645): In this pull request, I reviewed Faruk's code for a small bugfix about a variable naming.
+* [#688](https://github.com/bounswe/bounswe2023group3/pull/688): In this pull request, I reviewed Berke's code that fixes the home page feed and api service.
+* [#705](https://github.com/bounswe/bounswe2023group3/pull/705): In this pull request, I reviewed Faruk's code for the implementation of the UI of annotation creation.
+* [#706](https://github.com/bounswe/bounswe2023group3/pull/706): In this pull request, I reviewed Faruk's code that fixes the fields of clickable username.
+* [#707](https://github.com/bounswe/bounswe2023group3/pull/707): In this pull request, I reviewed Baturhan's code that fixes some bugs about the leaderboard.
+* [#720](https://github.com/bounswe/bounswe2023group3/pull/720): In this pull request, I reviewed Faruk's code that removes redundant parts.
+* [#726](https://github.com/bounswe/bounswe2023group3/pull/726): In this pull request, I reviewed Faruk's code that fixes the overflow of name field.
+* [#764](https://github.com/bounswe/bounswe2023group3/pull/764): In this pull request, I reviewed Faruk's code that implements tag completion logic in poll creation.
+* [#767](https://github.com/bounswe/bounswe2023group3/pull/767): In this pull request, I reviewed Faruk's code that makes small adjustments in the pending polls page.
+* [#768](https://github.com/bounswe/bounswe2023group3/pull/768): In this pull request, I reviewed Faruk's code that makes visual improvements.
+* [#777](https://github.com/bounswe/bounswe2023group3/pull/777): In this pull request, I reviewed Faruk's code that fixes image fetching.
+* [#783](https://github.com/bounswe/bounswe2023group3/pull/783): In this pull request, I reviewed Faruk's code that fixes annotating the first index.
+* [#785](https://github.com/bounswe/bounswe2023group3/pull/785): In this pull request, I reviewed Berke's code that fixes the settled filter.
+* [#786](https://github.com/bounswe/bounswe2023group3/pull/786): In this pull request, I reviewed Faruk's code that changes the endpoint that fetches thee polls in the profile page.
+* [#789](https://github.com/bounswe/bounswe2023group3/pull/789): In this pull request, I reviewed Baturhan's code that completes the voting functionality.
+* [#793](https://github.com/bounswe/bounswe2023group3/pull/793): In this pull request, I reviewed Baturhan's code that fixes the sidebar.
