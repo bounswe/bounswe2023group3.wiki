@@ -216,6 +216,15 @@ You can find all the documentation of our API in the following swagger link.
 ## 7. Use and Maintenance
 ***
 ## 8. Project Artifacts
+
+### 8.1 User Manual
+### 8.2 System Manual
+### 8.3 Software Requirements Specification
+### 8.4 Software Design Documents
+### 8.5 User Scenarios and Mockups
+### 8.6 Research
+### 8.7 Project Plan
+### 8.8 Unit Tests Reports
 ***
 ## 9. Software
 
