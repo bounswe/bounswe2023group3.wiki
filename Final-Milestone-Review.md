@@ -20,32 +20,29 @@
 
 1. [Executive Summary](https://github.com/bounswe/bounswe2023group3/wiki/Final-Milestone-Review#1-executive-summary)
 - 1.1 [Introduction](https://github.com/bounswe/bounswe2023group3/wiki/Final-Milestone-Review#11-introduction)
-- 1.2 [Project Status](https://github.com/bounswe/bounswe2023group3/wiki/Milestone-2-Review#12-project-status)
-- 1.3 [Final Release Notes](https://github.com/bounswe/bounswe2023group3/wiki/Final-Milestone-Review#13-final-r-and-reflections)
+- 1.2 [Project Status](https://github.com/bounswe/bounswe2023group3/wiki/Final-Milestone-Review#12-project-status)
+- 1.3 [Final Release Notes](https://github.com/bounswe/bounswe2023group3/wiki/Final-Milestone-Review#13-final-release-notes)
 - 1.4 [Management](https://github.com/bounswe/bounswe2023group3/wiki/Final-Milestone-Review#14-management)
-  - 1.4.1 [Changes Implemented Based on Previous Milestones]()
-  - 1.4.2 [Impact of Changes]
-  - 1.4.3 [Final Milestone Demo Reflection]
+  - 1.4.1 [Changes Implemented Based on Previous Milestones](https://github.com/bounswe/bounswe2023group3/wiki/Final-Milestone-Review#141-changes-implemented-based-on-previous-milestones)
+  - 1.4.2 [Impact of Changes](https://github.com/bounswe/bounswe2023group3/wiki/Final-Milestone-Review#142-impact-of-changes)
+  - 1.4.3 [Final Milestone Demo Reflection](https://github.com/bounswe/bounswe2023group3/wiki/Final-Milestone-Review#143-final-milestone-demo-reflection)
 2. [Progress Based on Teamwork](https://github.com/bounswe/bounswe2023group3/wiki/Final-Milestone-Review#2-progress-based-on-teamwork)
 - 2.1 [Summary of work performed by each team member](https://github.com/bounswe/bounswe2023group3/wiki/Final-Milestone-Review#21-summary-of-work-performed-by-each-member)
 - 2.2 [Software Requirements Status](https://github.com/bounswe/bounswe2023group3/wiki/Final-Milestone-Review#22-software-requirements-status)
-3. [API Endpoints](https://github.com/bounswe/bounswe2023group3/wiki/Milestone-2-Review#3-api-endpoints)
+3. [API Endpoints](https://github.com/bounswe/bounswe2023group3/wiki/Final-Milestone-Review#3-api-endpoints)
 4. [User Interface / User Experience](https://github.com/bounswe/bounswe2023group3/wiki/Final-Milestone-Review#4-user-interface-/user-experience)
 5. [Annotations](https://github.com/bounswe/bounswe2023group3/wiki/Final-Milestone-Review#5-annotations)
-5. [Testing](https://github.com/bounswe/bounswe2023group3/wiki/Milestone-2-Review#5-testing)
-- 5.1 [Unit Test Reports](https://github.com/bounswe/bounswe2023group3/wiki/Milestone-2-Review#51-unit-test-reports)
-- 5.2 [Testing Plan](https://github.com/bounswe/bounswe2023group3/wiki/Milestone-2-Review#52-testing-plan)
 6. [Scenarios](https://github.com/bounswe/bounswe2023group3/wiki/Final-Milestone-Review#6-scenarios)
 7. [Use and Maintenance](https://github.com/bounswe/bounswe2023group3/wiki/Final-Milestone-Review#7-use-and-maintenance)
 8. [Project Artifacts](https://github.com/bounswe/bounswe2023group3/wiki/Final-Milestone-Review#8-project-artifacts)
-- 8.1 [User Manual]
-- 8.2 [System Manual]
-- 8.3 [Software Requirements Specification]
-- 8.4 [Software Design Documents]
-- 8.5 [User Scenarios and Mockups]
-- 8.6 [Research]
-- 8.7 [Project Plan]
-- 8.8 [Unit Tests Reports]
+- 8.1 [User Manual](https://github.com/bounswe/bounswe2023group3/wiki/Final-Milestone-Review#81-user-manual)
+- 8.2 [System Manual](https://github.com/bounswe/bounswe2023group3/wiki/Final-Milestone-Review#82-system-manual)
+- 8.3 [Software Requirements Specification](https://github.com/bounswe/bounswe2023group3/wiki/Final-Milestone-Review#83-software-requirements-specification)
+- 8.4 [Software Design Documents](https://github.com/bounswe/bounswe2023group3/wiki/Final-Milestone-Review#84-software-design-documents)
+- 8.5 [User Scenarios and Mockups](https://github.com/bounswe/bounswe2023group3/wiki/Final-Milestone-Review#85-user-scenarios-and-mockups)
+- 8.6 [Research](https://github.com/bounswe/bounswe2023group3/wiki/Final-Milestone-Review#86-research)
+- 8.7 [Project Plan](https://github.com/bounswe/bounswe2023group3/wiki/Final-Milestone-Review#87-project-plan)
+- 8.8 [Unit Tests Reports](https://github.com/bounswe/bounswe2023group3/wiki/Final-Milestone-Review#88-unit-tests-reports)
 9. [Software](https://github.com/bounswe/bounswe2023group3/wiki/Final-Milestone-Review#9-software)
 10. [Individual Contribution Reports](https://github.com/bounswe/bounswe2023group3/wiki/Final-Milestone-Review#10-individual-contribution-reports)
 
