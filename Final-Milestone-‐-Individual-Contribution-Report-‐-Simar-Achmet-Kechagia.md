@@ -29,17 +29,19 @@ For our project, I was a member of our mobile application development team. I ma
 
 ## Pull requests: 
 Start from 561
-* [#309](https://github.com/bounswe/bounswe2023group3/pull/309): In this pull request, I created the homepage for the moderator view.
-* [#320](https://github.com/bounswe/bounswe2023group3/pull/320): In this pull request, I have created the sidebar for the moderator view.
-* [#361](https://github.com/bounswe/bounswe2023group3/pull/361): In this pull request, I made the necessary connections with the backend to fetch poll creation request to the moderator home page.
-* [#416](https://github.com/bounswe/bounswe2023group3/pull/416), [#438](https://github.com/bounswe/bounswe2023group3/pull/438), [#457](https://github.com/bounswe/bounswe2023group3/pull/457) : In these pull requests, I made the necessary backend calls to complete the moderators functionality as accepting or rejecting polls.
-* [#441](https://github.com/bounswe/bounswe2023group3/pull/441): In this pull request, I created a filter in the moderator homepage to allow the moderator to choose between viewing poll creation and poll settling requests. 
-* [#453](https://github.com/bounswe/bounswe2023group3/pull/453): In this pull request, I created a custom error widget that can be used to display errors to the user in a readable way.
-* [#473](https://github.com/bounswe/bounswe2023group3/pull/473): In this pull request, I implemented the comment submission functionality to the polls.
-* [#410](https://github.com/bounswe/bounswe2023group3/pull/410): In this pull request, I reviewed Berke's code for fetching posts to the homepage. There were no conflicts. 
-* [#475](https://github.com/bounswe/bounswe2023group3/pull/475): In this pull request, I reviewed Baturhan's code for preparing the app to the release.
-* [#451](https://github.com/bounswe/bounswe2023group3/pull/451): In this pull request, I reviewed Berke's code for the approved filter implementation. There were no conflicts.
-* [#461](https://github.com/bounswe/bounswe2023group3/pull/461): In this pull request, I reviewed Baturhan's code that fixes some errors in settle request creations. 
-* [#418](https://github.com/bounswe/bounswe2023group3/pull/418): In this pull request, I reviewed Faruk's code for the profile pages. 
-* [#422](https://github.com/bounswe/bounswe2023group3/pull/422): In this pull request, I reviewed Faruk's code for connecting the poll creation page to the backend. 
-* [#476](https://github.com/bounswe/bounswe2023group3/pull/476): In this pull request, I reviewed Faruk's code for fetching the comments of polls.
+* [#561](https://github.com/bounswe/bounswe2023group3/pull/561): In this pull request, I made the necessary connections with the backend for the settle requests in the moderator homepage.
+* [#606](https://github.com/bounswe/bounswe2023group3/pull/606): In this pull request, I created a pop up box widget to display annotations.
+* [#658](https://github.com/bounswe/bounswe2023group3/pull/658): In this pull request, I made the necessary backend calls to fetch annotations from the backend.
+* [#663](https://github.com/bounswe/bounswe2023group3/pull/663): In this pull request, I fixed some problems with widget that overflow from the screen.
+* [#664](https://github.com/bounswe/bounswe2023group3/pull/664): In this pull request, I have implemented the guest feed.
+* [#690](https://github.com/bounswe/bounswe2023group3/pull/690), [#704](https://github.com/bounswe/bounswe2023group3/pull/704): In these pull requests, I fixed some problems with the guest feed.
+* [#701](https://github.com/bounswe/bounswe2023group3/pull/701): In this pull request, I fixed the naming of voteCount parameter according to the changes in the backend.
+* [#703](https://github.com/bounswe/bounswe2023group3/pull/703), [#732](https://github.com/bounswe/bounswe2023group3/pull/732): In these pull requests, I fixed the logic for ignoring some endpoints for the authorization step in the ApiService class which handles calls to the backend.
+* [#708](https://github.com/bounswe/bounswe2023group3/pull/708): In this pull request, I fixed the indexing problems with annotations to allow fetching the annotations of a string in order.
+* [#711](https://github.com/bounswe/bounswe2023group3/pull/711): In this pull request, I have implemented a user friendly loading screen for the application.
+* [#718](https://github.com/bounswe/bounswe2023group3/pull/718): In this pull request, I contributed in the visual improvements by fixing the colors for a widget and fixing the date time format for a user friendly user experience.
+* [#722](https://github.com/bounswe/bounswe2023group3/pull/722): In this pull request, fixed the overflow problem of the loading screen in some widgets. 
+* [#723](https://github.com/bounswe/bounswe2023group3/pull/723): In this pull request, added feedback addition widget to the moderator approval screen. 
+* [#776](https://github.com/bounswe/bounswe2023group3/pull/776): In this pull request, I fixed the problem of displaying the option id instead of the option text in the moderators settle request approval screen (the outcome option).
+* [#782](https://github.com/bounswe/bounswe2023group3/pull/782): In this pull request, I fixed the widget render problem when there where overlapping annotations.
+* [#795](https://github.com/bounswe/bounswe2023group3/pull/795): In this pull request, I added image fetching function to the guest and home pages.
