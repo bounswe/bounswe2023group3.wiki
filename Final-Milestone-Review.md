@@ -33,7 +33,7 @@
 3. [API Endpoints](https://github.com/bounswe/bounswe2023group3/wiki/Final-Milestone-Review#3-api-endpoints)
 4. [User Interface / User Experience](https://github.com/bounswe/bounswe2023group3/wiki/Final-Milestone-Review#4-user-interface--user-experience)
 5. [Annotations](https://github.com/bounswe/bounswe2023group3/wiki/Final-Milestone-Review#5-annotations)
-6. [Scenarios](https://github.com/bounswe/bounswe2023group3/wiki/Final-Milestone-Review#6-scenarios)
+6. [Scenarios and Video](https://github.com/bounswe/bounswe2023group3/wiki/Final-Milestone-Review#6-scenarios-and-video)
 7. [Use and Maintenance](https://github.com/bounswe/bounswe2023group3/wiki/Final-Milestone-Review#7-use-and-maintenance)
 8. [Project Artifacts](https://github.com/bounswe/bounswe2023group3/wiki/Final-Milestone-Review#8-project-artifacts)
 - 8.1 [User Manual](https://github.com/bounswe/bounswe2023group3/wiki/Final-Milestone-Review#81-user-manual)
@@ -69,8 +69,17 @@ Our project is about a platform where users open “polls” for the other users
 
  - Lessons Learned: 
 
-
 ### 1.5 Status of Deliverables
+
+| Name                                                                                                      | Status       | Notes                                                  |
+| --------------------------------------------------------------------------------------------------------- | ------------ | ------------------------------------------------------ |
+| [Project Artifacts](https://github.com/bounswe/bounswe2023group3/wiki/Final-Milestone-Review#8-project-artifacts) | Completed | - |
+| [Final Software Release](https://github.com/bounswe/bounswe2023group3/releases/tag/final-submission-g3) | Completed | - |
+| [Individual Contribution Reports](https://github.com/bounswe/bounswe2023group3/wiki/Final-Milestone-Review#10-individual-contribution-reports) | Completed | - |
+| [Final Milestone Team Report]() | Completed | - |
+
+
+
 ***
 
 ## 2. Progress Based on Teamwork
@@ -171,7 +180,7 @@ Backend:
 - We implemented only TextQuoteSelector and TextPositionSelector options since frontend and mobile teams utilize only those selectors in our app.
  
 
-## 6. Scenarios
+## 6. Scenarios and Video
 ***
 ## 7. Use and Maintenance
 
