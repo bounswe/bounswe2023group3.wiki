@@ -205,6 +205,7 @@ In the frontend side, everyone can annotate the question of any user's polls.
  
 ***
 ## 6. Scenarios and Video
+The final showcase scenario can be seen [here](https://github.com/bounswe/bounswe2023group3/wiki/Final-System-Showcase-Scenario) and you can find the video of our app through [this link]().
 ***
 
 ## 7. Project Artifacts
