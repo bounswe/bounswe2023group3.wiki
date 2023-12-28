@@ -85,15 +85,15 @@ In the sections below, we provide a detailed explanation of the functionalities 
 - We have implemented an apply page for moderators.
 - We have implemented a moderator home page where moderators can see pending poll creation and settle requests.
 - We have implemented a moderator detailed poll review page, in which moderator can approve or disapprove a the corresponding poll creation/settle outcome request.
-- We have implemented a user profile page, in which a user can see his/her created, liked, and voted polls.
-- We have implemented a other's profile page, in which a user can see another user's created, liked, and voted polls.
+- We have implemented a user profile page, in which a user can see his/her created, liked, and voted polls, following and followers, ranks and badges.
+- We have implemented a other's profile page, in which a user can see another user's created, liked, and voted polls, following and followers and badges.
 - We have implemented a user home page, in which polls can be filtered by settled/outgoing polls and trending/following polls.
-- We have comment and like functionalities on polls.
+- We have vote, comment and like functionalities on polls.
 - We have implemented semantic search on homepage.
 - We have implemented tag pages in which users can view polls according to the given tag.
 - We have implemented leaderboard functionality in which users can view their ranking according to the given tag. In homepage, the scores/ranks for general are shown.
 - We have implemented a poll settle request page, in which a user can send a settle request consisting of a result (correct option) and a reference to confirm the result.
-- 
+- We have follow functionality among users.
 
 #### Backend:
 
