@@ -182,7 +182,7 @@ You can find all the documentation of our Annotations server API in the followin
 
 
 ## 5. Annotations
-***
+
 Mobile:
 In mobile side, you can annotate the question of your poll when you are creating it. 
 - When the poll is in the main feed i.e. home page, the annotated parts looks clickable, in blue and underlined. (since there is no mouse in mobile, detecting "hover" action is impossible, therefor we had to make it such that users understand the annotated parts are clickable)
@@ -201,7 +201,7 @@ In frontend side, everyone can annotate the question of the polls.
 - The corresponding annotation is shown when the user hovers on the annotated part of the question.
 - The annotations are not editable.
  
-
+***
 ## 6. Scenarios and Video
 ***
 
