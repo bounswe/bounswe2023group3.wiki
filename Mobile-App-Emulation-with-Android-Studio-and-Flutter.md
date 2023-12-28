@@ -8,8 +8,19 @@ Steps To Prepare Your System For Running Mobile Application In The Android Studi
 
 - if Android Studio opens with a close the project **File > Close Project**
 
-- if you see this screen:
+- if you see this screen, continue with it:
 <img src="https://github.com/bounswe/bounswe2023group3/assets/120921965/33b10755-3513-4f58-8126-8d30c31476ab" width="500">
+
+- if you see this screen, go with **more options > SDK manager**:
+<img src="https://github.com/bounswe/bounswe2023group3/assets/120921965/8321fae4-2da2-428d-a442-1a88d22f3045" width="500">
+
+- make sure Android API 34 is checked:
+![image](https://github.com/bounswe/bounswe2023group3/assets/120921965/50253fc8-afae-441e-bcba-ae79662e99d7)
+
+
+- Set your **ANDROID_HOME** variable to the folder that sdk is installed:
+<img src="https://github.com/bounswe/bounswe2023group3/assets/120921965/2a6e6f62-34e4-41f4-af4d-a1a4e755597e" width="300">
+<img src="https://github.com/bounswe/bounswe2023group3/assets/120921965/48da73a8-f776-4a74-9308-880ceeb19711" width="300">
 
 
 - Install [flutter](https://docs.flutter.dev/get-started/install).
@@ -17,6 +28,8 @@ Steps To Prepare Your System For Running Mobile Application In The Android Studi
 - Then select [mobile](https://docs.flutter.dev/get-started/install/windows/mobile?tab=download) as target platform.
 - Scroll down to this [section](https://docs.flutter.dev/get-started/install/windows/mobile?tab=download#download).
 - download the zip, extract it to somewhere not requiring privileged access. This is your **flutter sdk**
+- add `<flutter sdk path>/bin`  to your PATH variable.
+
 
 
 
