@@ -31,7 +31,7 @@
 - 2.1 [Summary of work performed by each team member](https://github.com/bounswe/bounswe2023group3/wiki/Final-Milestone-Review#21-summary-of-work-performed-by-each-team-member)
 - 2.2 [Software Requirements Status](https://github.com/bounswe/bounswe2023group3/wiki/Final-Milestone-Review#22-software-requirements-status)
 3. [API Endpoints](https://github.com/bounswe/bounswe2023group3/wiki/Final-Milestone-Review#3-api-endpoints)
-4. [User Interface / User Experience](https://github.com/bounswe/bounswe2023group3/wiki/Final-Milestone-Review#4-user-interface-/user-experience)
+4. [User Interface / User Experience](https://github.com/bounswe/bounswe2023group3/wiki/Final-Milestone-Review#4-user-interface--user-experience)
 5. [Annotations](https://github.com/bounswe/bounswe2023group3/wiki/Final-Milestone-Review#5-annotations)
 6. [Scenarios](https://github.com/bounswe/bounswe2023group3/wiki/Final-Milestone-Review#6-scenarios)
 7. [Use and Maintenance](https://github.com/bounswe/bounswe2023group3/wiki/Final-Milestone-Review#7-use-and-maintenance)
