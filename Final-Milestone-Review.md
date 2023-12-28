@@ -174,13 +174,12 @@ Backend:
 ***
 ## 7. Use and Maintenance
 
-- [Mobile App Emulation With Android Studio And Flutter](https://github.com/bounswe/bounswe2023group3/wiki/Mobile-App-Emulation-with-Android-Studio-and-Flutter)
-
 ***
 ## 8. Project Artifacts
 
 ### 8.1 User Manual
 ### 8.2 System Manual
+#### 8.2.1 [Mobile App Emulation](https://github.com/bounswe/bounswe2023group3/wiki/Mobile-App-Emulation-with-Android-Studio-and-Flutter)
 ### 8.3 Software Requirements Specification
 You can reach our software requirements specification from this [link](https://github.com/bounswe/bounswe2023group3/wiki/Software-Requirements-Speci%EF%AC%81cation).
 ### 8.4 Software Design Documents
