@@ -185,7 +185,7 @@ You can find the example api calls of our main endpoints in the annotation serve
 
 ## 4. User Interface / User Experience
 
-## Welcome/Landing Page:
+## Welcome/Landing page:
 
 ### Web:
 ![User Welcome Page Web](https://github.com/bounswe/bounswe2023group3/assets/93255363/73cfe1d0-bc01-485d-a3a5-e9d020a840c5)
@@ -206,13 +206,11 @@ You can find the example api calls of our main endpoints in the annotation serve
 
 ## User Profile:
 
+## Welcome/Landing Page:
 ### Web:
-![User Profile Web](https://github.com/bounswe/bounswe2023group3/assets/93255363/5b333b4e-6aa0-45f6-8d17-0e6e94685870)
+![User Welcome Page Web](https://github.com/bounswe/bounswe2023group3/assets/93255363/73cfe1d0-bc01-485d-a3a5-e9d020a840c5)
 
-[View Web Code](https://github.com/bounswe/bounswe2023group3/tree/main/app/frontend/src/app/user-profile)
-
-### Mobile:
-*Insert Mobile Image and Code Link here*
+[View Web Code](https://github.com/bounswe/bounswe2023group3/tree/main/app/frontend/src/app/welcome)
 
 ---
 
