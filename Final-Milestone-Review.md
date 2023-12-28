@@ -249,8 +249,7 @@ You can find the example api calls of our main endpoints in the annotation serve
 ## Welcome/Landing page:
 
 ### Web:
-![User Welcome Page Web](https://github.com/bounswe/bounswe2023group3/assets/93255363/73cfe1d0-bc01-485d-a3a5-e9d020a840c5)
-
+![User Welcome Page Web](https://github.com/bounswe/bounswe2023group3/assets/93255363/b520fd27-afd1-4c3e-90fd-56175297e85b)
 
 [View Web Code](https://github.com/bounswe/bounswe2023group3/tree/main/app/frontend/src/app/welcome)
 
