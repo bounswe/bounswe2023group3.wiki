@@ -177,6 +177,11 @@ Backend:
 - You can reach to the swagger documentation of the annotations server [here](http://34.105.66.254:1938/docs)
 - Server does not require authentication, therefore anyone can create and fetch annotations.
 - We implemented only TextQuoteSelector and TextPositionSelector options since frontend and mobile teams utilize only those selectors in our app.
+
+Frontend:
+In frontend side, everyone can annotate the question of the polls. 
+- The corresponding annotation is shown when the user hovers on the annotated part of the question.
+- The annotations are not editable.
  
 
 ## 6. Scenarios and Video
