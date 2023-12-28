@@ -79,6 +79,20 @@ In the sections below, we provide a detailed explanation of the functionalities 
 
 #### Backend:
 
+- We implemented poll entity and necessary endpoints such as fetching all polls, fetching polls user has liked, user has voted and polls from users that the user is following. We also provided them as a query parameter in the get /poll endpoint, which can be customized to implement more complicated fetching mechanism. For example, user can fetch polls which s/he liked, are created by user X and are settled.
+- We implemented user entity and necessary endpoints such as creating, deleting, getting users, updating user settings, following/unfollowing users and like/unlike polls.
+- We implemented moderator entity and necessary endpoints such as approving/disapproving poll creation/settle requests, getting polls which are pending and simple CRUD endpoints.
+- We implemented option entity and simple CRUD endpoints.
+- We added CI/CD pipeline utilizing github actions for deployment process.
+- We implemented like entity and simple CRUD endpoints.
+- We implemented comment entity and simple CRUD endpoints.
+- We added authentication functionality and create auth middleware.
+- We implemented badge entity and simple CRUD endpoints.
+- We implemented tag entity and simple CRUD endpoints.
+- We implemented 12 different unit tests.
+- We implemented annotation server.
+- We implemented semantic search functionality using pinecone vector database.
+
 ### 1.3 Final Release Notes
 
 ### 1.4 Management
