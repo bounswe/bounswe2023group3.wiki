@@ -3,7 +3,6 @@
 - Register to the application.
 - Log in to your account.
 - Check your email, enter your verification code to the system.
-- Go to your profile page and add a profile picture to your account.
 - Look through trending polls in the home page.
 - Like, comment and vote on some polls.
 - For a poll you are interested in, navigate to the user profile of its creator.
