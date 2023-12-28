@@ -355,7 +355,7 @@ We have written 12 different tests for our backend endpoints.
 * We covered relatively large set of use cases including poll, user and moderator actions and their endpoints.
 <img width="389" alt="Screenshot 2023-11-30 at 11 02 36 PM" src="https://github.com/bounswe/bounswe2023group3/assets/56367500/07f193d9-5c75-4e87-8f2f-f3ac216a4c6c">
 
-
+***
 ## 8. Software
 
 ***
