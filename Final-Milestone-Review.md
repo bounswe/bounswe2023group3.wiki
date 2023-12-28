@@ -197,9 +197,11 @@ Backend:
 - We implemented only TextQuoteSelector and TextPositionSelector options since frontend and mobile teams utilize only those selectors in our app.
 
 Frontend:
-In frontend side, everyone can annotate the question of the polls. 
-- The corresponding annotation is shown when the user hovers on the annotated part of the question.
+In the frontend side, everyone can annotate the question of any user's polls. 
+- The user selects the "annotate" button next to the question, enters an explanatory text to the input box, selects the corresponding text and selects the submit button to create the annotation.
+- The corresponding annotation is shown when the user hovers on the annotated part of the question (The index seeing algorithm does not work correctly every time, so it is faulty).
 - The annotations are not editable.
+- User can't annotate images or poll options. 
  
 ***
 ## 6. Scenarios and Video
