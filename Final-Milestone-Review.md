@@ -210,6 +210,17 @@ You can find all the documentation of our API in the following swagger link.
 
 ## 5. Annotations
 ***
+*In mobile side*, you can annotate the question of your poll when you are creating it. 
+- When the poll is in the main feed i.e. home page, the annotated parts looks clickable, in blue and underlined. (since there is no mouse in mobile, detecting "hover" action is impossible, therefor we had to make it such that users understand the annotated parts are clickable)
+- When a user clicks on the annotated part, the annotation attached to that parts shows up in a pop-up.
+- We didn't let users add/edit/remove annotations after a poll is created, this will create uncontrollable behavior. 
+- We didn't implement annotating images or poll options. 
+
+
+
+
+
+ 
 
 ## 6. Scenarios
 ***
