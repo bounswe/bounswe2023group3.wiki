@@ -205,8 +205,11 @@ Our project is about a platform where users open “polls” for the other users
 ***
 
 ## 3. API Endpoints
-You can find all the documentation of our API in the following swagger link.
-### [Swagger Link](http://34.105.66.254:1923/docs)
+You can find the documentation of our backend API in the following swagger link.
+### [Backend Swagger Link](http://34.105.66.254:1923/docs)
+
+You can find all the documentation of our Annotations server API in the following swagger link.
+### [Annotation Server Swagger Link](http://34.105.66.254:1938/docs)
 
 ## 4. User Interface / User Experience
 ***
