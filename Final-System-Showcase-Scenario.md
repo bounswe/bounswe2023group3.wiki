@@ -4,19 +4,19 @@
 - Look through trending polls in the home page.
 - Like, comment and vote on some polls.
 - Go to 'my profile' to see your voted and liked polls.
-- Create an annotation on a poll question of another user.
 - For a poll you are interested in, navigate to the user profile of its creator.
 - Create a poll request with an image.
 - View your pending requests.
+- Create an annotation on a poll question of another user.
 - Log out.
 - Log in with another already existing user.
 - Go to your profile and send an outcome verification request for one of your polls.
 - View your pending requests.
-- From leaderboard in home page, navigate to the profile of the first place user.
+- From tag bar in home page, navigate to the page of polls from a tag.
 - View tag specific leaderboard.
 - Log out.
 - Log in with a moderator account.
-- From within the poll requests, outcome verification requests and report requests, find the two requests that were sent previously in the scenario.
+- From within the poll requests and outcome verification requests, find the two requests that were sent previously in the scenario.
 - Approve the outcome verification request.
 - Log out.
 
