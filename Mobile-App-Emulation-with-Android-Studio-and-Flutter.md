@@ -7,7 +7,6 @@ Steps To Prepare Your System For Running Mobile Application In The Android Studi
 - Enable installation of android virtual device:
 <img src="https://github.com/bounswe/bounswe2023group3/assets/120921965/ea73a6a9-0b84-4715-9a62-91b8dd511f74" width="500">
 
-- if Android Studio opens with a close the project **File > Close Project**
 
 - if you see this screen, continue with it:
 <img src="https://github.com/bounswe/bounswe2023group3/assets/120921965/33b10755-3513-4f58-8126-8d30c31476ab" width="500">
