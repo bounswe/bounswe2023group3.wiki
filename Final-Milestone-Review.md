@@ -77,6 +77,24 @@ In the sections below, we provide a detailed explanation of the functionalities 
 
 #### Frontend:
 
+- We implemented a welcome/landing page that explains about out project clearly to be able to give newcomers an idea about our platform, Poll'up.
+- We have implemented a login page for users and moderators.
+- We have implemented a sign-up page for users.
+- We have implemented an e-mail verification page for users.
+- We have implemented reset password and forget password pages for users.
+- We have implemented an apply page for moderators.
+- We have implemented a moderator home page where moderators can see pending poll creation and settle requests.
+- We have implemented a moderator detailed poll review page, in which moderator can approve or disapprove a the corresponding poll creation/settle outcome request.
+- We have implemented a user profile page, in which a user can see his/her created, liked, and voted polls.
+- We have implemented a other's profile page, in which a user can see another user's created, liked, and voted polls.
+- We have implemented a user home page, in which polls can be filtered by settled/outgoing polls and trending/following polls.
+- We have comment and like functionalities on polls.
+- We have implemented semantic search on homepage.
+- We have implemented tag pages in which users can view polls according to the given tag.
+- We have implemented leaderboard functionality in which users can view their ranking according to the given tag. In homepage, the scores/ranks for general are shown.
+- We have implemented a poll settle request page, in which a user can send a settle request consisting of a result (correct option) and a reference to confirm the result.
+- 
+
 #### Backend:
 
 - We implemented poll entity and necessary endpoints such as fetching all polls, fetching polls user has liked, user has voted and polls from users that the user is following. We also provided them as a query parameter in the get /poll endpoint, which can be customized to implement more complicated fetching mechanism. For example, user can fetch polls which s/he liked, are created by user X and are settled.
