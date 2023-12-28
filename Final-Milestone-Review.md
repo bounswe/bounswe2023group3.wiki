@@ -93,8 +93,8 @@ Our project is about a platform where users open “polls” for the other users
 | 1.3.1| Users shall be able to vote in prediction polls.                                                          | Completed    |                                                      |
 | 1.3.2| Users should be able to comment on a prediction poll.                                                      | Completed    |                                                      |
 | 1.3.3| Users should be able to like a prediction poll.                                                            | Completed    |                                                      |
-| 1.3.4| Users should be able to comment on a comment on a poll.                                                    | Not Started  |                                                      |
-| 1.3.5| Users should be able to like a comment on a poll.                                                          | Not Started  |                                                      |
+| 1.3.4| Users should be able to comment on a comment on a poll.                                                    | Not Done  |                                                      |
+| 1.3.5| Users should be able to like a comment on a poll.                                                          | Not Done  |                                                      |
 | 1.3.6| Users should be able to report a poll to the moderators if they find the content of the poll to be inappropriate or if they think there is an error with the reported event outcome. | Completed | Report inappropriate content or errors                 |
 | 1.3.7| Users shall be able to create a poll request or vote in polls either with their user attached or anonymously. | Completed | Can vote anonymously or with user attached              |
 | 1.3.8| Users shall be able to insert images when creating a poll request.                                         | Completed |                                                      |
@@ -108,7 +108,7 @@ Our project is about a platform where users open “polls” for the other users
 | 1.4.1| Moderators shall be able to inspect the prediction poll creation requests of the users.                   | Completed    |                                                      |
 | 1.4.2| Moderators shall approve/disapprove the prediction poll creation requests of the users.                  | Completed    |                                                      |
 | 1.4.3| Moderators shall be able to check and approve/disapprove the outcome result requests of the users.        | Completed    |                                                      |
-| 1.4.4| Moderators shall be able to modify the tags of a prediction poll creation request.                         | Not Started  |                                                      |
+| 1.4.4| Moderators shall be able to modify the tags of a prediction poll creation request.                         | Not Done  |                                                      |
 | 1.4.5| Moderators shall provide their reasons for disapproval of a poll creation request to the user who has sent the request. | Completed |                                                      |
 | 1.4.6| Moderators should be able to ban users who misbehave/get reported.                                        | Completed    |                                                      |
 | 1.4.7| Moderators shall be able to log out.                                                                      | Completed    |                                                      |
@@ -117,7 +117,7 @@ Our project is about a platform where users open “polls” for the other users
 | 2.2  | Categorization                                                                                            |              |                                                      |
 | 2.2.1| Every poll and rating of the users shall be categorized using tags.                                      | Completed    |                                                      |
 | 2.3  | User Roles                                                                                                | Completed    | Different roles: moderators and regular users           |
-| 2.4  | Collective Estimate Of The Result Of The Predictions Made                                                  | Not Started  | Algorithm to calculate the contribution of the users to the collective estimate according to their rating. |
+| 2.4  | Collective Estimate Of The Result Of The Predictions Made                                                  | Not Done  | Algorithm to calculate the contribution of the users to the collective estimate according to their rating. |
 | 2.5  | Ranking System                                                                                            | Completed    | Based on general and tag-specific ratings               |
 | 2.6  | Trending Section                                                                                          | Completed    | The platform should have a section called "trending" which includes the most popular polls in the platform. |
 | 3.1  | Portability                                                                                              |              |                                                      |
@@ -125,14 +125,14 @@ Our project is about a platform where users open “polls” for the other users
 | 3.1.2| The mobile App should be supported on all Android versions later than Android 13 without any UI, UX, or performance issues. | Completed | No UI, UX, or performance issues on Android 13+         |
 | 3.2  | Privacy                                                                                                  |              |                                                      |
 | 3.2.1| The platform shall comply with the rules specified by KVKK and GDPR.                                      | Completed    | Complies with KVKK and GDPR                             |
-| 3.2.2| Users shall agree to the Privacy Policy and Terms of Service before signing up.                           | Not Started  |                                                      |
-| 3.2.3| If the Privacy Policy changes, users must be notified about the changes.                                  | Not Started  |                                                      |
+| 3.2.2| Users shall agree to the Privacy Policy and Terms of Service before signing up.                           | Not Done  |                                                      |
+| 3.2.3| If the Privacy Policy changes, users must be notified about the changes.                                  | Not Done  |                                                      |
 | 3.3  | Security                                                                                                |              |                                                      |
-| 3.3.1| The platform shall use HTTPS protocol.                                                                  | Not Started  |                                                      |
-| 3.3.2| The platform shall have an SSL certificate.                                                             | Not Started  |                                                      |
+| 3.3.1| The platform shall use HTTPS protocol.                                                                  | Not Done  |                                                      |
+| 3.3.2| The platform shall have an SSL certificate.                                                             | Not Done  |                                                      |
 | 3.3.3| All sensitive user data, such as passwords, shall be encrypted using a salted hashing algorithm(such as SHA-256). | Completed | Encrypted using a salted hashing algorithm (e.g., SHA-256)|
 | 3.3.4| The platform should be robust against Cross-Site Scripting and SQL Injection.                            | Completed    |                                                      |
-| 3.3.5| Users shall be notified in the event of a password change.                                               | Not Started  |                                                      |
+| 3.3.5| Users shall be notified in the event of a password change.                                               | Not Done  |                                                      |
 | 3.4  | Performance and Reliability                                                                             |              |                                                      |
 | 3.4.1| Load time of any page in the platform shall be a maximum of 6 seconds.                                  | Completed    | 6 seconds maximum                                      |
 | 3.4.2| Load time of any page in the platform shall be under 3 seconds on average.                              | Completed    | 3 seconds average                                      |
