@@ -119,6 +119,11 @@ Following Milestone 2 feedback, we made the sidebar and header fixed on all page
 
 *Impact:* This change ensures a consistent layout across the platform, providing users with a stable and predictable interface. The fixed sidebar and header enhance navigation by keeping important elements readily accessible, resulting in an improved overall user experience.
 
+- **Changing Button Colors on Mobile App:**
+Following Milestone 2 feedback, we changed the color of some buttons from red to other colors such as green/blue. Red color was catching a lot of attention and was wrongly indicating a dangerous status of the corresponding action.
+
+*Impact:* This change provides users with a stable and predictable interface. Colors no longer indicate an erronous or dangerous actions and misguide users. Overall, this change improved UI and UX of the application.
+
 
 #### 1.4.2 Final Milestone Demo Reflection
 
