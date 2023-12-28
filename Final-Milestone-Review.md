@@ -59,7 +59,7 @@ As Group 3, we are delighted to announce that we have reached the final stage of
 
 In the sections below, we provide a detailed explanation of the functionalities we have implemented, broken down by the different core teams involved.
 
-Mobile:
+#### Mobile:
 
 - Welcome page
 - Login page
@@ -71,9 +71,13 @@ Mobile:
 - Moderator Approval page, in which moderator can approve or disaprove a poll creation, 
 - Profile page, a user can see his or some other's created/liked/voted polls
 - Home page, user's can see active/settled polls.
-we have comment (partially functioning) and like functionalities.
-we have search page (partially implemented)
-we have poll settle request page, in which a user can send a settle request consisting of a result (correct option) and a reference to confirm the result
+- We have comment (partially functioning) and like functionalities.
+- We have search page (partially implemented)
+- We have poll settle request page, in which a user can send a settle request consisting of a result (correct option) and a reference to confirm the result
+
+#### Frontend:
+
+#### Backend:
 
 ### 1.3 Final Release Notes
 
