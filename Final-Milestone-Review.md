@@ -178,6 +178,59 @@ You can find all the documentation of our Annotations server API in the followin
 ### [Annotation Server Swagger Link](http://34.105.66.254:1938/docs)
 
 ## 4. User Interface / User Experience
+
+## Welcome/Landing Page:
+
+### Web:
+![User Welcome Page Web](https://github.com/bounswe/bounswe2023group3/files/13789497/Poll.up.pdf)
+
+[View Web Code](https://github.com/bounswe/bounswe2023group3/tree/main/app/frontend/src/app/welcome)
+
+---
+
+## User Homepage:
+
+### Web:
+![User Homepage Web](https://github.com/bounswe/bounswe2023group3/assets/93255363/ce3a1930-624e-4701-9f46-005817dc0e3e)
+
+[View Web Code](https://github.com/bounswe/bounswe2023group3/tree/main/app/frontend/src/app/home)
+
+---
+
+## User Profile:
+
+### Web:
+![User Profile Web](https://github.com/bounswe/bounswe2023group3/assets/93255363/5b333b4e-6aa0-45f6-8d17-0e6e94685870)
+
+[View Web Code](https://github.com/bounswe/bounswe2023group3/tree/main/app/frontend/src/app/user-profile)
+
+### Mobile:
+*Insert Mobile Image and Code Link here*
+
+---
+
+## User Tag Page:
+
+### Web:
+![User Tag Page Web](https://github.com/bounswe/bounswe2023group3/assets/93255363/4c503ba1-1129-4399-bb0e-a672f7f124c5)
+
+[View Web Code](https://github.com/bounswe/bounswe2023group3/tree/main/app/frontend/src/app/tag-page)
+
+### Mobile:
+*Insert Mobile Image and Code Link here*
+
+---
+
+## Moderator Homepage:
+
+### Web:
+![Moderator Homepage Web](https://github.com/bounswe/bounswe2023group3/assets/93255363/e4a44303-7b6f-410f-8f98-7faa27415ede)
+
+[View Web Code](https://github.com/bounswe/bounswe2023group3/tree/main/app/frontend/src/app/moderator-requests)
+
+### Mobile:
+*Insert Mobile Image and Code Link here*
+
 ***
 
 
