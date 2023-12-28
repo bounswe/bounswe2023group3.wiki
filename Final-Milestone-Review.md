@@ -234,10 +234,10 @@ Backend:
 ## 6. Scenarios
 ***
 ## 7. Use and Maintenance
-***
+
 - [Mobile App Emulation With Android Studio And Flutter](https://github.com/bounswe/bounswe2023group3/wiki/Mobile-App-Emulation-with-Android-Studio-and-Flutter)
 
-
+***
 ## 8. Project Artifacts
 
 ### 8.1 User Manual
