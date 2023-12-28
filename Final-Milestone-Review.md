@@ -38,6 +38,7 @@
 8. [Project Artifacts](https://github.com/bounswe/bounswe2023group3/wiki/Final-Milestone-Review#8-project-artifacts)
 - 8.1 [User Manual](https://github.com/bounswe/bounswe2023group3/wiki/Final-Milestone-Review#81-user-manual)
 - 8.2 [System Manual](https://github.com/bounswe/bounswe2023group3/wiki/Final-Milestone-Review#82-system-manual)
+- 8.2.1 [Mobile App Emulation](https://github.com/bounswe/bounswe2023group3/wiki/Final-Milestone-Review#821-mobile-app-emulation)
 - 8.3 [Software Requirements Specification](https://github.com/bounswe/bounswe2023group3/wiki/Final-Milestone-Review#83-software-requirements-specification)
 - 8.4 [Software Design Documents](https://github.com/bounswe/bounswe2023group3/wiki/Final-Milestone-Review#84-software-design-documents)
 - 8.5 [User Scenarios and Mockups](https://github.com/bounswe/bounswe2023group3/wiki/Final-Milestone-Review#85-user-scenarios-and-mockups)
