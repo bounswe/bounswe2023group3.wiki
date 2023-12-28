@@ -241,10 +241,16 @@ You can find all the documentation of our Annotations server API in the followin
 ### 8.1 User Manual
 ### 8.2 System Manual
 ### 8.3 Software Requirements Specification
+You can reach our software requirements specification from this [link](https://github.com/bounswe/bounswe2023group3/wiki/Software-Requirements-Speci%EF%AC%81cation).
 ### 8.4 Software Design Documents
+
 ### 8.5 User Scenarios and Mockups
+You can reach our user scenarios from this [link](https://github.com/bounswe/bounswe2023group3/wiki/Scenarios).
+You can reach our mockups from this [link](https://github.com/bounswe/bounswe2023group3/wiki/Mockups).
 ### 8.6 Research
+You can reach our research from this [link](https://github.com/bounswe/bounswe2023group3/wiki/Research).
 ### 8.7 Project Plan
+You can reach our project plan from this [link](https://github.com/bounswe/bounswe2023group3/wiki/Project-Roadmap).
 ### 8.8 Unit Tests Reports
 ***
 ## 9. Software
