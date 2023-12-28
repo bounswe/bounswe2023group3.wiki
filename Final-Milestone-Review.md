@@ -55,6 +55,10 @@ Our project is about a platform where users open “polls” for the other users
 
 ### 1.2 Project Status
 
+As Group 3, we are delighted to announce that we have reached the final stage of our project with a commendable product. We have successfully completed many of the required features and key functionalities. Our website has been deployed at the following public IP address: [public IP]. Additionally, we have effectively launched our application (APK) and ensured that our project operates smoothly on mobile devices. While we faced challenges in seamlessly integrating the frontend, mobile, and backend components, we are proud to have implemented most of the essential functionalities.
+
+In the sections below, we provide a detailed explanation of the functionalities we have implemented, broken down by the different core teams involved.
+
 ### 1.3 Final Release Notes
 
 ### 1.4 Management
