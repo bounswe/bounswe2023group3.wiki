@@ -22,6 +22,9 @@ Steps To Prepare Your System For Running Mobile Application In The Android Studi
 <img src="https://github.com/bounswe/bounswe2023group3/assets/120921965/2a6e6f62-34e4-41f4-af4d-a1a4e755597e" height="300">
 <img src="https://github.com/bounswe/bounswe2023group3/assets/120921965/48da73a8-f776-4a74-9308-880ceeb19711" height="300">
 
+- Then after cloning the repo, **Open Project**:
+<img src="https://github.com/bounswe/bounswe2023group3/assets/120921965/f4095b7b-d5dd-4040-8947-c969de69ea3c" width="500">
+
 
 - Install [flutter](https://docs.flutter.dev/get-started/install).
 - Select your OS. Let's continue with [windows](https://docs.flutter.dev/get-started/install/windows). 
