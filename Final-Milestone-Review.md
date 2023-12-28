@@ -47,6 +47,8 @@
 9. [Software](https://github.com/bounswe/bounswe2023group3/wiki/Final-Milestone-Review#9-software)
 10. [Individual Contribution Reports](https://github.com/bounswe/bounswe2023group3/wiki/Final-Milestone-Review#10-individual-contribution-reports)
 
+***
+
 ## 1. Executive Summary
 ### 1.1 Introduction
 
@@ -65,10 +67,10 @@ Our project is about a platform where users open “polls” for the other users
 #### 1.4.3 Final Milestone Demo Reflection
 
  - Lessons Learned: 
-***
+
 
 ### 1.5 Status of Deliverables
-
+***
 
 ## 2. Progress Based on Teamwork
 
