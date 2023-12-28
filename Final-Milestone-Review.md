@@ -34,19 +34,18 @@
 4. [User Interface / User Experience](https://github.com/bounswe/bounswe2023group3/wiki/Final-Milestone-Review#4-user-interface--user-experience)
 5. [Annotations](https://github.com/bounswe/bounswe2023group3/wiki/Final-Milestone-Review#5-annotations)
 6. [Scenarios and Video](https://github.com/bounswe/bounswe2023group3/wiki/Final-Milestone-Review#6-scenarios-and-video)
-7. [Use and Maintenance](https://github.com/bounswe/bounswe2023group3/wiki/Final-Milestone-Review#7-use-and-maintenance)
-8. [Project Artifacts](https://github.com/bounswe/bounswe2023group3/wiki/Final-Milestone-Review#8-project-artifacts)
-- 8.1 [User Manual](https://github.com/bounswe/bounswe2023group3/wiki/Final-Milestone-Review#81-user-manual)
-- 8.2 [System Manual](https://github.com/bounswe/bounswe2023group3/wiki/Final-Milestone-Review#82-system-manual)
-- 8.2.1 [Mobile App Emulation](https://github.com/bounswe/bounswe2023group3/wiki/Final-Milestone-Review#821-mobile-app-emulation)
-- 8.3 [Software Requirements Specification](https://github.com/bounswe/bounswe2023group3/wiki/Final-Milestone-Review#83-software-requirements-specification)
-- 8.4 [Software Design Documents](https://github.com/bounswe/bounswe2023group3/wiki/Final-Milestone-Review#84-software-design-documents)
-- 8.5 [User Scenarios and Mockups](https://github.com/bounswe/bounswe2023group3/wiki/Final-Milestone-Review#85-user-scenarios-and-mockups)
-- 8.6 [Research](https://github.com/bounswe/bounswe2023group3/wiki/Final-Milestone-Review#86-research)
-- 8.7 [Project Plan](https://github.com/bounswe/bounswe2023group3/wiki/Final-Milestone-Review#87-project-plan)
-- 8.8 [Unit Tests Reports](https://github.com/bounswe/bounswe2023group3/wiki/Final-Milestone-Review#88-unit-tests-reports)
-9. [Software](https://github.com/bounswe/bounswe2023group3/wiki/Final-Milestone-Review#9-software)
-10. [Individual Contribution Reports](https://github.com/bounswe/bounswe2023group3/wiki/Final-Milestone-Review#10-individual-contribution-reports)
+7. [Project Artifacts](https://github.com/bounswe/bounswe2023group3/wiki/Final-Milestone-Review#7-project-artifacts)
+- 7.1 [User Manual](https://github.com/bounswe/bounswe2023group3/wiki/Final-Milestone-Review#71-user-manual)
+- 7.2 [System Manual](https://github.com/bounswe/bounswe2023group3/wiki/Final-Milestone-Review#72-system-manual)
+- 7.2.1 [Mobile App Emulation](https://github.com/bounswe/bounswe2023group3/wiki/Final-Milestone-Review#721-mobile-app-emulation)
+- 7.3 [Software Requirements Specification](https://github.com/bounswe/bounswe2023group3/wiki/Final-Milestone-Review#73-software-requirements-specification)
+- 7.4 [Software Design Documents](https://github.com/bounswe/bounswe2023group3/wiki/Final-Milestone-Review#74-software-design-documents)
+- 7.5 [User Scenarios and Mockups](https://github.com/bounswe/bounswe2023group3/wiki/Final-Milestone-Review#75-user-scenarios-and-mockups)
+- 7.6 [Research](https://github.com/bounswe/bounswe2023group3/wiki/Final-Milestone-Review#76-research)
+- 7.7 [Project Plan](https://github.com/bounswe/bounswe2023group3/wiki/Final-Milestone-Review#77-project-plan)
+- 7.8 [Unit Tests Reports](https://github.com/bounswe/bounswe2023group3/wiki/Final-Milestone-Review#78-unit-tests-reports)
+8. [Software](https://github.com/bounswe/bounswe2023group3/wiki/Final-Milestone-Review#8-software)
+9. [Individual Contribution Reports](https://github.com/bounswe/bounswe2023group3/wiki/Final-Milestone-Review#9-individual-contribution-reports)
 
 ***
 
@@ -182,26 +181,24 @@ Backend:
 
 ## 6. Scenarios and Video
 ***
-## 7. Use and Maintenance
 
-***
-## 8. Project Artifacts
+## 7. Project Artifacts
 
-### 8.1 User Manual
-### 8.2 System Manual
-#### 8.2.1 [Mobile App Emulation](https://github.com/bounswe/bounswe2023group3/wiki/Mobile-App-Emulation-with-Android-Studio-and-Flutter)
-### 8.3 Software Requirements Specification
+### 7.1 User Manual
+### 7.2 System Manual
+#### 7.2.1 [Mobile App Emulation](https://github.com/bounswe/bounswe2023group3/wiki/Mobile-App-Emulation-with-Android-Studio-and-Flutter)
+### 7.3 Software Requirements Specification
 You can reach our software requirements specification from this [link](https://github.com/bounswe/bounswe2023group3/wiki/Software-Requirements-Speci%EF%AC%81cation).
-### 8.4 Software Design Documents
+### 7.4 Software Design Documents
 
-### 8.5 User Scenarios and Mockups
+### 7.5 User Scenarios and Mockups
 You can reach our user scenarios from this [link](https://github.com/bounswe/bounswe2023group3/wiki/Scenarios).
 You can reach our mockups from this [link](https://github.com/bounswe/bounswe2023group3/wiki/Mockups).
-### 8.6 Research
+### 7.6 Research
 You can reach our research from this [link](https://github.com/bounswe/bounswe2023group3/wiki/Research).
-### 8.7 Project Plan
+### 7.7 Project Plan
 You can reach our project plan from this [link](https://github.com/bounswe/bounswe2023group3/wiki/Project-Roadmap).
-### 8.8 Unit Tests Reports
+### 7.8 Unit Tests Reports
 We have written 12 different tests for our backend endpoints.
 * It takes 7-8 seconds on average to complete tests.
 * We get one error in the tests, and it is due to type mismatch between the result and the expected type of the returned value. It does not imply an actual error, so we can simply ignore it.
@@ -209,11 +206,11 @@ We have written 12 different tests for our backend endpoints.
 <img width="389" alt="Screenshot 2023-11-30 at 11 02 36 PM" src="https://github.com/bounswe/bounswe2023group3/assets/56367500/07f193d9-5c75-4e87-8f2f-f3ac216a4c6c">
 
 
-## 9. Software
+## 8. Software
 
 ***
 
-## 10. Individual Contribution Reports
+## 9. Individual Contribution Reports
 - [Ali Üçer](https://github.com/bounswe/bounswe2023group3/wiki/CMPE451-Individual-Contribution-Report-2-Ali-%C3%9C%C3%A7er)
 - [Alp Tuna](https://github.com/bounswe/bounswe2023group3/wiki/Alp-Tuna-CMPE451-Milestone2-Individual-Contribution-Report)
 - [Batuhan Çetin](https://github.com/bounswe/bounswe2023group3/wiki/Final-Milestone-%E2%80%90-Individual-Contribution-Report-%E2%80%90-Batuhan-Cetin)
