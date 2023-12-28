@@ -28,7 +28,7 @@
   - 1.4.3 [Final Milestone Demo Reflection](https://github.com/bounswe/bounswe2023group3/wiki/Final-Milestone-Review#143-final-milestone-demo-reflection)
 - 1.5 [Status of Deliverables](https://github.com/bounswe/bounswe2023group3/wiki/Final-Milestone-Review#15-status-of-deliverables)
 2. [Progress Based on Teamwork](https://github.com/bounswe/bounswe2023group3/wiki/Final-Milestone-Review#2-progress-based-on-teamwork)
-- 2.1 [Summary of work performed by each team member](https://github.com/bounswe/bounswe2023group3/wiki/Final-Milestone-Review#21-summary-of-work-performed-by-each-member)
+- 2.1 [Summary of work performed by each team member](https://github.com/bounswe/bounswe2023group3/wiki/Final-Milestone-Review#21-summary-of-work-performed-by-each-team-member)
 - 2.2 [Software Requirements Status](https://github.com/bounswe/bounswe2023group3/wiki/Final-Milestone-Review#22-software-requirements-status)
 3. [API Endpoints](https://github.com/bounswe/bounswe2023group3/wiki/Final-Milestone-Review#3-api-endpoints)
 4. [User Interface / User Experience](https://github.com/bounswe/bounswe2023group3/wiki/Final-Milestone-Review#4-user-interface-/user-experience)
