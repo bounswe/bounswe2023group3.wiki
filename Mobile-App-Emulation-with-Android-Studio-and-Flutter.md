@@ -32,6 +32,19 @@ Steps To Prepare Your System For Running Mobile Application In The Android Studi
 - download the zip, extract it to somewhere not requiring privileged access. This is your **flutter sdk**
 - add `<flutter sdk path>/bin`  to your PATH variable.
 
+**Opening Mobile App
+- After cloning the repo, **Open Project**:
+<img src="https://github.com/bounswe/bounswe2023group3/assets/120921965/f4095b7b-d5dd-4040-8947-c969de69ea3c" width="700">
+
+- go to **Tools > SDK Manager** set your flutter SDK path:
+<img src="https://github.com/bounswe/bounswe2023group3/assets/120921965/fa2a4f52-edc3-44c0-9dba-d3f908e452dd" width="500">
+
+- then set your dart sdk path (it is flutter/bin/cache/dart) and enable dart support for project:
+<img src="https://github.com/bounswe/bounswe2023group3/assets/120921965/09f12863-ae93-4e60-9202-d0f9223462b2" width="500">
+
+... (device manager, create virtual device, run virtual device, run lib/main.dart)
+
+
 
 
 
