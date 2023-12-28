@@ -182,7 +182,8 @@ You can find all the documentation of our Annotations server API in the followin
 ## Welcome/Landing Page:
 
 ### Web:
-![User Welcome Page Web](https://github.com/bounswe/bounswe2023group3/files/13789497/Poll.up.pdf)
+![User Welcome Page Web](https://github.com/bounswe/bounswe2023group3/assets/93255363/73cfe1d0-bc01-485d-a3a5-e9d020a840c5)
+
 
 [View Web Code](https://github.com/bounswe/bounswe2023group3/tree/main/app/frontend/src/app/welcome)
 
