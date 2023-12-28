@@ -335,6 +335,16 @@ The final showcase scenario can be seen [here](https://github.com/bounswe/bounsw
 ### 7.1 User Manual
 ### 7.2 System Manual
 #### 7.2.1 [Mobile App Emulation](https://github.com/bounswe/bounswe2023group3/wiki/Mobile-App-Emulation-with-Android-Studio-and-Flutter)
+#### 7.2.2 Run backend application
+* // Install docker and start the docker daemon
+* docker run --name postgres-container -e POSTGRES_PASSWORD=password -p 5432:5432 -v postgres-data:/var/lib/postgresql/data -d postgres
+* git clone https://github.com/bounswe/bounswe2023group3.git
+* cd bounswe2023group3/app/backend
+* // Copy .env file to this location
+* db_ip=$(docker inspect -f '{{range .NetworkSettings.Networks}}{{.IPAddress}}{{end}}' postgres-container)
+* echo "\nDB_HOST=$db_ip" >> .env
+* docker build -t pollup:backend .
+* docker run --name app -p 1923:3000 -d pollup:backend
 ### 7.3 Software Requirements Specification
 You can reach our software requirements specification from this [link](https://github.com/bounswe/bounswe2023group3/wiki/Software-Requirements-Speci%EF%AC%81cation).
 ### 7.4 Software Design Documents
