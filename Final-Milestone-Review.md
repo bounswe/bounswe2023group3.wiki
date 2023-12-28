@@ -190,7 +190,9 @@ Backend:
 ### 7.3 Software Requirements Specification
 You can reach our software requirements specification from this [link](https://github.com/bounswe/bounswe2023group3/wiki/Software-Requirements-Speci%EF%AC%81cation).
 ### 7.4 Software Design Documents
-
+You can reach our use case diagram from this [link](https://github.com/bounswe/bounswe2023group3/wiki/Use-Case-Diagram).
+You can reach our sequence diagram from this [link](https://github.com/bounswe/bounswe2023group3/wiki/Sequence-Diagram).
+You can reach our class diagram from this [link](https://github.com/bounswe/bounswe2023group3/wiki/Class-Diagram).
 ### 7.5 User Scenarios and Mockups
 You can reach our user scenarios from this [link](https://github.com/bounswe/bounswe2023group3/wiki/Scenarios).
 You can reach our mockups from this [link](https://github.com/bounswe/bounswe2023group3/wiki/Mockups).
