@@ -36,8 +36,13 @@
 - Approve the poll creation request that was created in the frontend.
 - Log out.
 - Login as a user.
-- Find the poll using semantic search.
+- Find the user who posted to poll with search.
+- Go to the user who posted to poll and follow him.
+- Go to the homepage to see the poll.
 - Go to detailed view of the poll and write a comment.
 - View the annotation that was created by the user from the frontend.
-- Create an annotation and check it.
+- Check leaderboards.
+- Create a poll with an annotation.
+- Look at pending polls to check the poll is waiting for approval.
+- Edit he password.
 - Log out.
