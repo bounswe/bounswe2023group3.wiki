@@ -76,8 +76,6 @@ Our project is about a platform where users open “polls” for the other users
 
 ### 2.2. Software Requirements Status
 
-*needs to be updated*
-
 <h3> Functional Requirements </h3>
 <h4> User Requirements </h4>
 <details open> 
