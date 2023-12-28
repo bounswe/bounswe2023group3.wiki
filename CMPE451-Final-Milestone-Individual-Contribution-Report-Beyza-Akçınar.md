@@ -17,19 +17,24 @@ Hello, I am Beyza from the Group #3 for the course CMPE 451. To find out more ab
 - I updated the picture on our landing page so that it represents the latest version of our user interface.
 - I added real prediction poll examples to make the definition of "prediction poll" more clear to audience.
 Some of the related issues or pull requests can be seen here:
-  - [Implementing Poll View page](https://github.com/bounswe/bounswe2023group3/pull/220)
-  - [Implementing Moderator Pending Requests page and its components](https://github.com/bounswe/bounswe2023group3/pull/396)
-  - [Implementing Moderator Login page](https://github.com/bounswe/bounswe2023group3/pull/430)
-  - [Making revisions on our code according to Milestone 1 Reviews](https://github.com/bounswe/bounswe2023group3/pull/467)
+  - [Overall design improvements after Milestone 2](https://github.com/bounswe/bounswe2023group3/pull/542)
+  - [Implementing Moderator Apply page](https://github.com/bounswe/bounswe2023group3/pull/569)
+  - [Implementing User pending requests page](https://github.com/bounswe/bounswe2023group3/pull/642)
+  - [Adding Lab Report 10](https://github.com/bounswe/bounswe2023group3/pull/651)
+  - [Improve edit profile and settings design](https://github.com/bounswe/bounswe2023group3/pull/697)
+  - [Improve Outcome settle request styling](https://github.com/bounswe/bounswe2023group3/pull/730)
+  - [Design improvements before the Final Milestone](https://github.com/bounswe/bounswe2023group3/pull/779)
+
 - I reviewed my team members' code, made improvements and merged them.
   - [Lab Report 8](https://github.com/bounswe/bounswe2023group3/pull/539)
   - [Change password, Edit profile and Report user functionalities](https://github.com/bounswe/bounswe2023group3/pull/546)
   - [Moderator Connections and Follow Lists](https://github.com/bounswe/bounswe2023group3/pull/582)
-
-
-  - [Badges Connection and Following Filter](https://github.com/bounswe/bounswe2023group3/pull/425)
-  - [Badges Connection and Following Filter](https://github.com/bounswe/bounswe2023group3/pull/425)
-  - [Badges Connection and Following Filter](https://github.com/bounswe/bounswe2023group3/pull/425)
+  - [Annotations and Report from comment](https://github.com/bounswe/bounswe2023group3/pull/674)
+  - [File Upload](https://github.com/bounswe/bounswe2023group3/pull/698)
+  - [Error Fix](https://github.com/bounswe/bounswe2023group3/pull/715)
+  - [Improvement of annotation design](https://github.com/bounswe/bounswe2023group3/pull/724)
+  - [Implementation of the Global Leaderboard](https://github.com/bounswe/bounswe2023group3/pull/735)
+  - [Error Fix](https://github.com/bounswe/bounswe2023group3/pull/780)
 
 - I worked with Serra to dockerize and deploy our frontend application. You can see the finished product from [here](http://51.20.131.215:2023/).
 
