@@ -75,9 +75,12 @@ flutter pub get
 <img src="https://github.com/bounswe/bounswe2023group3/assets/120921965/820fd9b1-11bb-4061-a7d1-02ddd14c50f7" width="500">
 
 - you can run it from inside android studio window. but I recommend running it as a floating window. I do it in that way:
+
 -- File > Close Project
+
 -- More Options > Virtual Device Manager
 <img src="https://github.com/bounswe/bounswe2023group3/assets/120921965/dc55fb0d-156c-46d2-a0fc-1c88a107d16e" width="500">
+
 -- run it:
 <img src="https://github.com/bounswe/bounswe2023group3/assets/120921965/33f3b8c7-ebad-431e-a889-4926def48430" width="500">
 
