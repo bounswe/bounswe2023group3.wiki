@@ -19,8 +19,8 @@ Steps To Prepare Your System For Running Mobile Application In The Android Studi
 
 
 - Set your **ANDROID_HOME** variable to the folder that sdk is installed:
-<img src="https://github.com/bounswe/bounswe2023group3/assets/120921965/2a6e6f62-34e4-41f4-af4d-a1a4e755597e" width="400">
-<img src="https://github.com/bounswe/bounswe2023group3/assets/120921965/48da73a8-f776-4a74-9308-880ceeb19711" width="400">
+<img src="https://github.com/bounswe/bounswe2023group3/assets/120921965/2a6e6f62-34e4-41f4-af4d-a1a4e755597e" height="300">
+<img src="https://github.com/bounswe/bounswe2023group3/assets/120921965/48da73a8-f776-4a74-9308-880ceeb19711" height="300>
 
 
 - Install [flutter](https://docs.flutter.dev/get-started/install).
