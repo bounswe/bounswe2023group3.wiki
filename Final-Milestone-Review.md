@@ -61,22 +61,22 @@ Our project is about a platform where users open “polls” for the other users
 
 #### 1.4.1 Changes Implemented Based on Previous Milestones
 
-**FAQ Section Redesign:**
+ - **FAQ Section Redesign:**
 We redesigned the FAQ section to make it simpler for new users. The content is now organized in collapsible sections, making it easier to navigate. This change aims to create a more user-friendly experience and help new users find information more easily.
 
 *Impact:* By making the content collapsible, the information is now more accessible and less overwhelming for new users. This change is expected to enhance the usability of the FAQ section and improve the onboarding process.
 
-**Showing Deadline on Polls:**
+ - **Showing Deadline on Polls:**
 After listening to feedback, we decided to show the deadline for polls. This improvement provides users with clear information about when each poll ends. By displaying deadlines, users can better plan their participation, making the platform more user-friendly.
 
 *Impact:* This modification provides users with important information about the timeframe for participating in polls, improving transparency and user awareness.
 
-**Users Pending Request Page:**
+ - **Users Pending Request Page:**
 Our implementation already had a moderator pending requests page in which moderators can view the poll creation and outcome settle requests. Since there was not any way for users to view the status of their requests, we decided to add user pending requests page according to the milestone 2 feedback.
 
 *Impact:* This addition enhances user engagement and transparency, allowing users to track the progress of their poll creation and outcome settlement requests.
 
-**Changing Sidebar Positioning:**
+- **Changing Sidebar Positioning:**
 Following Milestone 2 feedback, we made the sidebar and header fixed on all pages. This means they stay in the same place, making the layout consistent. The fixed sidebar and header create a stable design, making it easier for users to navigate and find what they need on every page.
 
 *Impact:* This change ensures a consistent layout across the platform, providing users with a stable and predictable interface. The fixed sidebar and header enhance navigation by keeping important elements readily accessible, resulting in an improved overall user experience.
