@@ -52,11 +52,39 @@ flutter doctor --android-lisences
 - then set your dart sdk path (it is flutter/bin/cache/dart) and enable dart support for project:
 <img src="https://github.com/bounswe/bounswe2023group3/assets/120921965/09f12863-ae93-4e60-9202-d0f9223462b2" width="500">
 
+
 - then run this command in the project directory:
 ```bash
 flutter pub get
 ```
-<img src="https://github.com/bounswe/bounswe2023group3/assets/120921965/ea709ed9-ba8e-406b-9d5e-5edb8d473d23" width="200">
+<img src="https://github.com/bounswe/bounswe2023group3/assets/120921965/ea709ed9-ba8e-406b-9d5e-5edb8d473d23" width="400">
+
+- now it is time to create a virtual device using Android Studio VDM, and run our application in it.
+<img src="https://github.com/bounswe/bounswe2023group3/assets/120921965/2a07e99d-d2cc-4c35-90e3-9747a2f16ba2" width="500">
+
+- after clicking on create, select the resolution (1:2 or 9:16 suggested):
+<img src="https://github.com/bounswe/bounswe2023group3/assets/120921965/3bf3ac03-9b3a-4ff7-b4e4-01fbc0178a64" width="500">
+
+- then select the API 34 from recommended tab in this window download if required:
+<img src="https://github.com/bounswe/bounswe2023group3/assets/120921965/9289c11c-34c5-49b7-a7c6-e1490a2965bd" width="500">
+
+- continue with portrait in the next screen, and finish:
+<img src="https://github.com/bounswe/bounswe2023group3/assets/120921965/eade510e-5743-4f66-80a0-341e4e87b4ad" width="500">
+
+- after that, your newly created android device should be listed here:
+<img src="https://github.com/bounswe/bounswe2023group3/assets/120921965/820fd9b1-11bb-4061-a7d1-02ddd14c50f7" width="500">
+
+- you can run it from inside android studio window. but I recommend running it as a floating window. I do it in that way:
+-- File > Close Project
+-- More Options > Virtual Device Manager
+<img src="https://github.com/bounswe/bounswe2023group3/assets/120921965/dc55fb0d-156c-46d2-a0fc-1c88a107d16e" width="500">
+-- run it:
+<img src="https://github.com/bounswe/bounswe2023group3/assets/120921965/33f3b8c7-ebad-431e-a889-4926def48430" width="500">
+
+
+
+
+
 
 ... (device manager, create virtual device, run virtual device, run lib/main.dart)
 
