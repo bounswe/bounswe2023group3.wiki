@@ -243,7 +243,7 @@ You can find the example api calls of our main endpoints in the backend server a
 
 You can find the example api calls of our main endpoints in the annotation server as a postman collection below.
 ### [Annotation Server Postman Collection](https://github.com/bounswe/bounswe2023group3/files/13789511/Pollup.Annotation.postman_collection.json)
-
+***
 ## 4. User Interface / User Experience
 
 ## Welcome/Landing page:
