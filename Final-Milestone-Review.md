@@ -76,7 +76,7 @@ Our project is about a platform where users open “polls” for the other users
 | [Project Artifacts](https://github.com/bounswe/bounswe2023group3/wiki/Final-Milestone-Review#8-project-artifacts) | Completed | - |
 | [Final Software Release](https://github.com/bounswe/bounswe2023group3/releases/tag/final-submission-g3) | Completed | - |
 | [Individual Contribution Reports](https://github.com/bounswe/bounswe2023group3/wiki/Final-Milestone-Review#10-individual-contribution-reports) | Completed | - |
-| [Final Milestone Team Report]() | Completed | - |
+| [Final Milestone Team Report](https://github.com/bounswe/bounswe2023group3/wiki/Final-Milestone-Review) | Completed | - |
 
 
 
