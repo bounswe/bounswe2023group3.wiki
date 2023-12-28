@@ -79,20 +79,19 @@ flutter pub get
 -- File > Close Project
 
 -- More Options > Virtual Device Manager
+
 <img src="https://github.com/bounswe/bounswe2023group3/assets/120921965/dc55fb0d-156c-46d2-a0fc-1c88a107d16e" width="500">
 
 -- run it:
+
 <img src="https://github.com/bounswe/bounswe2023group3/assets/120921965/33f3b8c7-ebad-431e-a889-4926def48430" width="500">
 
+- then open the project again
+<img src="https://github.com/bounswe/bounswe2023group3/assets/120921965/ea5890ca-c6ed-4f77-b7ac-7d0a22df0b02" width="500">
+
+- android studio will automatically detect the running virtual device, (orange) the `lib/main.dart` file (red). click run (purple). The first run may take more than a minute to launch the app. 
+<img src="https://github.com/bounswe/bounswe2023group3/assets/120921965/19cc6f23-d899-4435-a0f5-d645f093c6f6" width="500">
 
 
-
-
-
-... (device manager, create virtual device, run virtual device, run lib/main.dart)
-
-
-
-
-
-
+- enjoy the app
+<img src="https://github.com/bounswe/bounswe2023group3/assets/120921965/739d63a6-b5ac-4df1-8027-b84a333668b9" width="500">
