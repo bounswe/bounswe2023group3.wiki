@@ -177,6 +177,13 @@ You can find the documentation of our backend API in the following swagger link.
 You can find all the documentation of our Annotations server API in the following swagger link.
 ### [Annotation Server Swagger Link](http://34.105.66.254:1938/docs)
 
+You can find the example api calls of our main endpoints in the backend server as a postman collection below.
+[Backend Postman Collection](https://github.com/bounswe/bounswe2023group3/files/13789507/PollUp.postman_collection.json)
+
+You can find the example api calls of our main endpoints in the annotation server as a postman collection below.
+
+[Annotation Server Postman Collection](https://github.com/bounswe/bounswe2023group3/files/13789511/Pollup.Annotation.postman_collection.json)
+
 ## 4. User Interface / User Experience
 
 ## Welcome/Landing Page:
