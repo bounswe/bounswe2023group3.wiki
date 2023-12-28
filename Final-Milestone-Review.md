@@ -215,16 +215,18 @@ You can find all the documentation of our Annotations server API in the followin
 
 ## 5. Annotations
 ***
-*In mobile side*, you can annotate the question of your poll when you are creating it. 
+Mobile:
+In mobile side, you can annotate the question of your poll when you are creating it. 
 - When the poll is in the main feed i.e. home page, the annotated parts looks clickable, in blue and underlined. (since there is no mouse in mobile, detecting "hover" action is impossible, therefor we had to make it such that users understand the annotated parts are clickable)
 - When a user clicks on the annotated part, the annotation attached to that parts shows up in a pop-up.
 - We didn't let users add/edit/remove annotations after a poll is created, this will create uncontrollable behavior. 
 - We didn't implement annotating images or poll options. 
 
-
-
-
-
+Backend:
+- In backend, we implemented the core functionalities of the W3C annotation interface.
+- You can reach to the swagger documentation of the annotations server [here](http://34.105.66.254:1938/docs)
+- Server does not require authentication, therefore anyone can create and fetch annotations.
+- We implemented only TextQuoteSelector and TextPositionSelector options since frontend and mobile teams utilize only those selectors in our app.
  
 
 ## 6. Scenarios
