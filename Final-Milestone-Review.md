@@ -78,128 +78,67 @@ Our project is about a platform where users open “polls” for the other users
 
 ### 2.2. Software Requirements Status
 
-<h3> Functional Requirements </h3>
-<h4> User Requirements </h4>
-<details open> 
-<summary>1.1: Authentication </summary>
-<ul>
-  <li>1.1.1: <b>(Completed)</b> Authentication shall be available on the main page.</li>
-  <li>1.1.2: <b>(Completed)</b> Users shall be able to authenticate with username and password they've provided upon registering.</li>
-  <li>1.1.3: <b>(Completed)</b> Users must verify their e-mail after registration.</li>
-  <li>1.1.4: <b>(Completed)</b> Users shall be treated as guests before authenticating.</li>
-  <li>1.1.5: <b>(Completed)</b> Users shall be able to do user actions after authenticating.</li>
-  <li>1.1.6: <b>(Completed)</b> Users shall stay authenticated for a certain time once they are authenticated. Users must be re-authenticated after this peroid ends.</li>
-  <li>1.1.7: <b>(Completed)</b> User shall be able to reset password by clicking forgot password button.</li>
-</ul>
-</details>
-<details open> 
-<summary>1.2: <b>(Completed)</b> Guest Actions </summary>
-</details>
-<details open> 
-<summary>1.3: User Actions </summary>
-<ul>
-  <li>1.3.1: <b>(Completed)</b> Users shall be able to vote in prediction polls.</li>
-  <li>1.3.2: <b>(Completed)</b> Users should be able to comment on a prediction poll.</li>
-  <li>1.3.3: <b>(Completed)</b> Users should be able to like a prediction poll.</li>
-  <li>1.3.4: <b>(Not Started)</b> Users should be able to comment on a comment on a poll.</li>
-  <li>1.3.5: <b>(Not Started)</b> Users should be able to like a comment on a poll.</li>
-  <li>1.3.6: <b>(Completed)</b> Users should be able to report a poll to the moderators if they find the content of the poll to be inappropriate or if they think there is an error with the reported event outcome.</li>
-  <li>1.3.7: <b>(Completed)</b> Users shall be able to create a poll request or vote in polls either with their user attached or anonymously </li>
-  <li>1.3.8: <b>(Completed)</b> Users shall be able to insert images when creating a poll request.</li>
-  <li>1.3.9: <b>(Completed)</b> Users shall be able to create annotation for images and text body of the poll request.</li>
-  <li>1.3.10: <b>(Completed)</b> Users should be able to follow other users.</li>
-  <li>1.3.11: <b>(Completed)</b> Users shall be able to send prediction poll creation requests to moderator users. They shall provide a deadline for the prediction poll voting. They shall provide the prediction poll creation request with at least one tag.</li>
-  <li>1.3.12: <b>(Completed)</b> Users shall be able to send the outcome verification request of a poll they created to the moderators. This outcome verification request should consist of the outcome and the reference of the outcome so that a moderator can check and verify the result of the poll.</li>
-  <li>1.3.13: <b>(Completed)</b> Users shall be able to logout from the system.</li>
-  <li>1.3.14: <b>(Completed)</b> Users shall be able to change their passwords.</li>
-</ul>
-</details>
-<details open> 
-<summary>1.4: Moderator Actions </summary>
-<ul>
-  <li>1.4.1: <b>(Completed)</b> Moderators shall be able to inspect the prediction poll creation requests of the users.</li>
-  <li>1.4.2: <b>(Completed)</b> Moderators shall approve/disapprove the prediction poll creation requests of the users.</li>
-  <li>1.4.3: <b>(Completed)</b> Moderators shall be able to check and approve/disapprove the outcome result requests of the users.</li>
-  <li>1.4.4: <b>(Not Started)</b> Moderators shall be able to modify the tags of a prediction poll creation request. </li>
-  <li>1.4.5: <b>(Completed)</b> Moderators shall provide their reasons for disapproval of a poll creation request to the user who has sent the request.</li>
-  <li>1.4.6: <b>(Completed)</b> Moderators should be able to ban users who misbehave/get reported.</li>
-  <li>1.4.7: <b>(Completed)</b> Moderators shall be able to logout.</li>
-</ul>
-</details>
-<h3> System Requirements </h3>
-<details open> 
-<summary>2.1: Rating </summary>
-<ul>
-  <li>2.1.1: <b>(Completed)</b> The system shall calculate the weight of the event and add/subtract it to/from the rating of the user after the event's outcome is settled.</li>
-</ul>
-</details>
-<details open> 
-<summary>2.2: Categorization </summary>
-<ul>
-  <li>2.2.1: <b>(Completed)</b> Every poll and rating of the users shall be categorized using tags.</li>
-</ul>
-</details>
-<details open> 
-<summary>2.3: User Roles </summary>
-<ul>
-  <li>2.3.1: <b>(Completed)</b> There shall be users with different roles in the system. There shall be moderators and regular users.</li>
-</ul>
-</details>
-<details open> 
-<summary>2.4: Collective Estimate Of The Result Of The Predictions Made </summary>
-<ul>
-  <li>2.4.1: <b>(Not Started)</b> There shall be an algorithm that calculates the contribution of the users to the collective estimate according to their rating.</li>
-</ul>
-</details>
-<details open> 
-<summary>2.5: Ranking System </summary>
-<ul>
-  <li>2.5.1: <b>(Completed)</b> The platform shall include a ranking system based on general and tag specific ratings.</li>
-</ul>
-</details>
-<details open> 
-<summary>2.6: Trending Section </summary>
-<ul>
-  <li>2.6.1: <b>(Completed)</b> The platform should have a section called "trending" which includes the most popular polls in the platform.</li>
-</ul>
-</details>
-<h3> Nonfunctional Requirements </h3>
-<details open> 
-<summary>3.1: Portability </summary>
-<ul>
-  <li>3.1.1: <b>(Completed)</b> People should be able to access the platform's webpage from commonly used browsers such as Chrome, Safari, Firefox, and Internet Explorer. UI, UX, and performance should not be affected much from browser to browser.</li>
-  <li>3.1.2: <b>(Completed)</b> The mobile App should be supported on all Android versions later than Android 13 without any UI, UX or performance issues.</li>
-</ul>
-</details>
-<details open> 
-<summary>3.2: Privacy </summary>
-<ul>
-  <li>3.2.1: <b>(Completed)</b> The platform shall comply with the rules specified by KVKK and GDPR.</li>
-  <li>3.2.2: <b>(Not Started)</b> Users shall agree to the Privacy Policy and Terms of Service before signing up.</li>
-  <li>3.2.3: <b>(Not Started)</b> If the Privacy Policy changes, users must be notified about the changes.</li>
-</ul>
-</details>
-<details open> 
-<summary>3.3: Security </summary>
-<ul>
-  <li>3.3.1: <b>(Not started)</b> The platform shall use HTTPS protocol.</li>
-  <li>3.3.2: <b>(Not Started)</b> The platform shall have a SSL certificate.</li>
-  <li>3.3.3: <b>(Completed)</b> All sensitive user data, such as passwords, shall be encrypted using a salted hashing algorithm(such as SHA-256).</li>
-  <li>3.3.4: <b>(Completed)</b> The platform should be robust against Cross-Site Scripting and SQL Injection.</li>
-  <li>3.3.5: <b>(Not Started)</b> Users shall be notified in the event of a password change.</li>
-</ul>
-</details>
-<details open> 
-<summary>3.4: Performance and Reliability </summary>
-<ul>
-  <li>3.4.1: <b>(Completed)</b> Load time of any page in the platform shall be maximum 6 seconds.</li>
-  <li>3.4.2: <b>(Completed)</b> Load time of any page in the platform shall be under 3 seconds on average.</li>
-  <li>3.4.3: <b>(Completed)</b> The platform shall be able to handle at least 10.000 users and 500 user actions simultaneously.</li>
-  <li>3.4.4: <b>(Completed)</b> The platform shall respond to any request in at most 3 seconds excluding network based delay.</li>
-  <li>3.4.5: <b>(Completed)</b> The platform's average time for responding requests shall be less than 2 seconds excluding network based delay.</li>
-</ul>
-</details>
-
+| ID   | Name                                                                                                      | Status       | Notes                                                  |
+| ---- | --------------------------------------------------------------------------------------------------------- | ------------ | ------------------------------------------------------ |
+| 1.1  | Authentication                                                                                            | Completed    |                                                      |
+| 1.1.1| Authentication shall be available on the main page.                                                       | Completed    |                                                      |
+| 1.1.2| Users shall be able to authenticate with the username and password they've provided upon registering.  | Completed    | Users authenticate with provided username and password|
+| 1.1.3| Users must verify their e-mail after registration.                                                        | Completed    |                                                      |
+| 1.1.4| Users shall be treated as guests before authenticating.                                                   | Completed    |                                                      |
+| 1.1.5| Users shall be able to do user actions after authenticating.                                              | Completed    |                                                      |
+| 1.1.6| Users shall stay authenticated for a certain time once they are authenticated. Users must be re-authenticated after this period ends. | Completed    | Users re-authenticate after the specified time period   |
+| 1.1.7| Users shall be able to reset the password by clicking the forgot password button.                         | Completed    |                                                      |
+| 1.2  | Guest Actions                                                                                             | Completed    |                                                      |
+| 1.3  | User Actions                                                                                              |              |                                                      |
+| 1.3.1| Users shall be able to vote in prediction polls.                                                          | Completed    |                                                      |
+| 1.3.2| Users should be able to comment on a prediction poll.                                                      | Completed    |                                                      |
+| 1.3.3| Users should be able to like a prediction poll.                                                            | Completed    |                                                      |
+| 1.3.4| Users should be able to comment on a comment on a poll.                                                    | Not Started  |                                                      |
+| 1.3.5| Users should be able to like a comment on a poll.                                                          | Not Started  |                                                      |
+| 1.3.6| Users should be able to report a poll to the moderators if they find the content of the poll to be inappropriate or if they think there is an error with the reported event outcome. | Completed | Report inappropriate content or errors                 |
+| 1.3.7| Users shall be able to create a poll request or vote in polls either with their user attached or anonymously. | Completed | Can vote anonymously or with user attached              |
+| 1.3.8| Users shall be able to insert images when creating a poll request.                                         | Completed |                                                      |
+| 1.3.9| Users shall be able to create an annotation for images and the text body of the poll request.             | Completed |                                                      |
+| 1.3.10| Users should be able to follow other users.                                                              | Completed    |                                                      |
+| 1.3.11| Users shall be able to send prediction poll creation requests to moderator users. They shall provide a deadline for the prediction poll voting. They shall provide the prediction poll creation request with at least one tag. | Completed | Provide deadline and at least one tag                   |
+| 1.3.12| Users shall be able to send the outcome verification request of a poll they created to the moderators. This outcome verification request should consist of the outcome and the reference of the outcome so that a moderator can check and verify the result of the poll. | Completed | Include outcome and reference for verification         |
+| 1.3.13| Users shall be able to log out from the system.                                                           | Completed    |                                                      |
+| 1.3.14| Users shall be able to change their passwords.                                                            | Completed    |                                                      |
+| 1.4  | Moderator Actions                                                                                         |              |                                                      |
+| 1.4.1| Moderators shall be able to inspect the prediction poll creation requests of the users.                   | Completed    |                                                      |
+| 1.4.2| Moderators shall approve/disapprove the prediction poll creation requests of the users.                  | Completed    |                                                      |
+| 1.4.3| Moderators shall be able to check and approve/disapprove the outcome result requests of the users.        | Completed    |                                                      |
+| 1.4.4| Moderators shall be able to modify the tags of a prediction poll creation request.                         | Not Started  |                                                      |
+| 1.4.5| Moderators shall provide their reasons for disapproval of a poll creation request to the user who has sent the request. | Completed |                                                      |
+| 1.4.6| Moderators should be able to ban users who misbehave/get reported.                                        | Completed    |                                                      |
+| 1.4.7| Moderators shall be able to log out.                                                                      | Completed    |                                                      |
+| 2.1  | Rating                                                                                                    |              |                                                      |
+| 2.1.1| The system shall calculate the weight of the event and add/subtract it to/from the rating of the user after the event's outcome is settled. | Completed | Add/subtract to/from user rating after event outcome    |
+| 2.2  | Categorization                                                                                            |              |                                                      |
+| 2.2.1| Every poll and rating of the users shall be categorized using tags.                                      | Completed    |                                                      |
+| 2.3  | User Roles                                                                                                | Completed    | Different roles: moderators and regular users           |
+| 2.4  | Collective Estimate Of The Result Of The Predictions Made                                                  | Not Started  | Algorithm to calculate the contribution of the users to the collective estimate according to their rating. |
+| 2.5  | Ranking System                                                                                            | Completed    | Based on general and tag-specific ratings               |
+| 2.6  | Trending Section                                                                                          | Completed    | The platform should have a section called "trending" which includes the most popular polls in the platform. |
+| 3.1  | Portability                                                                                              |              |                                                      |
+| 3.1.1| People should be able to access the platform's webpage from commonly used browsers such as Chrome, Safari, Firefox, and Internet Explorer. UI, UX, and performance should not be affected much from browser to browser. | Completed |                                                      |
+| 3.1.2| The mobile App should be supported on all Android versions later than Android 13 without any UI, UX, or performance issues. | Completed | No UI, UX, or performance issues on Android 13+         |
+| 3.2  | Privacy                                                                                                  |              |                                                      |
+| 3.2.1| The platform shall comply with the rules specified by KVKK and GDPR.                                      | Completed    | Complies with KVKK and GDPR                             |
+| 3.2.2| Users shall agree to the Privacy Policy and Terms of Service before signing up.                           | Not Started  |                                                      |
+| 3.2.3| If the Privacy Policy changes, users must be notified about the changes.                                  | Not Started  |                                                      |
+| 3.3  | Security                                                                                                |              |                                                      |
+| 3.3.1| The platform shall use HTTPS protocol.                                                                  | Not Started  |                                                      |
+| 3.3.2| The platform shall have an SSL certificate.                                                             | Not Started  |                                                      |
+| 3.3.3| All sensitive user data, such as passwords, shall be encrypted using a salted hashing algorithm(such as SHA-256). | Completed | Encrypted using a salted hashing algorithm (e.g., SHA-256)|
+| 3.3.4| The platform should be robust against Cross-Site Scripting and SQL Injection.                            | Completed    |                                                      |
+| 3.3.5| Users shall be notified in the event of a password change.                                               | Not Started  |                                                      |
+| 3.4  | Performance and Reliability                                                                             |              |                                                      |
+| 3.4.1| Load time of any page in the platform shall be a maximum of 6 seconds.                                  | Completed    | 6 seconds maximum                                      |
+| 3.4.2| Load time of any page in the platform shall be under 3 seconds on average.                              | Completed    | 3 seconds average                                      |
+| 3.4.3| The platform shall be able to handle at least 10,000 users and 500 user actions simultaneously.       | Completed    | 500 user actions simultaneously                        |
+| 3.4.4| The platform shall respond to any request in at most 3 seconds excluding network-based delay.         | Completed    | 3 seconds maximum excluding network-based delay        |
+| 3.4.5| The platform's average time for responding requests shall be less than 2 seconds excluding network-based delay. | Completed | Less than 2 seconds excluding network-based delay      |
 
 
 ***
