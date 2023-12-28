@@ -67,6 +67,9 @@ Our project is about a platform where users open “polls” for the other users
  - Lessons Learned: 
 ***
 
+### 1.5 Status of Deliverables
+
+
 ## 2. Progress Based on Teamwork
 
 ### 2.1. Summary of work performed by each team member
