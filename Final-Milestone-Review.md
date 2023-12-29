@@ -303,9 +303,12 @@ You can find the example api calls of our main endpoints in the annotation serve
 [View Web Code](https://github.com/bounswe/bounswe2023group3/tree/main/app/frontend/src/app/home)
 
 ### Mobile:
-*Insert Mobile Image and Code Link here*
+![User Homepage Mobile](https://github.com/bounswe/bounswe2023group3/assets/94313316/4d20bdfc-6050-4677-b23a-b1f5dad1c697)
+[View Mobile Code](https://github.com/bounswe/bounswe2023group3/tree/main/app/mobile/lib/view/homePage)
 
 ---
+
+
 
 ## User Profile:
 
@@ -315,7 +318,9 @@ You can find the example api calls of our main endpoints in the annotation serve
 [View Web Code](https://github.com/bounswe/bounswe2023group3/tree/main/app/frontend/src/app/user-profile)
 
 ### Mobile:
-*Insert Mobile Image and Code Link here*
+![User Profile Mobile](https://github.com/bounswe/bounswe2023group3/assets/94313316/09091ec8-3eb2-4e26-bec1-cbc4e5b13808)
+
+[View Mobile Code](https://github.com/bounswe/bounswe2023group3/tree/main/app/mobile/lib/view/profilePage)
 
 ---
 
@@ -326,7 +331,9 @@ You can find the example api calls of our main endpoints in the annotation serve
 [View Web Code](https://github.com/bounswe/bounswe2023group3/tree/main/app/frontend/src/app/tag-page)
 
 ### Mobile:
-*Insert Mobile Image and Code Link here*
+![User Tag Page](https://github.com/bounswe/bounswe2023group3/assets/94313316/8ab1f602-4770-4f5a-8217-271c137a952e)
+
+[View Mobile Code](https://github.com/bounswe/bounswe2023group3/tree/main/app/mobile/lib/view/leaderboard)
 
 ---
 
@@ -338,9 +345,11 @@ You can find the example api calls of our main endpoints in the annotation serve
 [View Web Code](https://github.com/bounswe/bounswe2023group3/tree/main/app/frontend/src/app/moderator-requests)
 
 ### Mobile:
-*Insert Mobile Image and Code Link here*
 
-***
+![Moderator Homepage Mobile](https://github.com/bounswe/bounswe2023group3/assets/94313316/46fd74e8-496e-4a6a-a3e7-58bf725fc77b)
+
+[View Moible Code](https://github.com/bounswe/bounswe2023group3/tree/main/app/mobile/lib/view/moderatorHomePage)
+
 
 
 ## 5. Annotations
