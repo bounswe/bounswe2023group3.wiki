@@ -118,19 +118,19 @@ In the sections below, we provide a detailed explanation of the functionalities 
 - We implemented semantic search functionality using pinecone vector database.
 
 ### 1.3 Final Release Notes
-# Release Notes - [0.9.0] (25/12.2023)
+#### Release Notes - [0.9.0] (25/12.2023)
 
-## New Features:
+##### New Features:
 
 - **[Poll voting]:** Users now able to vote and see the vote distribution after they vote.
 - **[Leaderboard]:** Users can see the rank and scores on the leaderboard. In tag pages, leaderboard is tag specific.
 
-## General Improvements:
+##### General Improvements:
 
 - **[Side bar is now fixed]:** Website navigation has become much more easier for both moderators and users.
 - **[Scroll to top button]:** Users can now easily navigate to the top of the page with the new "Scroll to Top" button.
 
-## Known Issues:
+##### Known Issues:
 
 - **[Annotation placement]:** Annotations are not shown in the correct place after created. 
 - **[Report requests]:** Report requests could not be approved/disapproved.
