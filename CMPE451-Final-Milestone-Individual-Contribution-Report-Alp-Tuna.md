@@ -25,27 +25,14 @@ Hi, I am Alp from CMPE451 Group3 Prediction Poll. You can learn more about me [h
 Overall, I helped our team with devops related issues and CI/CD pipeline made our life way easier. I implemented unit tests for our application which are crucial for a reliable software. I also implemented an efficient fetching of posts for several different scenarios. Frontend and mobile teams can customize query parameters and utilize several different endpoints for fetching posts as they like. I also fixed some several bugs which were crucial not to block the development of our frontend team. Moreover, I also played a crucial role for intercommunication of our team by actively attending and arranging meetings until the milestone.
 
 ### Code Related Significant Issues
-- I implemented unit tests for poll module.
-- I implemented unit tests for user module.
-- I implemented unit tests for moderator module.
-- I implemented CI/CD pipeline for the backend application.
-- I enhanced swagger documentation of our backend application.
-- I implemented CRUD operations for poll entity.
-- I implemented the query parameters for poll entity for customizable fetching for frontend and mobile teams.
-- I made 2 hot-fixes for resolving bugs.
-- I implemented the fetch my polls endpoint.
-- I implemented fetch polls that I liked endpoint.
-- I implemented fetch polls from users that I follow endpoint.
-
-### Issues
-- [Unit Tests For Poll Module](https://github.com/bounswe/bounswe2023group3/issues/393)
-- [Unit Tests For User Module](https://github.com/bounswe/bounswe2023group3/issues/394)
-- [Unit Tests For Moderator Module](https://github.com/bounswe/bounswe2023group3/issues/395)
-- [CI/CD Pipeline](https://github.com/bounswe/bounswe2023group3/issues/275)
-- [CRUD For Poll](https://github.com/bounswe/bounswe2023group3/issues/293)
-- [Swagger Enhancement](https://github.com/bounswe/bounswe2023group3/issues/317)
-- [Adding Poll Filtering Options](https://github.com/bounswe/bounswe2023group3/issues/318)
-- [Extending Poll Filtering Options](https://github.com/bounswe/bounswe2023group3/issues/397)
+I have contributed many different aspects of the backend and wearing different hats during the development process. I do not list an exhaustive list of issues here, you can find all of them in the issues tab. I list here only some important ones.
+- [I implemented annotation server from scratch.](https://github.com/bounswe/bounswe2023group3/issues/559)
+- [I implemented pagination option to poll endpoints.](https://github.com/bounswe/bounswe2023group3/issues/668)
+- [I added vote informations to poll responses.](https://github.com/bounswe/bounswe2023group3/issues/625)
+- [I fixed the CI/CD problem of our application.](https://github.com/bounswe/bounswe2023group3/issues/275)
+- [I implemented unit tests for poll module.](https://github.com/bounswe/bounswe2023group3/issues/393)
+- [I implemented unit tests for user module.](https://github.com/bounswe/bounswe2023group3/issues/394)
+- [I implemented unit tests for moderator module.](https://github.com/bounswe/bounswe2023group3/issues/395)
 
 ### Management Related Significant Issues
 - I attended some meetings with our backend. team in addition to our weekly lab meetings.
