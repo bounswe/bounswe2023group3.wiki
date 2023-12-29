@@ -29,7 +29,7 @@ I have contributed many different aspects of the backend and wearing different h
 - [I implemented annotation server from scratch.](https://github.com/bounswe/bounswe2023group3/issues/559)
 - [I implemented pagination option to poll endpoints.](https://github.com/bounswe/bounswe2023group3/issues/668)
 - [I added vote informations to poll responses.](https://github.com/bounswe/bounswe2023group3/issues/625)
-- [I fixed the CI/CD problem of our application.](https://github.com/bounswe/bounswe2023group3/issues/275)
+- [I implemented CI/CD pipeline for our app.](https://github.com/bounswe/bounswe2023group3/issues/275)
 - [I implemented unit tests for poll module.](https://github.com/bounswe/bounswe2023group3/issues/393)
 - [I implemented unit tests for user module.](https://github.com/bounswe/bounswe2023group3/issues/394)
 - [I implemented unit tests for moderator module.](https://github.com/bounswe/bounswe2023group3/issues/395)
