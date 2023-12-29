@@ -186,6 +186,14 @@ I implemented most moderator related functionalities.
 I implemented most of the voting and ranking functionalities.
 This encapsulates the essence of my contributions. In addition to these, I tackled numerous bug fixes beyond these accomplishments.
 
+* Batuhan Çetin:
+I implemented all the user authentication, verification and authorization flow of our application.
+I created most of the one-to-many, many-to-one and many-to-many relations between entities in order to provide functionality.
+I also mainly contributed to moderator functionalities like moderator login, authorization and fetch poll endpoints.
+I implemented whole poll settlement flow of our application(sending poll settle request and approving-disapproving this request).
+I created swagger request and response objects for all endpoints to improve our documentation.
+I implemented semantic search and keyword search for our application.
+
 ### 2.2. Software Requirements Status
 
 | ID   | Name                                                                                                      | Status       | Notes                                                  |
