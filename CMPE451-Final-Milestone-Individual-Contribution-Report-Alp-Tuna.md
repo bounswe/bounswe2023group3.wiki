@@ -6,6 +6,7 @@ Hi, I am Alp from CMPE451 Group3 Prediction Poll. You can learn more about me [h
 - I was responsible for reviewing my friends work.
 - I was responsible for assigning weekly plans and opening issues for them.
 - I was responsible for creation and the maintanence of the annotation server.
+- I was responsible for writing CRUD operations for poll entity, maintaining and extending the functionality of fetching polls such as fetching based on likes, votes, comments, followings etc.
 - I was responsible for implementing optional pagination for poll endpoints.
 - I was responsible for writing unit tests for poll module.
 - I was responsible for writing unit tests for user module.
@@ -13,13 +14,9 @@ Hi, I am Alp from CMPE451 Group3 Prediction Poll. You can learn more about me [h
 - I was responsible for enhancing swagger documentation.
 - I was responsible for implementing CI/CD pipeline for automated deployment of our backend.
 - I was responsible for the maintanence of our remote machine by fixing production bugs related to the cloud issues.
-- I was responsible for writing CRUD operations for poll entity.
-- I was responsible for implementing fetching polls the user liked.
-- I was responsible for implementing fetching polls of the users that current user is following.
-- I was responsible for implementing fetching polls of the user of the current session.
 - I was responsible with arranging and attending group or sub team meetings whenever necessary.
 - I was responsible with contributing to the weekly lab reports.
-- I was responsible with writing some part of our milestone 2 mainly related to backend part and my individual contribution report. 
+- I was responsible with writing some part of our final milestone report, mainly related to backend part and my individual contribution report. 
 
 ## My Main Contributions
 Overall, I helped our team with devops related issues and CI/CD pipeline made our life way easier. I implemented unit tests for our application which are crucial for a reliable software. I also implemented an efficient fetching of posts for several different scenarios. Frontend and mobile teams can customize query parameters and utilize several different endpoints for fetching posts as they like. I also fixed some several bugs which were crucial not to block the development of our frontend team. Moreover, I also played a crucial role for intercommunication of our team by actively attending and arranging meetings until the milestone.
