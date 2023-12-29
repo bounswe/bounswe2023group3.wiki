@@ -149,7 +149,8 @@ Following Milestone 2 feedback, we changed the color of some buttons from red to
 
 #### 1.4.2 Final Milestone Demo Reflection
 
- - Lessons Learned: We are happy that we completed most of the functionalities, and our demo representation went well, we made a good impact on the audience. We satisfied most of the requirements.However, due to communication problems, we have little missing parts in mobile and front end teams where these parts are implemented in backend. Some of them is due to timing issues between backend and other teams, some of them is due to bad planning and miscommunication. Therefore, we can say that, the communication and planning the whole steps are essential parts of a team. We should have planned the tasks better with every team together after the Milestone 2.
+
+- Lessons Learned: We are pleased to report that we successfully implemented most of the functionalities, and our demonstration made a significant impact on the audience. We fulfilled the majority of the requirements. However, we encountered some challenges due to communication issues, notably within the mobile and front-end teams, where certain components, though developed in the backend, were not fully integrated. These shortcomings were partly due to timing discrepancies between the backend and other teams, and partly due to poor planning and miscommunication. From this experience, we've learned that effective communication and thorough planning are crucial elements of teamwork. In hindsight, a more collaborative approach in task planning involving all teams, especially after Milestone 2, would have been beneficial.
 
 
 
