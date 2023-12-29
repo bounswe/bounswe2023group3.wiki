@@ -200,6 +200,9 @@ I implemented semantic search and keyword search for our application.
 * Beyza Akçınar:
 I was mainly responsible for the design of our application and I played a huge role in choosing the design palette and app logo. The mockups (in which I had a huge role) from the last semester was really useful while forming a solid base for our design. I implemented the welcome page of our application as a landing page and provided all of its content including the promoting picture. I implemented the user login, user register, reset password, forget password, change password, user pending requests, poll view, moderator login, moderator apply, and moderator requests pages. I also came up with the idea to create a contrast with the moderator design palette by swapping the colors. After I complete each of my tasks, I made additional overall design adjustments. I also made the user manual for the web application.
 
+* Berk Turgut:
+I was mainly responsible for ensuring the code quality and the data request handling of our application with backend services. To that end, I implemented prettier formatter, created user-service with functions to service calls such as authentication, get poll, like, vote etc. I implemented user follow, poll like, vote, progress bar, and semantic search functions. I also extensively tested and cross referenced our applications with the requirements to fix the functional and practical issues, which can be seen in my contribution reports.  
+
 
 ### 2.2. Software Requirements Status
 
