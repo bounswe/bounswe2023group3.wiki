@@ -29,10 +29,9 @@
 - Find the user who posted to poll with search.
 - Go to the user who posted to poll and follow him.
 - Go to the homepage to see the poll.
+- Vote on the poll.
 - Go to detailed view of the poll and write a comment.
-- View the annotation that was created by the user from the frontend.
 - Check leaderboards.
 - Create a poll with an annotation.
 - Look at pending polls to check the poll is waiting for approval.
-- Edit he password.
 - Log out.
