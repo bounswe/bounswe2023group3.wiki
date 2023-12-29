@@ -4,8 +4,6 @@ I am [Faruk ](https://github.com/bounswe/bounswe2023group3/wiki/About-Faruk-Y%C4
 ## My Responsibilities
 Mobile team member.
 
-### Code-Related Significant Issues
-
 ## Pull Requests
 [786](https://github.com/bounswe/bounswe2023group3/pull/786)
 [783](https://github.com/bounswe/bounswe2023group3/pull/783)
