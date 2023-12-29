@@ -177,7 +177,7 @@ Following Milestone 2 feedback, we changed the color of some buttons from red to
 | Name                                                                                                      | Status       | Notes                                                  |
 | --------------------------------------------------------------------------------------------------------- | ------------ | ------------------------------------------------------ |
 | [Project Artifacts](https://github.com/bounswe/bounswe2023group3/wiki/Final-Milestone-Review#8-project-artifacts) | Completed | - |
-| [Final Software Release](https://github.com/bounswe/bounswe2023group3/releases/tag/final-submission-g3) | Completed | In this release backend url is hardcoded on both frontend and mobile. Since backend url has changed, we have taken another release with adding the  updates for the url |
+| [Final Software Release](https://github.com/bounswe/bounswe2023group3/releases/tag/final-submission-v2-g3) | Completed | In this release backend url is hardcoded on both frontend and mobile. Since backend url has changed, we have taken another release with adding the  updates for the url |
 | [Final Software Release 2]() | Completed |  |
 | [Individual Contribution Reports](https://github.com/bounswe/bounswe2023group3/wiki/Final-Milestone-Review#10-individual-contribution-reports) | Completed | - |
 | [Final Milestone Team Report](https://github.com/bounswe/bounswe2023group3/wiki/Final-Milestone-Review) | Completed | - |
