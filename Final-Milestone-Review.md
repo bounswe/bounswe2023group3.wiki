@@ -251,10 +251,10 @@ Following Milestone 2 feedback, we changed the color of some buttons from red to
 
 ## 3. API Endpoints
 You can find the documentation of our backend API in the following swagger link.
-### [Backend Swagger Link](http://34.105.66.254:1923/docs)
+### [Backend Swagger Link](http://34.118.192.246:1923/docs)
 
 You can find all the documentation of our Annotations server API in the following swagger link.
-### [Annotation Server Swagger Link](http://34.105.66.254:1938/docs)
+### [Annotation Server Swagger Link](http://34.118.192.246:1938/docs)
 
 You can find the example api calls of our main endpoints in the backend server as a postman collection below.     
 ### [Backend Postman Collection](https://github.com/bounswe/bounswe2023group3/files/13792393/PollUp.postman_collection.json)
@@ -392,8 +392,16 @@ We have written 12 different tests for our backend endpoints.
 
 ***
 ## 8. Software
+You cab view the web application from this [link](http://51.20.131.215:2023/).
+You can find the documentation of our backend API in the following swagger link.
+### [Backend Swagger Link](http://34.118.192.246:1923/docs)
+
+You can find all the documentation of our Annotations server API in the following swagger link.
+### [Annotation Server Swagger Link](http://34.118.192.246:1938/docs)
+
 You can see the database status dump from this [link](https://github.com/bounswe/bounswe2023group3/files/13794418/pollup-database-status-dump.txt).
 
+You can view the final release from this [link](https://github.com/bounswe/bounswe2023group3/releases/tag/final-submission-g3).
 
 ***
 
