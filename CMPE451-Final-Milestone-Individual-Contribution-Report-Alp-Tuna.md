@@ -42,17 +42,15 @@ I have contributed many different aspects of the backend and wearing different h
 - I showed active participation in our weekly lab meetings.
 
 ## Pull Requests
+I have contributed many different aspects of the backend and wearing different hats during the development process. I do not list an exhaustive list of pull requests here, you can find all of them in the pr tab. I list here only some important ones.
 ### Pull Requests
+- [Annotation Server](https://github.com/bounswe/bounswe2023group3/pull/586)
+- [CI/CD Pipeline](https://github.com/bounswe/bounswe2023group3/pull/295)
+- [Add pagination option for fetch poll endpoints](https://github.com/bounswe/bounswe2023group3/pull/691)
+- [Add sorting option for fetch poll endpoint](https://github.com/bounswe/bounswe2023group3/pull/512)
 - [Unit Tests For Poll Module](https://github.com/bounswe/bounswe2023group3/pull/478)
 - [Unit Tests For User Module](https://github.com/bounswe/bounswe2023group3/pull/480)
 - [Unit Tests For Moderator Module](https://github.com/bounswe/bounswe2023group3/pull/481)
-- [CI/CD Pipeline](https://github.com/bounswe/bounswe2023group3/pull/295)
-- [Swagger Enhancement](https://github.com/bounswe/bounswe2023group3/pull/346)
-- [CRUD For Poll](https://github.com/bounswe/bounswe2023group3/pull/301)
-- [Add Poll Filtering Options](https://github.com/bounswe/bounswe2023group3/pull/349)
-- [Extend Poll Filtering Options](https://github.com/bounswe/bounswe2023group3/pull/423)
-- [Fix dockerignore for production machine](https://github.com/bounswe/bounswe2023group3/pull/412)
-- [Quick bug fix for resolving production error](https://github.com/bounswe/bounswe2023group3/pull/352)
 
 ### Unit Tests
 
