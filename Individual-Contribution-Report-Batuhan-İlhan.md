@@ -1,35 +1,45 @@
-## Member:
-I am Batuhan İlhan, one of the members of CmpE451 Group 3.  
+## About Myself
 
-## Responsibilities:
-I am a backend developer in the project. I made contributions to the project in planning, development, documentation, testing and deployment stages.
+I am Batuhan İlhan, one of the members of CmpE451 Group 3. This semester, I am in the backend team of our project development together with Batuhan Çetin and Alp Tuna.
 
-## Code-related significant issues:
-* I have contributed to the deciding backend framework to be used in the project. [#125](https://github.com/bounswe/bounswe2023group3/issues/125)
-* I have contributed to the deciding and creating process of the database of the project. [#145](https://github.com/bounswe/bounswe2023group3/issues/145)
-* I have contributed to database connection of the application. [#147](https://github.com/bounswe/bounswe2023group3/issues/147)
-* I have contributed implementing reset and forget password with Batuhan Çetin. [#204] (https://github.com/bounswe/bounswe2023group3/issues/204)
-* I have contributed manual testing and code reviewing process of the application. I reported or fixed the bugs I found.
-[195](https://github.com/bounswe/bounswe2023group3/issues/195) [#256](https://github.com/bounswe/bounswe2023group3/issues/256)
-* I have contributed creation of unit tests with Batuhan Çetin. [#256](https://github.com/bounswe/bounswe2023group3/issues/264)
-[#256](https://github.com/bounswe/bounswe2023group3/issues/266)
-* I made dockerization of the app and built the docker image. [#206](https://github.com/bounswe/bounswe2023group3/issues/206)
-* I created an AWS instance and made the deployment of the app to AWS instance and built the docker image. [#207](https://github.com/bounswe/bounswe2023group3/issues/207) [#259](https://github.com/bounswe/bounswe2023group3/issues/259)
-* I made the database connection by creating docker network on remote instance. [#209](https://github.com/bounswe/bounswe2023group3/issues/209)
-* I have contributed to dockerization of FE application.[#259](https://github.com/bounswe/bounswe2023group3/issues/259)
-* I made deployment of FE application with front end team members. [#270](https://github.com/bounswe/bounswe2023group3/issues/259)
+## My Responsibilities
+- I was responsible for reviewing my friends work.
+- I was responsible for assigning weekly plans and opening issues for them.
+- I implemented an endpoint for user to be able to see their pending polls.
+- I added feedback options to moderator actions.
+- I was responsible for implementing voting and scoring functionality. I write CRUD operations for voting by checking business related conditions and service functions for getting current vote distribution of a poll. I also implemented a functions that triggered when a poll settled to update scores of the users according to a rating function.
+- I was responsible for implementing ranking endpoints for fetching leaderboard by a tag and rankings of a user. 
+- I took part in deployment processes.
+- I took part in many bug fixing process.
+- I was responsible with arranging and attending group or sub team meetings whenever necessary.
+- I was responsible with contributing to the weekly lab reports.
+- I was responsible with writing some part of our final milestone report, mainly related to backend part and my individual contribution report. 
 
-## Management-related significant issues:
-* I reviewed the requirements and UML diagrams. I suggested revision to some of them. [#117](https://github.com/bounswe/bounswe2023group3/issues/117), [#137](https://github.com/bounswe/bounswe2023group3/issues/137), [#139](https://github.com/bounswe/bounswe2023group3/issues/139), [#140](https://github.com/bounswe/bounswe2023group3/issues/140)
-* I contributed to the project plan. [#119](https://github.com/bounswe/bounswe2023group3/issues/119)
-* I contributed to the Responsibility Assignment Matrix. [#118](https://github.com/bounswe/bounswe2023group3/issues/118)
-* I contributed to the deciding on drawing ER Diagram. [#138](https://github.com/bounswe/bounswe2023group3/issues/138)
-* I contributed to lab reports.
+## My Main Contributions
+Overall, I contributed to our team in the development and maintenance of the backend application.
 
-## Pull requests:
-* I implemented unit tests for poll endpoints. [#264](https://github.com/bounswe/bounswe2023group3/pull/257)
-* I implemented unit tests for user endpoints with Batuhan Çetin. [#266](https://github.com/bounswe/bounswe2023group3/pull/257)
-* I changed the reset password payload to fix user not found bug. [#257](https://github.com/bounswe/bounswe2023group3/pull/257)
-* I have contributed to implementation of forgot password and reset password with Batuhan Çetin. [#215](https://github.com/bounswe/bounswe2023group3/pull/215)
-* I created the dockerfile of the backend app. [#224](https://github.com/bounswe/bounswe2023group3/pull/224)
-* I created the dockerfile of the frontend app. [#224](https://github.com/bounswe/bounswe2023group3/pull/249)
+### Code Related Significant Issues
+I have contributed to many issue, both adding a new feature and bug fixing. The most significant ones are listed here:
+- [Adding pending poll endpoint](https://github.com/bounswe/bounswe2023group3/issues/503)
+- [Adding vote functionality](https://github.com/bounswe/bounswe2023group3/issues/529)
+- [Adding ranking functionality](https://github.com/bounswe/bounswe2023group3/issues/558)
+- [Implementing rating algorithm](https://github.com/bounswe/bounswe2023group3/issues/618)
+- [Adding fetch rankings endpoints for a user](https://github.com/bounswe/bounswe2023group3/issues/743)
+- [Hiding vote distribution for non-voted users](https://github.com/bounswe/bounswe2023group3/issues/686)
+
+### Management Related Significant Issues
+- I attended some meetings with our backend. team in addition to our weekly lab meetings.
+- I opened many issues and assigned tasks to myself and my team members.
+- I tracked the development of our frontend and mobile team and ensured that their data needs are satisfied.
+- I showed active participation in our weekly lab meetings.
+- I gave attention to reviewing processes of pull requests.
+
+## Pull Requests
+Some of my significant pull requests are listed here but you can see all of them filtering pull requests by assignee.
+### Pull Requests
+- [Adding pending poll endpoint](https://github.com/bounswe/bounswe2023group3/pull/506)
+- [Adding vote functionality](https://github.com/bounswe/bounswe2023group3/pull/543)
+- [Adding ranking functionality](https://github.com/bounswe/bounswe2023group3/pull/585)
+- [Implementing rating algorithm](https://github.com/bounswe/bounswe2023group3/pull/775)
+- [Adding fetch rankings endpoints for a user](https://github.com/bounswe/bounswe2023group3/pull/749)
+- [Hiding vote distribution for non-voted users](https://github.com/bounswe/bounswe2023group3/pull/694)
