@@ -290,7 +290,8 @@ You can find the example api calls of our main endpoints in the annotation serve
 [View Web Code](https://github.com/bounswe/bounswe2023group3/tree/main/app/frontend/src/app/welcome)
 
 ### Mobile:
-![User Welcome Page Web](https://github.com/bounswe/bounswe2023group3/assets/94313316/92bcf015-448d-48b7-a6d8-cd5121709617)
+<img src="https://github.com/bounswe/bounswe2023group3/assets/94313316/92bcf015-448d-48b7-a6d8-cd5121709617" alt="User Welcome Page Web" width="400">
+
 [View Mobile Code](https://github.com/bounswe/bounswe2023group3/tree/main/app/mobile/lib/view/welcome)
 
 ---
@@ -303,12 +304,11 @@ You can find the example api calls of our main endpoints in the annotation serve
 [View Web Code](https://github.com/bounswe/bounswe2023group3/tree/main/app/frontend/src/app/home)
 
 ### Mobile:
-![User Homepage Mobile](https://github.com/bounswe/bounswe2023group3/assets/94313316/4d20bdfc-6050-4677-b23a-b1f5dad1c697)
+<img src="https://github.com/bounswe/bounswe2023group3/assets/94313316/4d20bdfc-6050-4677-b23a-b1f5dad1c697" alt="User Homepage Mobile" width="400">
+
 [View Mobile Code](https://github.com/bounswe/bounswe2023group3/tree/main/app/mobile/lib/view/homePage)
 
 ---
-
-
 
 ## User Profile:
 
@@ -318,7 +318,8 @@ You can find the example api calls of our main endpoints in the annotation serve
 [View Web Code](https://github.com/bounswe/bounswe2023group3/tree/main/app/frontend/src/app/user-profile)
 
 ### Mobile:
-![User Profile Mobile](https://github.com/bounswe/bounswe2023group3/assets/94313316/09091ec8-3eb2-4e26-bec1-cbc4e5b13808)
+<img src="https://github.com/bounswe/bounswe2023group3/assets/94313316/09091ec8-3eb2-4e26-bec1-cbc4e5b13808" alt="User Profile Mobile" width="400">
+
 
 [View Mobile Code](https://github.com/bounswe/bounswe2023group3/tree/main/app/mobile/lib/view/profilePage)
 
@@ -331,7 +332,8 @@ You can find the example api calls of our main endpoints in the annotation serve
 [View Web Code](https://github.com/bounswe/bounswe2023group3/tree/main/app/frontend/src/app/tag-page)
 
 ### Mobile:
-![User Tag Page](https://github.com/bounswe/bounswe2023group3/assets/94313316/8ab1f602-4770-4f5a-8217-271c137a952e)
+<img src="https://github.com/bounswe/bounswe2023group3/assets/94313316/8ab1f602-4770-4f5a-8217-271c137a952e" alt="User Tag Page" width="400">
+
 
 [View Mobile Code](https://github.com/bounswe/bounswe2023group3/tree/main/app/mobile/lib/view/leaderboard)
 
@@ -346,9 +348,9 @@ You can find the example api calls of our main endpoints in the annotation serve
 
 ### Mobile:
 
-![Moderator Homepage Mobile](https://github.com/bounswe/bounswe2023group3/assets/94313316/46fd74e8-496e-4a6a-a3e7-58bf725fc77b)
+<img src="https://github.com/bounswe/bounswe2023group3/assets/94313316/46fd74e8-496e-4a6a-a3e7-58bf725fc77b" alt="Moderator Homepage Mobile" width="400">
 
-[View Moible Code](https://github.com/bounswe/bounswe2023group3/tree/main/app/mobile/lib/view/moderatorHomePage)
+[View Mobile Code](https://github.com/bounswe/bounswe2023group3/tree/main/app/mobile/lib/view/moderatorHomePage)
 
 
 
