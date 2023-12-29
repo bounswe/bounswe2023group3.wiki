@@ -78,6 +78,7 @@ In the sections below, we provide a detailed explanation of the functionalities 
 - We implemented vote functionalities, so that users can vote polls, see the current vote distributions after voting, or see the correct answer and vote distributions after settling of the poll.
 - We implemented a leaderboard page in which users can view their global ranking or ranking according to the given tag.
 - We implemented follow/unfollow functionality for users.
+- We implemented a settings page, in which users can close their account or reset their password.
 
 #### Frontend:
 
