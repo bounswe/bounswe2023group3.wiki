@@ -17,5 +17,9 @@ In our project, I played a role in the frontend team, actively participating in 
 
 **Revising the Project Plan:** Updating the project plan to reflect current progress and future goals, ensuring alignment with project objectives. [Issue #536](https://github.com/bounswe/bounswe2023group3/issues/536)
 
+**Moderator Poll Review Page Setup:** Establishing a page for moderators to evaluate and approve polls for relevance and appropriateness. [Issue #322] - 322 - (https://github.com/bounswe/bounswe2023group3/issues/322)
+
+**Verification Page Creation:** Implementing a page for new users to complete their registration through email verification, a prerequisite for poll creation access. [Issue #392] - 392 - (https://github.com/bounswe/bounswe2023group3/issues/392)
+
 ## Pull requests: 
 * [#0](https://github.com/bounswe/bounswe2023group3/pull/0): In this pull request, I 
