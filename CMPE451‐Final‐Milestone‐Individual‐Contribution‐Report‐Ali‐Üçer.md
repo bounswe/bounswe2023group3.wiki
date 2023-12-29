@@ -22,4 +22,12 @@ In our project, I played a role in the frontend team, actively participating in 
 **Verification Page Creation:** Implementing a page for new users to complete their registration through email verification, a prerequisite for poll creation access. [Issue #392](https://github.com/bounswe/bounswe2023group3/issues/392)
 
 ## Pull requests: 
-* [#0](https://github.com/bounswe/bounswe2023group3/pull/0): In this pull request, I 
+**Adding Images to Polls [Pull Request #638]:** Enhanced polls with the integration of visual imagery, providing a more engaging user experience. [PR #638] - 638 - (https://github.com/bounswe/bounswe2023group3/pull/638)
+
+**Annotations and User-Poll Interaction [Pull Request #576]:** Implemented annotations for badges, enriching the interaction between new users and polls. [PR #576] - 576 - (https://github.com/bounswe/bounswe2023group3/pull/576)
+
+**Verification and Moderator Review Pages [Pull Request #479]:** Added crucial pages for user verification and moderator poll review, streamlining the user registration and poll approval processes. [PR #479] - 479 - (https://github.com/bounswe/bounswe2023group3/pull/479)
+
+**Poll Request Page Creation [Pull Request #247]:** Developed a dedicated page for creating poll requests, enhancing user participation in poll creation. [PR #247] - 247 - (https://github.com/bounswe/bounswe2023group3/pull/247)
+
+**User Profile UI Enhancements [Pull Request #335]:** Improved the user profile interface by organizing CSS styles into separate classes for better maintainability, enhancing the visual appeal, and ensuring responsive design across various components. [PR #335] - 335 - (https://github.com/bounswe/bounswe2023group3/pull/335)
