@@ -364,6 +364,8 @@ The final showcase scenario can be seen [here](https://github.com/bounswe/bounsw
 ## 7. Project Artifacts
 
 ### 7.1 User Manual
+You can see the web user and moderator manual from this [link](https://github.com/bounswe/bounswe2023group3/files/13793905/Poll.up-User-Manual.pdf).
+
 ### 7.2 System Manual
 #### 7.2.1 [Mobile App Emulation](https://github.com/bounswe/bounswe2023group3/wiki/Mobile-App-Emulation-with-Android-Studio-and-Flutter)
 #### 7.2.2 Run backend application
