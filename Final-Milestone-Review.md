@@ -362,6 +362,7 @@ You can see the web user and moderator manual from this [link](https://github.co
 #### 7.2.1 [Mobile App Emulation](https://github.com/bounswe/bounswe2023group3/wiki/Mobile-App-Emulation-with-Android-Studio-and-Flutter)
 #### 7.2.2 Run backend application
 * // Install docker and start the docker daemon
+```bash
 * docker run --name postgres-container -e POSTGRES_PASSWORD=password -p 5432:5432 -v postgres-data:/var/lib/postgresql/data -d postgres
 * git clone https://github.com/bounswe/bounswe2023group3.git
 * cd bounswe2023group3/app/backend
@@ -370,6 +371,27 @@ You can see the web user and moderator manual from this [link](https://github.co
 * echo "\nDB_HOST=$db_ip" >> .env
 * docker build -t pollup:backend .
 * docker run --name app -p 1923:3000 -d pollup:backend
+```
+
+
+#### 7.2.2 Deploy frontend application
+```bash
+* git clone https://github.com/bounswe/bounswe2023group3.git
+* cd bounswe2023group3/app/frontend
+* docker build --tag angular_app:1.0 .
+* docker run --detach -p 8000:8000 angular_app:1.0 
+* docker login
+* docker push username/angular_app:1.0
+```
+Connect to an EC2 instance
+```bash
+* sudo yum search docker
+* sudo yum install docker
+* sudo service docker start
+* sudo docker pull username/angular_app:1.0
+* docker run --detach -p 8000:8000 username/angular_app:1.0
+```
+
 ### 7.3 Software Requirements Specification
 You can reach our software requirements specification from this [link](https://github.com/bounswe/bounswe2023group3/wiki/Software-Requirements-Speci%EF%AC%81cation).
 ### 7.4 Software Design Documents
