@@ -15,7 +15,7 @@ I am Batuhan İlhan, one of the members of CmpE451 Group 3. This semester, I am 
 - I was responsible with contributing to the weekly lab reports.
 - I was responsible with writing some part of our final milestone report, mainly related to backend part and my individual contribution report. 
 
-## My Main Contributions
+## My Main Contributions(After milestone-2)
 Overall, I contributed to our team in the development and maintenance of the backend application.
 
 ### Code Related Significant Issues
