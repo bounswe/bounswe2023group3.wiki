@@ -118,7 +118,7 @@ In the sections below, we provide a detailed explanation of the functionalities 
 - We implemented semantic search functionality using pinecone vector database.
 
 ### 1.3 Final Release Notes
-#### Release Notes - [0.9.0] (25/12.2023)
+#### Release Notes - [0.9.0]
 
 ##### New Features:
 
