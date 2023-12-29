@@ -165,6 +165,13 @@ Following Milestone 2 feedback, we changed the color of some buttons from red to
 
 ### 2.1. Summary of work performed by each team member
 
+* Alp Tuna:                   
+I was responsible for maintanence of our infrastructure, took care of deployment and CI/CD pipeline utilizing github actions.
+Implemented most of the poll related functionalities such as fetching polls, retrieving polls based on user's likes, votes and followings both as a seperate endpoints and optional query parameters and pagination options.
+I implemented the annotation server from scratch while obeying W3C standards.
+I implemented unit tests for our backend ensuring the correct functioning.
+There are many other contributions from my side but these are the most important ones as a summary.
+
 ### 2.2. Software Requirements Status
 
 | ID   | Name                                                                                                      | Status       | Notes                                                  |
