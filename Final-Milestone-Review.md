@@ -135,6 +135,7 @@ In the sections below, we provide a detailed explanation of the functionalities 
 - **[Annotation placement]:** Annotations are not shown in the correct place after created. 
 - **[Report requests]:** Report requests could not be approved/disapproved.
 
+(We have taken another release because the backend url in front and mobile was hardcoded.)
 ### 1.4 Management
 
 #### 1.4.1 Changes Implemented Based on Previous Milestones
