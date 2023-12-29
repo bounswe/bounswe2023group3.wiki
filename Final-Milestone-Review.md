@@ -62,19 +62,23 @@ In the sections below, we provide a detailed explanation of the functionalities 
 
 #### Mobile:
 
-- Welcome page
-- Login page
-- Sign-up page
-- E-mail verification page for sign-up
-- Forget Pasword pages
-- Moderator Login page
-- Moderator Home page where moderators can see pending poll creation, settle requests
-- Moderator Approval page, in which moderator can approve or disaprove a poll creation, 
-- Profile page, a user can see his or some other's created/liked/voted polls
-- Home page, user's can see active/settled polls.
-- We have comment (partially functioning) and like functionalities.
-- We have search page (partially implemented)
-- We have poll settle request page, in which a user can send a settle request consisting of a result (correct option) and a reference to confirm the result
+- We implemented a welcome/landing page
+- We implemented a login page for both users and moderators.
+- We implemented a sign-up page for users.
+- We implemented a moderator application page for future moderators.
+- We implemented a e-mail verification page for the sign-up event of users.
+- We implemented forget password pages(series of two pages) for the users.
+- We implemented a home page(series of two pages) for the users where they can see active/settled polls from who they follow.
+
+- We implemented a moderator home page where moderators can see pending poll creation requests, and settle requests
+- We implemented a moderator poll review page, in which moderator can check and read the poll request specifications, and approve or disapprove this poll creation request accordingly. 
+- We implemented a profile page, a user can see their or some other's created/liked/voted polls
+- We implemented comment (partially functioning) and like functionalities.
+- We implemented search page with profile searching functionality.
+- We implemented a poll settle request page, in which a user can send a settle request consisting of a result (correct option) and a reference to confirm the result.
+- We implemented vote functionalities, so that users can vote polls, see the current vote distributions after voting, or see the correct answer and vote distributions after settling of the poll.
+- We implemented a leaderboard page in which users can view their global ranking or ranking according to the given tag.
+- We implemented follow/unfollow functionality for users.
 
 #### Frontend:
 
