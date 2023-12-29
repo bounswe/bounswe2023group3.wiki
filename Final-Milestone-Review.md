@@ -171,7 +171,7 @@ Following Milestone 2 feedback, we changed the color of some buttons from red to
 ## 2. Progress Based on Teamwork
 
 ### 2.1. Summary of work performed by each team member
-
+**Backend Team**
 * Alp Tuna:                   
 I was responsible for maintenance of our infrastructure, took care of deployment and CI/CD pipeline utilizing github actions.
 Implemented most of the poll related functionalities such as fetching polls, retrieving polls based on user's likes, votes and followings both as a separate endpoints and optional query parameters and pagination options.
@@ -179,20 +179,26 @@ I implemented the annotation server from scratch while obeying W3C standards.
 I implemented unit tests for our backend ensuring the correct functioning.
 There are many other contributions from my side but these are the most important ones as a summary.
 
-* Muhammet Batuhan İlhan:                   
+* Muhammet Batuhan İlhan:                 
 I was mainly responsible for the maintenance and development of the backend application. I also took part in the deployment processes.
 I implemented most of like and comment related functionalities.
 I implemented most moderator related functionalities.
 I implemented most of the voting and ranking functionalities.
 This encapsulates the essence of my contributions. In addition to these, I tackled numerous bug fixes beyond these accomplishments.
 
-* Batuhan Çetin:
+* Batuhan Çetin:   
 I implemented all the user authentication, verification and authorization flow of our application.
 I created most of the one-to-many, many-to-one and many-to-many relations between entities in order to provide functionality.
 I also mainly contributed to moderator functionalities like moderator login, authorization and fetch poll endpoints.
 I implemented whole poll settlement flow of our application(sending poll settle request and approving-disapproving this request).
 I created swagger request and response objects for all endpoints to improve our documentation.
 I implemented semantic search and keyword search for our application.
+
+
+**Frontend Team**
+Beyza Akçınar:
+I was mainly responsible for the design of our application and I played a huge role in choosing the design palette and app logo. The mockups (in which I had a huge role) from the last semester was really useful while forming a solid base for our design. I implemented the welcome page of our application as a landing page and provided all of its content including the promoting picture. I implemented the user login, user register, reset password, forget password, change password, user pending requests, poll view, moderator login, moderator apply, and moderator requests pages. I also came up with the idea to create a contrast with the moderator design palette by swapping the colors. After I complete each of my tasks, I made additional overall design adjustments. I also made the user manual for the web application.
+
 
 ### 2.2. Software Requirements Status
 
