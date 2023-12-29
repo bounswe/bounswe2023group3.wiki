@@ -291,6 +291,10 @@ You can find the example api calls of our main endpoints in the annotation serve
 
 [View Web Code](https://github.com/bounswe/bounswe2023group3/tree/main/app/frontend/src/app/welcome)
 
+### Mobile:
+![User Welcome Page Web](https://github.com/bounswe/bounswe2023group3/assets/94313316/92bcf015-448d-48b7-a6d8-cd5121709617)
+[View Mobile Code](https://github.com/bounswe/bounswe2023group3/tree/main/app/mobile/lib/view/welcome)
+
 ---
 
 ## User Homepage:
