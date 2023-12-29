@@ -2,7 +2,7 @@
 
 I am Batuhan İlhan, one of the members of CmpE451 Group 3. This semester, I am in the backend team of our project development together with Batuhan Çetin and Alp Tuna.
 
-## My Responsibilities
+## My Responsibilities(After milestone-2)
 - I was responsible for reviewing my friends work.
 - I was responsible for assigning weekly plans and opening issues for them.
 - I implemented an endpoint for user to be able to see their pending polls.
