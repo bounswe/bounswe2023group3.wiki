@@ -38,6 +38,7 @@
 - 7.2 [System Manual](https://github.com/bounswe/bounswe2023group3/wiki/Final-Milestone-Review#72-system-manual)
   - 7.2.1 [Mobile App Emulation](https://github.com/bounswe/bounswe2023group3/wiki/Final-Milestone-Review#721-mobile-app-emulation)
   - 7.2.2 [Run backend application](https://github.com/bounswe/bounswe2023group3/wiki/Final-Milestone-Review#722-run-backend-application)
+  - 7.2.3 [Deploy frontend application](https://github.com/bounswe/bounswe2023group3/wiki/Final-Milestone-Review#723-deploy-frontend-application)
 - 7.3 [Software Requirements Specification](https://github.com/bounswe/bounswe2023group3/wiki/Final-Milestone-Review#73-software-requirements-specification)
 - 7.4 [Software Design Documents](https://github.com/bounswe/bounswe2023group3/wiki/Final-Milestone-Review#74-software-design-documents)
 - 7.5 [User Scenarios and Mockups](https://github.com/bounswe/bounswe2023group3/wiki/Final-Milestone-Review#75-user-scenarios-and-mockups)
@@ -374,7 +375,7 @@ You can see the web user and moderator manual from this [link](https://github.co
 ```
 
 
-#### 7.2.2 Deploy frontend application
+#### 7.2.3 Deploy frontend application
 ```bash
 * git clone https://github.com/bounswe/bounswe2023group3.git
 * cd bounswe2023group3/app/frontend
