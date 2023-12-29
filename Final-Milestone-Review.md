@@ -458,7 +458,7 @@ You can view the final release from this [link](https://github.com/bounswe/bouns
 ***
 
 ## 9. Individual Contribution Reports
-- [Ali Üçer](https://github.com/bounswe/bounswe2023group3/wiki/CMPE451-Individual-Contribution-Report-2-Ali-%C3%9C%C3%A7er)
+- [Ali Üçer](https://github.com/bounswe/bounswe2023group3/wiki/CMPE451%E2%80%90Final%E2%80%90Milestone%E2%80%90Individual%E2%80%90Contribution%E2%80%90Report%E2%80%90Ali%E2%80%90%C3%9C%C3%A7er)
 - [Alp Tuna](https://github.com/bounswe/bounswe2023group3/wiki/CMPE451-Final-Milestone-Individual-Contribution-Report-Alp-Tuna)
 - [Batuhan Çetin](https://github.com/bounswe/bounswe2023group3/wiki/Final-Milestone-%E2%80%90-Individual-Contribution-Report-%E2%80%90-Batuhan-Cetin)
 - [Beyza Akçınar](https://github.com/bounswe/bounswe2023group3/wiki/CMPE451-Final-Milestone-Individual-Contribution-Report-Beyza-Ak%C3%A7%C4%B1nar)
