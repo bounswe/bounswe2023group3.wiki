@@ -173,11 +173,18 @@ Following Milestone 2 feedback, we changed the color of some buttons from red to
 ### 2.1. Summary of work performed by each team member
 
 * Alp Tuna:                   
-I was responsible for maintanence of our infrastructure, took care of deployment and CI/CD pipeline utilizing github actions.
-Implemented most of the poll related functionalities such as fetching polls, retrieving polls based on user's likes, votes and followings both as a seperate endpoints and optional query parameters and pagination options.
+I was responsible for maintenance of our infrastructure, took care of deployment and CI/CD pipeline utilizing github actions.
+Implemented most of the poll related functionalities such as fetching polls, retrieving polls based on user's likes, votes and followings both as a separate endpoints and optional query parameters and pagination options.
 I implemented the annotation server from scratch while obeying W3C standards.
 I implemented unit tests for our backend ensuring the correct functioning.
 There are many other contributions from my side but these are the most important ones as a summary.
+
+* Muhammet Batuhan İlhan:                   
+I was mainly responsible for the maintenance and development of the backend application. I also took part in the deployment processes.
+I implemented most of like and comment related functionalities.
+I implemented most moderator related functionalities.
+I implemented most of the voting and ranking functionalities.
+This encapsulates the essence of my contributions. In addition to these, I tackled numerous bug fixes beyond these accomplishments.
 
 ### 2.2. Software Requirements Status
 
