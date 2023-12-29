@@ -26,7 +26,6 @@ Some of the related issues or pull requests can be seen here:
   - [Design improvements before the Final Milestone](https://github.com/bounswe/bounswe2023group3/pull/779)
 
 - I reviewed my team members' code, made improvements and merged them.
-  - [Lab Report 8](https://github.com/bounswe/bounswe2023group3/pull/539)
   - [Change password, Edit profile and Report user functionalities](https://github.com/bounswe/bounswe2023group3/pull/546)
   - [Moderator Connections and Follow Lists](https://github.com/bounswe/bounswe2023group3/pull/582)
   - [Annotations and Report from comment](https://github.com/bounswe/bounswe2023group3/pull/674)
