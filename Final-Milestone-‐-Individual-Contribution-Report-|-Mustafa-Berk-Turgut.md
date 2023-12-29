@@ -15,9 +15,9 @@ Hi, I am Berk, a member of the frontend team of group 3. You can find more about
 - Implementing semantic search service call
 
 ## My Main Contributions
-- I implemented the tasks based on the feedback we got from milestone 2.
+- I implemented my part of the tasks based on the feedback we got from milestone 2 (see #536).
 - I helped revise the project plan after milestone 2.
-- I fixed the previously buggy vote mechanism in frontend.
+- I fixed the previously buggy vote mechanism in frontend, and implemented service connections.
 - I implemented the necessary calculations to show the vote distribution on a progress bar.
 - I implemented semantic search service call
 - I implemented alterations in poll request creation based on the requirements for moderator.
