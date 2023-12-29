@@ -411,6 +411,8 @@ We have written 12 different tests for our backend endpoints.
 
 ***
 ## 8. Software
+You can see the database status dump from this [link](https://github.com/bounswe/bounswe2023group3/files/13794418/pollup-database-status-dump.txt).
+
 
 ***
 
