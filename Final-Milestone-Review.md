@@ -69,7 +69,6 @@ In the sections below, we provide a detailed explanation of the functionalities 
 - We implemented a e-mail verification page for the sign-up event of users.
 - We implemented forget password pages(series of two pages) for the users.
 - We implemented a home page(series of two pages) for the users where they can see active/settled polls from who they follow.
-
 - We implemented a moderator home page where moderators can see pending poll creation requests, and settle requests
 - We implemented a moderator poll review page, in which moderator can check and read the poll request specifications, and approve or disapprove this poll creation request accordingly. 
 - We implemented a profile page, a user can see their or some other's created/liked/voted polls
