@@ -396,5 +396,5 @@ We have written 12 different tests for our backend endpoints.
 - [Muhammet Batuhan İlhan](https://github.com/bounswe/bounswe2023group3/wiki/Individual-Contribution-Report-Batuhan-%C4%B0lhan)
 - [Simar Achmet Kechagia](https://github.com/bounswe/bounswe2023group3/wiki/Customer-Milestone-2-%E2%80%90-Individual-Contribution-Report-%E2%80%90-Simar-Achmet-Kechagia)
 - [Mustafa Berk Turgut](https://github.com/bounswe/bounswe2023group3/wiki/Milestone-2-%E2%80%90-Individual-Contribution-Report-%7C-Mustafa-Berk-Turgut)
-- [Berke Çalışkan](https://github.com/bounswe/bounswe2023group3/wiki/Individual-Contribution-Report-Berke-Çalışkan-M2)
+- [Berke Çalışkan](https://github.com/bounswe/bounswe2023group3/wiki/CMPE451-Final-Milestone-Individual-Contribution-Report-Berke-Çalışkan)
 - [Taha Baturhan Akbulut](https://github.com/bounswe/bounswe2023group3/wiki/Customer-Milestone-2-%E2%80%90-Individual-Contribution-Report-%E2%80%90-Taha-Baturhan-Akbulut)
