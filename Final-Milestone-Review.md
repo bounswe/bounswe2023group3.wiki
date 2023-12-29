@@ -196,7 +196,8 @@ I implemented semantic search and keyword search for our application.
 
 
 **Frontend Team**
-Beyza Akçınar:
+
+* Beyza Akçınar:
 I was mainly responsible for the design of our application and I played a huge role in choosing the design palette and app logo. The mockups (in which I had a huge role) from the last semester was really useful while forming a solid base for our design. I implemented the welcome page of our application as a landing page and provided all of its content including the promoting picture. I implemented the user login, user register, reset password, forget password, change password, user pending requests, poll view, moderator login, moderator apply, and moderator requests pages. I also came up with the idea to create a contrast with the moderator design palette by swapping the colors. After I complete each of my tasks, I made additional overall design adjustments. I also made the user manual for the web application.
 
 
