@@ -469,4 +469,4 @@ You can view the final release from this [link](https://github.com/bounswe/bouns
 - [Simar Achmet Kechagia](https://github.com/bounswe/bounswe2023group3/wiki/Final-Milestone-%E2%80%90-Individual-Contribution-Report-%E2%80%90-Simar-Achmet-Kechagia)
 - [Mustafa Berk Turgut](https://github.com/bounswe/bounswe2023group3/wiki/Final-Milestone-%E2%80%90-Individual-Contribution-Report-%7C-Mustafa-Berk-Turgut)
 - [Berke Çalışkan](https://github.com/bounswe/bounswe2023group3/wiki/CMPE451-Final-Milestone-Individual-Contribution-Report-Berke-Çalışkan)
-- [Taha Baturhan Akbulut](https://github.com/bounswe/bounswe2023group3/wiki/Customer-Milestone-2-%E2%80%90-Individual-Contribution-Report-%E2%80%90-Taha-Baturhan-Akbulut)
+- [Taha Baturhan Akbulut](https://github.com/bounswe/bounswe2023group3/wiki/Customer-Final-Milestone--%E2%80%90-Individual-Contribution-Report-%E2%80%90-Taha-Baturhan-Akbulut)
